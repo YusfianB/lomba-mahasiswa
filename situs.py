@@ -60,8 +60,10 @@ def baris(i, hari_ini):
     if i.get("hadiah"):
         info.append("Hadiah: " + escape(i["hadiah"]))
     cek = '<p class="cek">Cek syarat: keterangan peserta di sumber tidak jelas atau bertentangan.</p>' if i["status"] == "cek" else ""
-    bahasa = ' lang="en"' if any(x in i["url"] for x in internasional.HOST) else ""
+    bahasa = ' lang="en"' if (any(x in i["url"] for x in internasional.HOST) or i.get("penyelenggara") == "DrivenData") else ""
     isi = f"<p{bahasa}>{escape(i['ringkasan'])}</p>" if i.get("ringkasan") else ""
+    if sisa > 300:
+        isi += '<p class="cek">Tanggal ini akhir seluruh rangkaian. Tahap pendaftaran bisa tutup lebih awal.</p>'
     kelompok = "gratis" if i.get("biaya", "").lower() == "gratis" else "berbayar" if i.get("biaya") else "lain"
     return f"""<li data-deadline="{i['deadline']}" data-biaya="{kelompok}" data-tingkat="{'internasional' if luar else 'nasional'}">
 <div class="tutup{' dekat' if sisa <= 7 else ''}"><strong>{hitung}</strong><time datetime="{i['deadline']}">{tanggal_id(i['deadline'])}</time></div>

@@ -51,11 +51,12 @@ def studentcompetitions():
         baru = [u for _, u in daftar if u not in item]
         if not baru:
             break
-        item |= {u: {"judul": "", "url": u} for u in baru}
+        item |= {u: {"judul": "", "url": u, "sumber": "studentcompetitions"} for u in baru}
     return list(item.values())
 
 
 def rinci_studentcompetitions(item):
+    item.pop("sumber")
     mentah = unduh(item["url"])
     isi = teks(mentah)
     m = re.search(r"How we curate Deadline (.*?) in .*?Eligibility (.*?) Region (.*?) About the competition (.*)", isi)
@@ -150,7 +151,41 @@ def opportunitydesk():
     return hasil
 
 
+# --- drivendata.org: syarat peserta ada di halaman /rules/ tiap lomba ---
+
+def drivendata():
+    pola = (r'(?s)active-comp prize-comp" data-start_date="\d+" data-deadline="-1(\d{4})(\d\d)(\d\d)'
+            r'.*?<a[^>]*?href="([^"]+)"[^>]*?title="([^"]+)"')
+    hasil = {}
+    for t, b, h, url, judul in re.findall(pola, unduh("https://www.drivendata.org/competitions/")):
+        m = re.match(r"(?:https://[\w.-]+)?/competitions/\d+/[\w-]+/", url)
+        if m:
+            url = m[0] if m[0].startswith("https") else "https://www.drivendata.org" + m[0]
+            hasil[url] = {"judul": teks(judul), "url": url, "deadline": f"{t}-{b}-{h}", "sumber": "drivendata"}
+    return list(hasil.values())
+
+
+def nilai_aturan(aturan):
+    """Status dari teks aturan DrivenData."""
+    m = re.search(r"Eligibility (?:Restrictions )?((?:The|This) competition is .{0,900})", aturan, re.I)
+    if not m:
+        return "cek", "syarat tidak terbaca"
+    if re.search(r"permanent resident of the United States|only (?:to )?(?:U\.?S\.?|United States)", m[1]):
+        return "tolak", "hadiah khusus warga atau penduduk AS"
+    return ("cocok", "") if re.search(r"natural person|worldwide|18 years|any (?:individual|person)", m[1]) else ("cek", "")
+
+
+def rinci_drivendata(item):
+    utama, aturan = unduh(item["url"]), teks(unduh(item["url"] + "rules/"))
+    item.pop("sumber")
+    status, alasan = nilai_aturan(aturan)
+    ringkas = potong(meta(utama))
+    item |= {"isi": aturan[:3500], "tingkat": "internasional", "penyelenggara": "DrivenData", "biaya": "",
+             "ringkasan": ringkas, "status": status, "alasan": alasan}
+    return item
+
+
 SUMBER = {"studentcompetitions": studentcompetitions, "contestwatchers": contestwatchers,
-          "opportunitydesk": opportunitydesk}
-RINCI = {"studentcompetitions.com": rinci_studentcompetitions}
+          "opportunitydesk": opportunitydesk, "drivendata": drivendata}
+RINCI = {"studentcompetitions": rinci_studentcompetitions, "drivendata": rinci_drivendata}
 HOST = ("studentcompetitions.com", "contestwatchers.com", "opportunitydesk.org")

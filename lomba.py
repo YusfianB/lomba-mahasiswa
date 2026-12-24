@@ -73,12 +73,40 @@ def judul_termuat(a, b):
     return len(a) >= 2 and a <= b
 
 
+# Singkatan yang lazim di judul dan bukan nama acara.
+BUKAN_NAMA = (r"LKTI?N?|LOMBA|ESAI|ESSAY|POSTER|GRATIS|NASIONAL|KTI|SMA|SMK|SMP|ASEAN|BUMN|BAZNAS|HIMA\w*|HMJ?\w{0,3}|BEM|DEMA|FK\w*|FISIP"
+              r"|FMIPA|FIB|FEB\w?|STIKES|STIE|STAI|STKIP|STMIK|POLTEK\w*|I[AT][A-Z]N?|UN[A-Z]+|U[A-Z]{2,3}|GDGOC|IEEE|[IVX]+")
+
+
+def nama_acara(judul):
+    """Singkatan khas dalam judul, misalnya {'mtic'}. Judul yang seluruhnya kapital tidak bisa dinilai."""
+    kata = re.findall(r"[A-Za-z]+", judul)
+    besar = [k for k in kata if k.isupper() and len(k) >= 4]
+    if sum(k.isupper() for k in kata) > len(kata) * 0.8:
+        return set()
+    return {k.lower() for k in besar if not re.fullmatch(BUKAN_NAMA, k)}
+
+
+def acara_sama(a, b):
+    """Situs berbeda, nama acara sama, deadline paling jauh 31 hari: hampir pasti acara yang sama.
+    Dalam satu situs tidak dipakai, karena cabang lomba memang ditulis terpisah."""
+    situs = [kunci_url(x["url"]).split("/")[0] for x in (a, b)]
+    if situs[0] == situs[1] or b.get("status") in ("tolak", "ditolak", "tutup") or not (a.get("deadline") and b.get("deadline")):
+        return False
+    if abs(date.fromisoformat(a["deadline"]) - date.fromisoformat(b["deadline"])) > timedelta(days=31):
+        return False
+    kata = [set(re.findall(r"[a-z]+", x["judul"].lower())) for x in (a, b)]
+    return bool(nama_acara(a["judul"]) & kata[1] or nama_acara(b["judul"]) & kata[0])
+
+
 def sudah_ada(item, riwayat):
     """Sama bila URL sama, judul sama (tanpa tahun) dengan deadline berdekatan, atau deadline persis sama
     dan judul yang satu termuat di judul lain.
     Edisi tahun berikutnya tetap dianggap lomba baru."""
     for r in riwayat:
         if kunci_url(r["url"]) == kunci_url(item["url"]):
+            return True
+        if acara_sama(item, r):
             return True
         if item.get("deadline") and item["deadline"] == r.get("deadline") and judul_termuat(item["judul"], r["judul"]):
             return True
@@ -135,12 +163,12 @@ SUMBER = {"luarkampus": luarkampus, "infolomba": infolomba, "lombahub": lombahub
 
 
 def lengkapi(item):
-    import internasional  # modul itu memakai fungsi di berkas ini
+    import indonesia  # kedua modul ini memakai fungsi di berkas ini
+    import internasional
     if "isi" in item:
         return item
-    for situs, rinci in internasional.RINCI.items():
-        if situs in item["url"]:
-            return rinci(item)
+    if item.get("sumber"):
+        return (internasional.RINCI | indonesia.RINCI)[item["sumber"]](item)
     mentah = unduh(item["url"])
     isi = teks(mentah)
     if not item["judul"]:
@@ -158,10 +186,11 @@ def lengkapi(item):
 
 def kumpulkan(riwayat):
     """Kembalikan (kandidat baru, yang sudah tutup, pesan gagal, jumlah terdaftar)."""
+    import indonesia
     import internasional
     hari_ini, gagal, semua = date.today().isoformat(), [], []
     with ThreadPoolExecutor(8) as kolam:
-        for nama, f in {n: kolam.submit(s) for n, s in (SUMBER | internasional.SUMBER).items()}.items():
+        for nama, f in {n: kolam.submit(s) for n, s in (SUMBER | indonesia.SUMBER | internasional.SUMBER).items()}.items():
             try:
                 daftar = f.result()
                 if not daftar and nama != "infolomba":  # infolomba wajar kosong bila semua lombanya sudah lewat

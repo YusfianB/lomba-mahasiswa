@@ -2369,5 +2369,2074 @@
   "status": "tolak",
   "tanggal": "2026-12-25",
   "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "Where the Wild Features Are",
+  "url": "https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/",
+  "deadline": "2027-01-19",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "DrivenData",
+  "biaya": "",
+  "ringkasan": "Predict kindergarteners' end-of-year reading scores from literacy screening audio, and find which speech features carry signal beyond correctness scores",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Speaking Fast and Slow",
+  "url": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/",
+  "deadline": "2027-01-19",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "DrivenData",
+  "biaya": "",
+  "ringkasan": "Data science competition for social good: Speaking Fast and Slow. Join now and compete!",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Data to Discovery: Advancing Space Crops & Astronaut Health",
+  "url": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
+  "deadline": "2027-02-23",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "hadiah khusus warga atau penduduk AS"
+ },
+ {
+  "judul": "AI & Social Science Prediction League",
+  "url": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+  "deadline": "2028-01-28",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "DrivenData",
+  "biaya": "",
+  "ringkasan": "Data science competition for social good: AI & Social Science Prediction League. Join now and compete!",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Lomba Karya Tulis Ilmiah Harlah ke-8 ITSNU Pekalongan 2026",
+  "url": "https://www.kabarlomba.com/2026/12/lomba-karya-tulis-ilmiah-harlah-ke-8.html",
+  "deadline": "2026-12-19",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Kompetisi Puisi IOM Indonesia 2026",
+  "url": "https://www.kabarlomba.com/2026/12/kompetisi-puisi-iom-indonesia-2026.html",
+  "deadline": "2026-12-14",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Cover Lagu Nasyid Nusantara 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-cover-lagu-nasyid-nusantara-2026.html",
+  "deadline": "2026-12-15",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Esai Nasional FESPORA UIN Madura 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-esai-nasional-fespora-uin-madura.html",
+  "deadline": "2026-12-12",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba EcoFest FMIPA UI 2026 Gratis: Gagasan Inovasi dan Poster Infografis Nasional",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-ecofest-fmipa-ui-2026-gratis.html",
+  "deadline": "2026-12-04",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Poster Kampanye Lingkungan SKK Migas Sumbagut 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-poster-kampanye-lingkungan-skk.html",
+  "deadline": "2026-12-07",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Esai Keislaman Nasional 2026 PGSD UNESA",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-esai-keislaman-nasional-2026-pgsd.html",
+  "deadline": "2026-12-04",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Karya Tulis Ilmiah FISIP UPR 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-karya-tulis-ilmiah-fisip-upr-2026.html",
+  "deadline": "2026-12-06",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Esai Nasional 2026: Tema Krisis Kepercayaan Publik",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-esai-nasional-2026-tema-krisis.html",
+  "deadline": "2026-12-14",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "KNEC 2026: Lomba Esai Nasional untuk SMA dan Mahasiswa, Biaya Rp30 Ribu",
+  "url": "https://www.kabarlomba.com/2026/11/knec-2026-lomba-esai-nasional-untuk-sma.html",
+  "deadline": "2026-12-13",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Poster Digital Nasional PK IMM Yustisia 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-poster-digital-nasional-pk-imm.html",
+  "deadline": "2026-12-07",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Poster Ilmiah Dies Natalis UBT 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-poster-ilmiah-dies-natalis-ubt.html",
+  "deadline": "2026-12-05",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Karya Tulis Ilmiah Nasional Universitas Kadiri 2026: Biaya Mulai Rp10 Ribu",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-karya-tulis-ilmiah-nasional.html",
+  "deadline": "2026-12-12",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Infografis ACCELORA Competition 2026: UMKM Cerdas Finansial",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-infografis-accelora-competition.html",
+  "deadline": "2026-12-20",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Esai ACCELORA Competition 2026: Tema UMKM Cerdas Finansial, Biaya Rp20 Ribu",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-esai-accelora-competition-2026.html",
+  "deadline": "2026-12-20",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "National Legal Opinion Competition PHI 2026/2027: Lomba Legal Opinion Mahasiswa Hukum",
+  "url": "https://www.kabarlomba.com/2026/11/national-legal-opinion-competition-phi.html",
+  "deadline": "2026-12-12",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Poster Digital HAM 2026 Gratis: Kompetisi Kementerian HAM",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-poster-digital-ham-2026-gratis.html",
+  "deadline": "2026-11-26",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Jurnalistik dan Fotografi ESDM 2026 Gratis, Rebut",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-jurnalistik-dan-fotografi-esdm.html",
+  "deadline": "2026-12-09",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Sayembara Desain Logo, Tagline, dan Maskot Kota Kupang 2026",
+  "url": "https://www.kabarlomba.com/2026/11/sayembara-desain-logo-tagline-dan.html",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Esai Nasional Pelajar dan Mahasiswa Poros Muda National Essay Competition 2026 -",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-esai-nasional-pelajar-dan.html",
+  "deadline": "2026-12-18",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Karya Tulis Ilmiah (LKTI) Nasional Mahasiswa Safety Competition 2027 -",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-karya-tulis-ilmiah-lkti-nasional.html",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Desain Logo HUT ke-60 YAMUGER 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-desain-logo-hut-ke-60-yamuger.html",
+  "deadline": "2026-12-20",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Business Plan Mahasiswa UII Digital Business Innovation Challenge 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-business-plan-mahasiswa-uii.html",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Kreasi Festival 2026: Lomba Esai Nasional",
+  "url": "https://www.kabarlomba.com/2026/11/kreasi-festival-2026-lomba-esai.html",
+  "deadline": "2026-12-03",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Kompetisi Video 100 Detik Cerita Panas Bumi 2026",
+  "url": "https://www.kabarlomba.com/2026/11/kompetisi-video-100-detik-cerita-panas.html",
+  "deadline": "2026-12-18",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Video Reels Competition Nasional 2026",
+  "url": "https://www.kabarlomba.com/2026/11/video-reels-competition-nasional-2026.html",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Poster Soedirman Poster Competition #5 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-poster-soedirman-poster.html",
+  "deadline": "2026-12-21",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Video Green Restoration Challenge 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-video-green-restoration-challenge.html",
+  "deadline": "2026-12-04",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Menulis Surat untuk Ibu Pertiwi 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-menulis-surat-untuk-ibu-pertiwi.html",
+  "deadline": "2026-12-12",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba LKTI Nasional 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-lkti-nasional-2026-gratis-untuk.html",
+  "deadline": "2026-11-26",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Poster Nasional DIOSCORIDES Student Competition 2027",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-poster-nasional-dioscorides.html",
+  "deadline": "2026-12-22",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Desain Poster Hari AIDS Sedunia 2026 Gratis untuk Umum di Subang",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-desain-poster-hari-aids-sedunia.html",
+  "deadline": "2026-11-25",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Scientific Research Competition 5 2026: Lomba Esai Ilmiah Nasional",
+  "url": "https://www.kabarlomba.com/2026/11/scientific-research-competition-5-2026.html",
+  "deadline": "2026-11-25",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Esai Kehutanan IPB 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-esai-kehutanan-ipb-2026-gratis.html",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Esai Nasional For Gen Z BMT Beringharjo 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-esai-nasional-for-gen-z-bmt.html",
+  "deadline": "2026-11-25",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "AVISOC 2026: Lomba Artikel Opini dan Poster Internasional",
+  "url": "https://www.kabarlomba.com/2026/11/avisoc-2026-lomba-artikel-opini-dan.html",
+  "deadline": "2026-11-22",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Debat APU PPT 2026 Antar Mahasiswa Hukum",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-debat-apu-ppt-2026-antar.html",
+  "deadline": "2026-11-29",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Artikel Ilmiah Nasional 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-artikel-ilmiah-nasional-2026.html",
+  "deadline": "2026-12-15",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Desain Poster Jakarta Design Connect 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-desain-poster-jakarta-design.html",
+  "deadline": "2026-11-17",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Cerpen Nasional (LOMPENAS) 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-cerpen-nasional-lompenas-2026.html",
+  "deadline": "2026-12-15",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Jurnalistik dan Fotografi Kementerian ESDM 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-jurnalistik-dan-fotografi.html",
+  "deadline": "2026-12-09",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba LKTI Nasional CATAFEST 2026 untuk Siswa SMA/SMK se-Pulau Jawa",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-lkti-nasional-catafest-2026-untuk.html",
+  "deadline": "2026-12-04",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Festival Menulis Puisi Nasional 2026, Lomba Puisi",
+  "url": "https://www.kabarlomba.com/2026/11/festival-menulis-puisi-nasional-2026.html",
+  "deadline": "2026-12-10",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Business Model Canvas NBMC 1.0 2026-2027",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-business-model-canvas-nbmc-10.html",
+  "deadline": "2026-12-05",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Poster Kreatif UMAD 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-poster-kreatif-umad-2026-gratis.html",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Poster Nasional Telkomsel 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-poster-nasional-telkomsel-2026.html",
+  "deadline": "2026-11-23",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Esai Nasional Fiqh Bi'ah 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-esai-nasional-fiqh-biah-2026.html",
+  "deadline": "2026-11-18",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Poster World Sight Day 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-poster-world-sight-day-2026.html",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Paper dan Poster IPFEST 2027",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-paper-dan-poster-ipfest-2027.html",
+  "deadline": "2026-12-11",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Integrity Poster Competition 2026, Lomba Poster Digital Nasional",
+  "url": "https://www.kabarlomba.com/2026/11/integrity-poster-competition-2026-lomba.html",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Essay Competition Smart Nutrition with AI 2026 untuk Mahasiswa Kesehatan",
+  "url": "https://www.kabarlomba.com/2026/11/essay-competition-smart-nutrition-with.html",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Reels Competition Nasional 2026 untuk Mahasiswa Kesehatan",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-reels-competition-nasional-2026.html",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Infografis Nasional Smart Nutrition with AI 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-infografis-nasional-smart.html",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Esai Nasional KREASI FEST 3.0 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-esai-nasional-kreasi-fest-30-2026.html",
+  "deadline": "2026-12-02",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Sayembara Artikel Hari Santri Nasional 2026",
+  "url": "https://www.kabarlomba.com/2026/11/sayembara-artikel-hari-santri-nasional.html",
+  "deadline": "2026-11-15",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Fotografi dan Videografi Gratis HGN Kemenag 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-fotografi-dan-videografi-gratis.html",
+  "deadline": "2026-11-20",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "FESTKOMA 2026: Lomba Puisi dan Artikel Opini Bertema Krisis Iklim",
+  "url": "https://www.kabarlomba.com/2026/11/festkoma-2026-lomba-puisi-dan-artikel.html",
+  "deadline": "2026-11-21",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Poster Nasional STIKSAM 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-poster-nasional-stiksam-2026.html",
+  "deadline": "2026-11-26",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Inovasi Teknologi TEKNOPAK AWARD 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-inovasi-teknologi-teknopak-award.html",
+  "deadline": "2026-11-12",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Karya Tulis Ilmiah Nasional 2027, Pendaftaran Abstrak",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-karya-tulis-ilmiah-nasional-2027.html",
+  "deadline": "2026-11-18",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Karya Tulis Ilmiah Nasional LKTIN CARTS 2027",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-karya-tulis-ilmiah-nasional-lktin.html",
+  "deadline": "2026-12-06",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Sayembara Cerpen Internasional Gratis ISSA-Palestine 2026",
+  "url": "https://www.kabarlomba.com/2026/10/sayembara-cerpen-internasional-gratis.html",
+  "deadline": "2026-11-20",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Karya Tulis Ilmiah Hukum Gratis LAWVOLUTION 2.0 2026",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-karya-tulis-ilmiah-hukum-gratis.html",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Karya Tulis Ilmiah Nasional Pekan Hukum XIV 2026",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-karya-tulis-ilmiah-nasional-pekan.html",
+  "deadline": "2026-11-14",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Poster Nasional ANPC 2026",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-poster-nasional-anpc-2026-total.html",
+  "deadline": "2026-12-18",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Karya Tulis Ilmiah Gratis AKUAVISTA 2026",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-karya-tulis-ilmiah-gratis.html",
+  "deadline": "2026-11-10",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Poster Ilmiah Gratis INOVEST Competition 2026 Tingkat Nasional",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-poster-ilmiah-gratis-inovest.html",
+  "deadline": "2026-11-08",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Eco-Project Competition 2026",
+  "url": "https://www.kabarlomba.com/2026/10/eco-project-competition-2026-gratis.html",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "LKTIN PWT XIV 2027 untuk Mahasiswa, Pendaftaran Abstrak",
+  "url": "https://www.kabarlomba.com/2026/10/lktin-pwt-xiv-2027-untuk-mahasiswa.html",
+  "deadline": "2026-11-18",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Artikel Ilmiah NECSC 2026",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-artikel-ilmiah-necsc-2026-gratis.html",
+  "deadline": "2026-11-08",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Esai UI #AksiCintaBumi 2026 Gratis, Deadline Diperpanjang 8 November",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-esai-ui-aksicintabumi-2026-gratis.html",
+  "deadline": "2026-11-08",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "GenBI Essay Innovation Competition 2026 untuk Mahasiswa, Tema QRIS",
+  "url": "https://www.kabarlomba.com/2026/10/genbi-essay-innovation-competition-2026.html",
+  "deadline": "2026-11-16",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Infografis dan Esai BETF 2026",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-infografis-dan-esai-betf-2026.html",
+  "deadline": "2026-11-12",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Esai PFEC 2026 Gratis untuk Siswa SMA, Deadline 2 November",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-esai-pfec-2026-gratis-untuk-siswa.html",
+  "deadline": "2026-11-02",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Poster Digital DIGTAPRO 2026",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-poster-digital-digtapro-2026.html",
+  "deadline": "2026-11-05",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Business Plan Competition Fisipreneur 2026 untuk Mahasiswa, Deadline 18 November",
+  "url": "https://www.kabarlomba.com/2026/10/business-plan-competition-fisipreneur.html",
+  "deadline": "2026-11-18",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Infografis Bela Negara 2026",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-infografis-bela-negara-2026.html",
+  "deadline": "2026-11-06",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Menulis Esai Dies Natalis ke-61 STPMD APMD 2026",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-menulis-esai-dies-natalis-ke-61.html",
+  "deadline": "2026-11-07",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Call for Paper IKPI 2026",
+  "url": "https://www.kabarlomba.com/2026/10/call-for-paper-ikpi-2026-gratis-hadiah.html",
+  "deadline": "2026-11-06",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Esai Nasional Math for Blue Future 2026",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-esai-nasional-math-for-blue.html",
+  "deadline": "2026-11-05",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "KNKIP 2026: Lomba Karya Ilmiah dan Poster Nasional",
+  "url": "https://www.kabarlomba.com/2026/10/knkip-2026-lomba-karya-ilmiah-dan.html",
+  "deadline": "2026-11-09",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "KIFS National Poster & Infographic Competition 2026",
+  "url": "https://www.kabarlomba.com/2026/10/kifs-national-poster-infographic.html",
+  "deadline": "2026-10-25",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba KTI Tabalong 2026",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-kti-tabalong-2026-gratis-hadiah.html",
+  "deadline": "2026-11-08",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Poster Nasional UII 2026 untuk Siswa SMA/SMK, Deadline 30 Oktober",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-poster-nasional-uii-2026-untuk.html",
+  "deadline": "2026-10-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Artikel KIFC 2026",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-artikel-kifc-2026-gratis-hadiah.html",
+  "deadline": "2026-10-31",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Infografis EcoGeneration 2026",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-infografis-ecogeneration-2026.html",
+  "deadline": "2026-11-03",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "LKTIN EcoGeneration 2026: Lomba KTI Nasional",
+  "url": "https://www.kabarlomba.com/2026/10/lktin-ecogeneration-2026-lomba-kti.html",
+  "deadline": "2026-11-03",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "AKSARA 2026: Lomba Esai Ilmiah",
+  "url": "https://www.kabarlomba.com/2026/10/aksara-2026-lomba-esai-ilmiah-gratis.html",
+  "deadline": "2026-10-31",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "DEC National Essay Competition 2026",
+  "url": "https://www.kabarlomba.com/2026/10/dec-national-essay-competition-2026.html",
+  "deadline": "2026-10-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Poster Andalas Islamic Fair 2026",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-poster-andalas-islamic-fair-2026.html",
+  "deadline": "2026-10-20",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "National Heroes Competition (NHC) 2026 untuk SD hingga",
+  "url": "https://www.kabarlomba.com/2025/06/olimpiade-fosnas.html",
+  "deadline": "2026-10-31",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Esai Nasional Gempita Nusantara #3 2026",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-esai-nasional-gempita-nusantara-3.html",
+  "deadline": "2026-11-07",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Mascot Design Competition 2026",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-mascot-design-competition-2026.html",
+  "deadline": "2026-11-05",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Esai AGRIVITION PENA 2026",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-esai-agrivition-pena-2026-total.html",
+  "deadline": "2026-10-21",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Sayembara Logo Baru AMPHURI 2026",
+  "url": "https://www.kabarlomba.com/2026/10/sayembara-logo-baru-amphuri-2026-gratis.html",
+  "deadline": "2026-10-31",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Menulis Cerpen Nasional PBSI UMK 2026",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-menulis-cerpen-nasional-pbsi-umk.html",
+  "deadline": "2026-11-21",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Karya Tulis Ilmiah Nasional GEOSAC 2027 untuk Mahasiswa, Deadline 31 Oktober",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-karya-tulis-ilmiah-nasional.html",
+  "deadline": "2026-10-31",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Poster Sumpah Pemuda 2026 Gratis untuk Umum, Deadline 22 Oktober",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-poster-sumpah-pemuda-2026-gratis.html",
+  "deadline": "2026-10-22",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Poster Design 2026 untuk Pelajar Usia 12–18 Tahun",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-poster-design-2026-untuk-pelajar.html",
+  "deadline": "2026-10-28",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Esai Nasional 2026 Gratis untuk Mahasiswa, Deadline 22 Oktober",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-esai-nasional-2026-gratis-untuk.html",
+  "deadline": "2026-10-22",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Esai Nasional UP45 2026",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-esai-nasional-up45-2026-untuk.html",
+  "deadline": "2026-10-15",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Resensi Buku dan Poster Nasional DIGIHISTORIA 2026 Gratis, Deadline 23 Oktober",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-resensi-buku-dan-poster-nasional.html",
+  "deadline": "2026-10-23",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Esai Ilmiah Nasional MEDINOVA 2026",
+  "url": "https://www.kabarlomba.com/2026/10/lomba-esai-ilmiah-nasional-medinova.html",
+  "deadline": "2026-10-15",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "PGMI EDUCREATION 2027",
+  "url": "https://silomba.id/lomba/pgmi-educreation-2027-3",
+  "deadline": "2026-12-23",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Olimpiade Fisika Indonesia (OFI) 2027",
+  "url": "https://silomba.id/lomba/olimpiade-fisika-indonesia-ofi-2027",
+  "deadline": "2026-12-22",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Public Speaking Tingkat Nasional Ayra Academy",
+  "url": "https://silomba.id/lomba/lomba-public-speaking-tingkat-nasional-ayra-academy",
+  "deadline": "2026-12-23",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Soedirman Poster Competition #5",
+  "url": "https://silomba.id/lomba/soedirman-poster-competition-5-3",
+  "deadline": "2026-12-21",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "KAMIKAZE INOVASTRA 2026",
+  "url": "https://silomba.id/lomba/kamikaze-inovastra-2026-2",
+  "deadline": "2026-12-20",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "KARST 9.0 COMPETITION",
+  "url": "https://silomba.id/lomba/karst-90-competition",
+  "deadline": "2026-12-20",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Kompetisi Konten Digital untuk Pariwisata",
+  "url": "https://silomba.id/lomba/kompetisi-konten-digital-untuk-pariwisata-1",
+  "deadline": "2026-12-15",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Tahfidz Al-Qur'an Online Nasional Ke-V YAA 2026",
+  "url": "https://silomba.id/lomba/lomba-tahfidz-al-quran-online-nasional-ke-v-yaa-2026",
+  "deadline": "2026-12-01",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Poster Competition METRICS MATANA 2027",
+  "url": "https://silomba.id/lomba/poster-competition-metrics-matana-2027",
+  "deadline": "2025-01-05",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Video Creative Competition",
+  "url": "https://silomba.id/lomba/video-creative-competition",
+  "deadline": "2025-01-05",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Kamikaze Inovastra 2026",
+  "url": "https://silomba.id/lomba/kamikaze-inovastra-2026-1",
+  "deadline": "2026-12-15",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "LOMBA VIDEO KREATIF 2027",
+  "url": "https://silomba.id/lomba/lomba-video-kreatif-2027",
+  "deadline": "2026-12-20",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "LOMBA POSTER & VIDEO EDUKASI UPG 2026",
+  "url": "https://silomba.id/lomba/lomba-poster-video-edukasi-upg-2026",
+  "deadline": "2026-12-15",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "RAFFLESIA NATIONAL SCIENTIFIC COMPETITION (RNASE) 2026",
+  "url": "https://silomba.id/lomba/rafflesia-national-scientific-competition-rnase-2026",
+  "deadline": "2026-12-12",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Menulis Blog Scollab Library Fest",
+  "url": "https://silomba.id/lomba/lomba-menulis-blog-scollab-library-fest",
+  "deadline": "2026-12-18",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Festival UMKM 4.0",
+  "url": "https://silomba.id/lomba/festival-umkm-40",
+  "deadline": "2026-12-16",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "LOMBA DESAIN POSTER NASIONAL FESTARA 28",
+  "url": "https://silomba.id/lomba/lomba-desain-poster-nasional-festara-28",
+  "deadline": "2026-12-15",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "PIDATO Competition Dies Natalis ke-4 Politeknik Siber Cerdika Internasional",
+  "url": "https://silomba.id/lomba/pidato-competition-dies-natalis-ke-4-politeknik-siber-cerdika-internasional",
+  "deadline": "2026-12-10",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Karya Tulis Ilmiah (KTI) UNMA 2026",
+  "url": "https://silomba.id/lomba/lomba-karya-tulis-ilmiah-kti-unma-2026",
+  "deadline": "2026-12-17",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Puisi Untuk Ibu",
+  "url": "https://silomba.id/lomba/lomba-puisi-untuk-ibu-1",
+  "deadline": "2026-12-22",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Soedirman Poster Competition #5",
+  "url": "https://silomba.id/lomba/soedirman-poster-competition-5-2",
+  "deadline": "2026-12-13",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "EKSPERIA 4 National Journalism Competition 2026",
+  "url": "https://silomba.id/lomba/eksperia-4-national-journalism-competition-2026",
+  "deadline": "2026-12-02",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "BTN Housingpreneur Batch 3",
+  "url": "https://silomba.id/lomba/btn-housingpreneur-batch-3-1",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Desain Poster KPI UNSIQ",
+  "url": "https://silomba.id/lomba/lomba-desain-poster-kpi-unsiq",
+  "deadline": "2026-12-05",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "LOMBA VIDEO EDUKASI KREATIF #1",
+  "url": "https://silomba.id/lomba/lomba-video-edukasi-kreatif-1-1",
+  "deadline": "2026-12-14",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Desain Infografis",
+  "url": "https://silomba.id/lomba/lomba-desain-infografis-1",
+  "deadline": "2026-12-04",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "SMART MATHEMATIC CONTEST (SMC) 2026",
+  "url": "https://silomba.id/lomba/smart-mathematic-contest-smc-2026",
+  "deadline": "2026-12-18",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "FESTARA 28 Lomba Tingkat Nasional",
+  "url": "https://silomba.id/lomba/festara-28-lomba-tingkat-nasional",
+  "deadline": "2026-12-15",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Capture ITS Flag 2026",
+  "url": "https://silomba.id/lomba/capture-its-flag-2026",
+  "deadline": "2026-12-02",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Festival Bulan Bahasa Tadris Bahasa Indonesia 2026",
+  "url": "https://silomba.id/lomba/festival-bulan-bahasa-tadris-bahasa-indonesia-2026",
+  "deadline": "2026-11-29",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Poster Dies Natalis Fakultas Teknik Universitas Sarjanawiyata Tamansiswa",
+  "url": "https://silomba.id/lomba/lomba-poster-dies-natalis-fakultas-teknik-universitas-sarjanawiyata-tamansiswa",
+  "deadline": "2026-12-03",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "SENSORIA",
+  "url": "https://silomba.id/lomba/sensoria",
+  "deadline": "2026-12-04",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "OLIMPIADE SISWA INDONESIA 2026",
+  "url": "https://silomba.id/lomba/olimpiade-siswa-indonesia-2026-1",
+  "deadline": "2026-11-27",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "LOMBA POSTER KREATIF UMAD 2026",
+  "url": "https://silomba.id/lomba/lomba-poster-kreatif-umad-2026-1",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "SAYEMBARA DESAIN LOGO CV SELARAS TIRTA KARYA",
+  "url": "https://silomba.id/lomba/sayembara-desain-logo-cv-selaras-tirta-karya",
+  "deadline": "2026-12-10",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "LOMBA VIDEO COMPETITION KAWAN BAIK INCLUSIVE DAY 2026",
+  "url": "https://silomba.id/lomba/lomba-video-competition-kawan-baik-inclusive-day-2026",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Airlangga National Poster Competition 2026",
+  "url": "https://silomba.id/lomba/airlangga-national-poster-competition-2026-3",
+  "deadline": "2026-12-18",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Sayembara Desain Logo Festival Gunung Slamet 2027",
+  "url": "https://silomba.id/lomba/sayembara-desain-logo-festival-gunung-slamet-2027",
+  "deadline": "2026-12-10",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "USH AI VIDEO COMPETITION 2026",
+  "url": "https://silomba.id/lomba/ush-ai-video-competition-2026-1",
+  "deadline": "2026-12-18",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Infografis Eduwara",
+  "url": "https://silomba.id/lomba/lomba-infografis-eduwara",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "The 28th Indonesia Accounting Fair (IAF) 2026",
+  "url": "https://silomba.id/lomba/the-28th-indonesia-accounting-fair-iaf-2026",
+  "deadline": "2026-12-19",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "KOMPETISI DESAIN T-SHIRT BAGEL COFFEE COMPANY 2026",
+  "url": "https://silomba.id/lomba/kompetisi-desain-t-shirt-bagel-coffee-company-2026",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "The Story of Rupiah 2026",
+  "url": "https://silomba.id/lomba/the-story-of-rupiah-2026",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Desain Infografis SUNAFEST 2026",
+  "url": "https://silomba.id/lomba/lomba-desain-infografis-sunafest-2026",
+  "deadline": "2026-11-22",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "TECHNOVA 2026",
+  "url": "https://silomba.id/lomba/technova-2026",
+  "deadline": "2026-12-19",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "INKLUFEST UI 2026",
+  "url": "https://silomba.id/lomba/inklufest-ui-2026-1",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Desain Poster Digital",
+  "url": "https://silomba.id/lomba/lomba-desain-poster-digital-2",
+  "deadline": "2026-11-29",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Fotografi Kocak Fest 2026",
+  "url": "https://silomba.id/lomba/lomba-fotografi-kocak-fest-2026-1",
+  "deadline": "2026-11-25",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Solar Challenge 2026",
+  "url": "https://silomba.id/lomba/solar-challenge-2026",
+  "deadline": "2026-11-24",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Enduro Stories Challenge 2026",
+  "url": "https://silomba.id/lomba/enduro-stories-challenge-2026",
+  "deadline": "2026-10-25",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Mapel (Mata Pelajaran) HUT ke-44 SMP Negeri 1 Sumber",
+  "url": "https://silomba.id/lomba/lomba-mapel-mata-pelajaran-hut-ke-44-smp-negeri-1-sumber",
+  "deadline": "2026-11-15",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Sayembara Desain City Branding & Maskot Kota Kupang 2026",
+  "url": "https://silomba.id/lomba/sayembara-desain-city-branding-maskot-kota-kupang-2026",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "LOMBA ONLINE CCEO",
+  "url": "https://silomba.id/lomba/lomba-online-cceo-1",
+  "deadline": "2026-11-24",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Kompetisi Video 100 Detik Cerita Panas Bumi",
+  "url": "https://silomba.id/lomba/kompetisi-video-100-detik-cerita-panas-bumi",
+  "deadline": "2026-12-18",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "NEXUS COMPETITION 2026",
+  "url": "https://silomba.id/lomba/nexus-competition-2026",
+  "deadline": "2026-11-16",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "SIGAP DESIGN 2026",
+  "url": "https://silomba.id/lomba/sigap-design-2026",
+  "deadline": "2026-11-22",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Poster Digital Provinsi Lampung Gelombang 2",
+  "url": "https://silomba.id/lomba/lomba-poster-digital-provinsi-lampung-gelombang-2",
+  "deadline": "2026-11-22",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "SOEDIRMAN SUSTAINABLE NATIONAL ESSAY COMPETITION (SASTEC ESAI NUSANTARA) 2026",
+  "url": "https://silomba.id/lomba/soedirman-sustainable-national-essay-competition-sastec-esai-nusantara-2026",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "LOMBA KARYA TULIS ILMIAH GOVERA",
+  "url": "https://silomba.id/lomba/lomba-karya-tulis-ilmiah-govera",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "CYBRO GUARDIAN OF THE EARTH FAN ART COMPETITION",
+  "url": "https://silomba.id/lomba/cybro-guardian-of-the-earth-fan-art-competition",
+  "deadline": "2026-11-25",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Vlog untuk Guru PAI 2026",
+  "url": "https://silomba.id/lomba/lomba-vlog-untuk-guru-pai-2026",
+  "deadline": "2026-11-16",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Desain Sampul Antologi Cerpen 'Lingkar Cerita' 2026",
+  "url": "https://silomba.id/lomba/lomba-desain-sampul-antologi-cerpen-lingkar-cerita-2026",
+  "deadline": "2026-11-20",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Infografis Statistik Pekan ASTRA I 2026",
+  "url": "https://silomba.id/lomba/lomba-infografis-statistik-pekan-astra-i-2026",
+  "deadline": "2026-11-25",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Video Kreasi TikTok",
+  "url": "https://silomba.id/lomba/lomba-video-kreasi-tiktok",
+  "deadline": "2026-12-04",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "KOMPETISI PELAJAR NUSANTARA (KPNU) 2026",
+  "url": "https://silomba.id/lomba/kompetisi-pelajar-nusantara-kpnu-2026",
+  "deadline": "2026-12-11",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "NATIONAL ACADEMIC EXCELLENCE",
+  "url": "https://silomba.id/lomba/national-academic-excellence",
+  "deadline": "2026-12-12",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "LOMBA MEMINDAHKAN BOLA Asia Best ke-45",
+  "url": "https://silomba.id/lomba/lomba-memindahkan-bola-asia-best-ke-45",
+  "deadline": "2026-11-28",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "KOMPETISI DAI SEJUTA MIMBAR 2026",
+  "url": "https://silomba.id/lomba/kompetisi-dai-sejuta-mimbar-2026",
+  "deadline": "2026-11-22",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "KOMPETISI AKADEMI SISWA INDONESIA (KASI)",
+  "url": "https://silomba.id/lomba/kompetisi-akademi-siswa-indonesia-kasi",
+  "deadline": "2026-11-05",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "ASEAN Virtual Student Opinion Competition (AVISOC) 2026",
+  "url": "https://silomba.id/lomba/asean-virtual-student-opinion-competition-avisoc-2026",
+  "deadline": "2026-11-22",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Video Pendek Spesial Hari Guru Nasional 2026",
+  "url": "https://silomba.id/lomba/lomba-video-pendek-spesial-hari-guru-nasional-2026",
+  "deadline": "2026-11-30",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "GEMMA 2026 (Gebyar Musabaqah MA Ma'arif NU Assa'adah)",
+  "url": "https://silomba.id/lomba/gemma-2026-gebyar-musabaqah-ma-maarif-nu-assaadah",
+  "deadline": "2026-11-15",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lomba Poster Dies Natalis ke-20 STIKES Pemkab Jombang 2026: Nasional",
+  "url": "https://www.kabarlomba.com/2026/12/lomba-poster-dies-natalis-ke-20-stikes.html",
+  "deadline": "2026-12-25",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Berbayar",
+  "ringkasan": "STIKES Pemkab Jombang menyelenggarakan kompetisi desain poster nasional dalam rangka memperingati Dies Natalis ke-20 tahun 2026. Kegiatan ini menjadi wadah bagi generasi…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Lomba Esai Ilmiah Mukernas BEM Pesantren 2026 Gratis: 6 Subtema",
+  "url": "https://www.kabarlomba.com/2026/12/lomba-esai-ilmiah-mukernas-bem.html",
+  "deadline": "2026-12-25",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "Pesantren memiliki peran penting dalam membangun peradaban melalui pendidikan, pengembangan ilmu pengetahuan, pemberdayaan ekonomi, dan transformasi sosial. Untuk…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "IDN IT FEST 2026",
+  "url": "https://silomba.id/lomba/idn-it-fest-2026-2",
+  "deadline": "2026-12-25",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus pelajar"
+ },
+ {
+  "judul": "Cipta Karya Tingkat Nasional (Royalti 10 Juta)",
+  "url": "https://lombakita.com/competitions/info-lomba/cipta-karya-tingkat-nasional-royalti-10-juta",
+  "deadline": "2026-12-25",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Penerbit Antero",
+  "biaya": "Gratis",
+  "ringkasan": "",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Lomba Poster dan Logo FKIP UST Yogyakarta 2026",
+  "url": "https://www.kabarlomba.com/2026/12/lomba-poster-dan-logo-fkip-ust.html",
+  "deadline": "2026-12-27",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus pelajar"
+ },
+ {
+  "judul": "Pemuda Internasional Pidato Competition #3",
+  "url": "https://silomba.id/lomba/pemuda-internasional-pidato-competition-3",
+  "deadline": "2026-12-27",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "H-7 PENUTUPAN NORMAL WAVE! Punya ide hebat dan berani menyuarakannya? Saatnya tunjukkan kemampuanmu melalui Pemuda Internasional Pidato Competition 3! Hadiah jutaan…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "OLIMNAS 2026 - Olimpiade Nasional 2026",
+  "url": "https://lombakita.com/competitions/info-lomba/olimnas-2026-olimpiade-nasional-2026",
+  "deadline": "2026-12-27",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Olimnas.id",
+  "biaya": "Gratis",
+  "ringkasan": "",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Event Menulis Nasional (Royalti 10 Juta)",
+  "url": "https://lombakita.com/competitions/info-lomba/event-menulis-nasional-royalti-10-juta",
+  "deadline": "2026-12-27",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Penerbit Generasi",
+  "biaya": "Gratis",
+  "ringkasan": "",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Lomba Desain Poster Publik Nasional BKMI Untan 2026",
+  "url": "https://www.kabarlomba.com/2026/12/lomba-desain-poster-publik-nasional.html",
+  "deadline": "2026-12-28",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "Badan Kerohanian Mahasiswa Islam (BKMI) Universitas Tanjungpura (Untan) menggelar Lomba Desain Poster Publik Nasional dalam rangka memperingati Milad ke-45 BKMI Untan…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Lomba Cipta Puisi Jaga Indonesia 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-cipta-puisi-jaga-indonesia-2026.html",
+  "deadline": "2026-12-28",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Berbayar",
+  "ringkasan": "",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Lomba Karya Tulis Ilmiah Nasional 2026 untuk Mahasiswa, Peluang Publikasi Jurnal Open Access",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-karya-tulis-ilmiah-nasional-2026.html",
+  "deadline": "2026-12-28",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Berbayar",
+  "ringkasan": "Bagi kamu mahasiswa yang memiliki minat dalam penelitian, analisis kebijakan, dan pengembangan gagasan akademis, ada kesempatan menarik melalui Lomba Karya Tulis Ilmiah…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Lomba Puisi Nasional #2 2026 Gratis?",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-puisi-nasional-2-2026-gratis.html",
+  "deadline": "2026-12-28",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Berbayar",
+  "ringkasan": "",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Business Plan Competition - Management Innovation Festival (MIFI)",
+  "url": "https://silomba.id/lomba/business-plan-competition---management-innovation-festival-mifi",
+  "deadline": "2026-12-28",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "BUSINESS PLAN COMPETITION IS HERE! Punya ide bisnis inovatif dan ingin mengembangkannya menjadi peluang nyata? Inilah saatnya kamu dan tim menunjukkan potensi terbaik…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "FORWARD to 2027: Lomba Video Kreatif",
+  "url": "https://silomba.id/lomba/forward-to-2027-lomba-video-kreatif",
+  "deadline": "2026-12-28",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "LOMBA VIDEO KREATIF FORWARD to 2027 Indo-Pacific Strategic Intelligence (ISI) mengadakan kompetisi FORWARD to 2027: Lomba Video Kreatif. Tema Jika Aku Menjadi Menteri…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Innobiz Challenge",
+  "url": "https://lombakita.com/competitions/info-lomba/innobiz-challenge",
+  "deadline": "2026-12-28",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Politeknik Caltex Riau",
+  "biaya": "Rp 45.000",
+  "ringkasan": "",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "BINATION Vol. 6.0 UNIBI National Business Plan Competition",
+  "url": "https://lombakita.com/competitions/info-lomba/bination-vol-6-0-unibi-national-business-plan-competition",
+  "deadline": "2026-12-30",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "EXCMA UNIBI",
+  "biaya": "Rp 100.000",
+  "ringkasan": "",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Lomba Menulis Karya Ilmiah Sejarah Masjid Kemayoran Surabaya 2026",
+  "url": "https://www.kabarlomba.com/2026/12/lomba-menulis-karya-ilmiah-sejarah.html",
+  "deadline": "2026-12-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "FSTORIA 2026 UAI: Lomba Esai, Fotografi, Poster, dan Mobile Legends",
+  "url": "https://www.kabarlomba.com/2026/12/fstoria-2026-uai-lomba-esai-fotografi.html",
+  "deadline": "2026-12-31",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus pelajar"
+ },
+ {
+  "judul": "Lomba Artikel Opini UKPM-WP 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-artikel-opini-ukpm-wp-2026-untuk.html",
+  "deadline": "2026-12-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Berbayar",
+  "ringkasan": "Bagi kamu yang sedang mencari lomba kepenulisan terbaru, khususnya lomba opini , ada kesempatan menarik dari Universitas Bung Hatta. Dalam rangka memperingati Dies…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Sayembara Puisi Nasional bertema Umrah",
+  "url": "https://silomba.id/lomba/sayembara-puisi-nasional-bertema-umrah",
+  "deadline": "2026-12-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "GRATIS PENDAFTARAN & SEMUA KARYA DIBUKUKAN SAYEMBARA PUISI NASIONAL Punya kerinduan mendalam pada Tanah Suci atau kisah menyentuh seputar ibadah Umrah? Tuangkan rasa dan…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "NACHIO 2026 (National Academic Achievement Competition)",
+  "url": "https://silomba.id/lomba/nachio-2026-national-academic-achievement-competition",
+  "deadline": "2027-01-02",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "SPECIAL COLLABORATION IS HERE! SIAP JADI JUARA DAN TERBANG KE SINGAPURA? PATERON OLYMPIADE X SAINSFES X PUSPRESINDO X GLOBAL MIND mempersembahkan NACHIO 2026 (National…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Lomba Video Inspirasi Aksi Nyata",
+  "url": "https://silomba.id/lomba/lomba-video-inspirasi-aksi-nyata",
+  "deadline": "2027-01-03",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Berbayar",
+  "ringkasan": "OPEN REGISTRATION! LOMBA VIDEO INSPIRASI AKSI NYATA Tingkat Nasional Halo, Sobat Inspiratif! UKM Bakti Care STIM Budi Bakti mengajak seluruh pelajar, mahasiswa, dan…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Einstein Science Competition 2027",
+  "url": "https://silomba.id/lomba/einstein-science-competition-2027",
+  "deadline": "2027-01-04",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "Kesempatan menguji kemampuan akademik hadir melalui Einstein Science Competition 2027. Kompetisi nasional ini menghadirkan bidang IPA, Matematika, Biologi, Fisika, dan…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "COCOMATH 2027",
+  "url": "https://silomba.id/lomba/cocomath-2027",
+  "deadline": "2027-01-04",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "OPEN REGISTRATION COCOMATH 2027 \"Math Beyond Border, Culture Beyond Time\" Hello, Math Enthusiasts! Siap menunjukkan kemampuan dan kreativitasmu di dunia matematika?…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Tech League 2026",
+  "url": "https://lombakita.com/competitions/info-lomba/tech-league-2026",
+  "deadline": "2027-01-04",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "GDGoC IPB University",
+  "biaya": "Rp 79.000",
+  "ringkasan": "",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Paper & Poster Competition PRIME 2027 SPE UB SC",
+  "url": "https://www.kabarlomba.com/2026/12/paper-poster-competition-prime-2027-spe.html",
+  "deadline": "2027-01-05",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "Society of Petroleum Engineers Universitas Brawijaya Student Chapter (SPE UB SC) kembali menyelenggarakan ajang bergengsi Paper & Poster Competition (PPC) PRIME 2027…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "NARASI 2027: Lomba Esai Nasional Mahasiswa, 8 Kategori",
+  "url": "https://www.kabarlomba.com/2026/12/narasi-2027-lomba-esai-nasional.html",
+  "deadline": "2027-01-05",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "Yayasan Inteleksa Tuas Indonesia kembali menghadirkan National Academic Research and Essay Competition (NARASI) 2027. Kompetisi esai ilmiah tingkat nasional ini menjadi…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "DESCOM 2027: Lomba Esai Ilmiah Internasional",
+  "url": "https://www.kabarlomba.com/2026/11/descom-2027-lomba-esai-ilmiah.html",
+  "deadline": "2027-01-05",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus pelajar"
+ },
+ {
+  "judul": "Lomba Infografis INVISCO BEM FISIP UNTAN 2027",
+  "url": "https://www.kabarlomba.com/2026/12/lomba-infografis-invisco-bem-fisip.html",
+  "deadline": "2027-01-07",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "Badan Eksekutif Mahasiswa Fakultas Ilmu Sosial dan Ilmu Politik Universitas Tanjungpura (BEM FISIP UNTAN) menyelenggarakan lomba infografis bertajuk INVISCO (Information…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "OSBN 7.0",
+  "url": "https://silomba.id/lomba/osbn-70",
+  "deadline": "2027-01-07",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus pelajar"
+ },
+ {
+  "judul": "Lomba Poster K3 STIKES YKY Yogyakarta 2027",
+  "url": "https://www.kabarlomba.com/2026/12/lomba-poster-k3-stikes-yky-yogyakarta.html",
+  "deadline": "2027-01-08",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "Dalam rangka memperingati Bulan K3 Nasional 2027, STIKES YKY Yogyakarta menyelenggarakan kompetisi desain poster yang terbuka bagi masyarakat umum. Kegiatan ini menjadi…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "DENTINE 2027 International Poster Competition: Lomba Poster Internasional",
+  "url": "https://www.kabarlomba.com/2026/11/dentine-2027-international-poster.html",
+  "deadline": "2027-01-08",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus pelajar"
+ },
+ {
+  "judul": "Lomba Poster Digital SiberFest 2027",
+  "url": "https://www.kabarlomba.com/2026/12/lomba-poster-digital-siberfest-2027.html",
+  "deadline": "2027-01-09",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus pelajar"
+ },
+ {
+  "judul": "Perlombaan Desain Poster Siber Fest 2027",
+  "url": "https://silomba.id/lomba/perlombaan-desain-poster-siber-fest-2027",
+  "deadline": "2027-01-09",
+  "status": "cek",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "Punya ide visual yang out of the box? Saatnya karya desainmu bersinar dan raih hadiah JUTAAN RUPIAH! Dalam rangka Dies Natalis Poltek SCI Ke-4 & Siber Fest, ikuti…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "KREAFEST 2027 — NASIONAL KREATIF FESTIVAL",
+  "url": "https://silomba.id/lomba/kreafest-2027-nasional-kreatif-festival",
+  "deadline": "2027-01-10",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "OPEN REGISTRATION KREAFEST 2027 The Future Belongs to Those Who Dare to Create! Di tengah dunia yang semakin canggih, ketika teknologi mampu menciptakan hampir…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "INFOGRAPHIC COMPETITION 2027",
+  "url": "https://silomba.id/lomba/infographic-competition-2027-1",
+  "deadline": "2027-01-10",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus pelajar"
+ },
+ {
+  "judul": "CORNEA 2026: Olimpiade Kedokteran Dasar, Video Edukasi dan Poster Edukasi",
+  "url": "https://lombakita.com/competitions/info-lomba/cornea-2026-olimpiade-kedokteran-dasar-video-edukasi-dan-poster-edukasi",
+  "deadline": "2027-01-12",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Fakultas Kedokteran Universitas Nahdlatul Ulama",
+  "biaya": "",
+  "ringkasan": "",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Commistra Kompetisi",
+  "url": "https://silomba.id/lomba/commistra-kompetisi",
+  "deadline": "2027-01-13",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "GRATIS buat 5 tim pertama! Sumpah, ini sayang banget kalau sampe kelewat. Commistra Kompetisi balik lagi! Kompetisi ekonomi skala nasional, buat semua anak ekonomi di…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Olimpiade Saintis Nasional",
+  "url": "https://silomba.id/lomba/olimpiade-saintis-nasional",
+  "deadline": "2027-01-14",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus pelajar"
+ },
+ {
+  "judul": "Lomba Edukasi Kesehatan Dies Natalis STIKES Notokusumo 2027 Gratis: Video, Poster, Esai",
+  "url": "https://www.kabarlomba.com/2026/12/lomba-edukasi-kesehatan-dies-natalis.html",
+  "deadline": "2027-01-15",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus pelajar"
+ },
+ {
+  "judul": "Statistical Literacy Poster Competition 2026–2027",
+  "url": "https://www.kabarlomba.com/2026/11/statistical-literacy-poster-competition.html",
+  "deadline": "2027-01-15",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Berbayar",
+  "ringkasan": "",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "National Business Plan & Essay Competition 2027",
+  "url": "https://silomba.id/lomba/national-business-plan-essay-competition-2027",
+  "deadline": "2027-01-15",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "InspireX Summit Fest Chapter Bandung resmi dibuka! National Business Plan & Essay Competition 2027 oleh Eduact Creative Hub x BINUS Bandung - Paskal Campus. Tema…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Lomba Pidato Melayu Culture Festival Vol. 2",
+  "url": "https://silomba.id/lomba/lomba-pidato-melayu-culture-festival-vol-2",
+  "deadline": "2027-01-15",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus pelajar"
+ },
+ {
+  "judul": "DINUS ELECTRICAL COMPETITION (DELCOM) 5.0",
+  "url": "https://silomba.id/lomba/dinus-electrical-competition-delcom-50",
+  "deadline": "2027-01-15",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus pelajar"
+ },
+ {
+  "judul": "Open Competition Young Innovations, Future Creators",
+  "url": "https://silomba.id/lomba/open-competition-young-innovations-future-creators",
+  "deadline": "2027-01-15",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus pelajar"
+ },
+ {
+  "judul": "WISE Competition 2027: Lomba Esai Nasional Mahasiswa, Biaya Mulai Rp15 Ribu",
+  "url": "https://www.kabarlomba.com/2026/12/wise-competition-2027-lomba-esai.html",
+  "deadline": "2027-01-16",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Berbayar",
+  "ringkasan": "Himpunan Mahasiswa Pendidikan Ekonomi (HMPE) Universitas PGRI Wiranegara kembali mengadakan WISE (Wiranegara National Essay on Economics Education) Competition 2027…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "DINACOM 12.0 (Dinus Application Competition)",
+  "url": "https://silomba.id/lomba/dinacom-120-dinus-application-competition",
+  "deadline": "2027-01-17",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Berbayar",
+  "ringkasan": "ITS OFFICIAL! DINACOM 12.0 IS HERE! Bagaimana jadinya jika warisan budaya dipacu dengan kecepatan inovasi digital? Lewat DINACOM 12.0, kami nantang kamu dan tim buat…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Lomba Esai KOMPASIA 2026 BU Undip",
+  "url": "https://www.kabarlomba.com/2026/12/lomba-esai-kompasia-2026-bu-undip.html",
+  "deadline": "2027-01-18",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus pelajar"
+ },
+ {
+  "judul": "Lomba Poster Infografis RDK UGM 1448 H 2027",
+  "url": "https://www.kabarlomba.com/2026/12/lomba-poster-infografis-rdk-ugm-1448-h.html",
+  "deadline": "2027-01-18",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "Ramadhan di Kampus (RDK) Universitas Gadjah Mada kembali menggelar Lomba Poster Infografis RDK Competition 1448 H . Ajang lomba poster yang masuk dalam rangkaian lomba…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Lomba Esai RDK UGM 1448 H 2027",
+  "url": "https://www.kabarlomba.com/2026/12/lomba-esai-rdk-ugm-1448-h-2027-pelajar.html",
+  "deadline": "2027-01-18",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "Ramadhan di Kampus (RDK) Universitas Gadjah Mada menghadirkan Lomba Esai RDK Competition 1448 H . Ajang lomba esai yang termasuk rangkaian lomba islami ini dilaksanakan…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Kompetisi Baca Puisi Nasional 2027",
+  "url": "https://www.kabarlomba.com/2026/11/kompetisi-baca-puisi-nasional-2027.html",
+  "deadline": "2027-01-18",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Berbayar",
+  "ringkasan": "Puisi bukan sekadar rangkaian kata, melainkan media untuk menyampaikan perasaan, pemikiran, dan pesan melalui kekuatan bahasa. Kemampuan membacakan puisi dengan…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Eudaimoniart 5.0 International Art Competition",
+  "url": "https://lombakita.com/competitions/info-lomba/eudaimoniart-5-0-international-art-competition",
+  "deadline": "2027-01-20",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Student Union Psychology Universitas Ciputra Surabaya",
+  "biaya": "Rp 60.000",
+  "ringkasan": "",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "KOMPETISI SAINS BIOLOGI OSAGI XVII 2027",
+  "url": "https://silomba.id/lomba/kompetisi-sains-biologi-osagi-xvii-2027",
+  "deadline": "2027-01-22",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "KOMPETISI SAINS BIOLOGI OSAGI XVII 2027 Himpunan Mahasiswa Pendidikan Biologi (HIMAPBIO) FKIP Universitas Mulawarman kembali menghadirkan OSAGI XVII 2027, ajang…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Olimpiade Pelajar Unggul (OPU) 2027",
+  "url": "https://silomba.id/lomba/olimpiade-pelajar-unggul-opu-2027",
+  "deadline": "2027-01-22",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus pelajar"
+ },
+ {
+  "judul": "Lomba Esai Jurnalistik VINATION #5 2027",
+  "url": "https://www.kabarlomba.com/2026/12/lomba-esai-jurnalistik-vination-5-2027.html",
+  "deadline": "2027-01-24",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "UKM Pers Mahasiswa Visi Universitas Pendidikan Ganesha (Undiksha) menyelenggarakan Lomba VINATION 5 berupa lomba esai jurnalistik dengan tema \"Beyond the Words: Ideas…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Lomba Esai Eropa 2026",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-esai-eropa-2026-hadiah-trip-ke-6.html",
+  "deadline": "2027-01-25",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Berbayar",
+  "ringkasan": "Ada kesempatan menarik bagi kamu yang memiliki minat dalam dunia kepenulisan dan ingin mendapatkan pengalaman internasional. Global Youth Action menyelenggarakan Lomba…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "SCIENCE FAIR 2027",
+  "url": "https://silomba.id/lomba/science-fair-2027",
+  "deadline": "2027-01-25",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "Saatnya ide, kreativitas, dan inovasimu mengambil bagian dalam menciptakan masa depan yang lebih baik! Ikatan Pelajar Sains Nusantara (IPSN) menghadirkan SCIENCE FAIR…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "JECS 2027 Video Competition",
+  "url": "https://silomba.id/lomba/jecs-2027-video-competition",
+  "deadline": "2027-01-29",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "Bikin Reels maks. 60 detik, menangkan total hadiah Rp10.000.000! JECS 2027 Video Competition hadir buat kamu yang siap cerita tentang adaptasi, peluang, dan bertumbuh di…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Golden Quill 2027: Lomba Esai Nasional",
+  "url": "https://www.kabarlomba.com/2026/12/golden-quill-2027-lomba-esai-nasional.html",
+  "deadline": "2027-01-30",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Berbayar",
+  "ringkasan": "Aksa Inovasi Indonesia bekerja sama dengan Pusat Bisnis Nasional (Pusbisnas) menghadirkan GOLDEN QUILL 2027 - National Essay Competition. Kompetisi tingkat nasional ini…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Lomba Esai Nasional IYIEC 2027",
+  "url": "https://www.kabarlomba.com/2026/12/lomba-esai-nasional-iyiec-2027-pelajar.html",
+  "deadline": "2027-01-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "Ajang Gagasan Indonesia menghadirkan lomba esai tingkat nasional bertajuk Indonesia Youth Innovation Essay Competition (IYIEC) 2027 . Kompetisi ini diselenggarakan 100%…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Kela Esai Nasional Competition 2026: Lomba Esai",
+  "url": "https://www.kabarlomba.com/2026/12/kela-esai-nasional-competition-2026.html",
+  "deadline": "2027-01-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "Kela Academy bersama Lombamahasiswa.id kembali menghadirkan kompetisi penulisan tingkat nasional melalui Kela Esai Nasional Competition 2026. Mengangkat tema \"Inovasi…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Lomba Kaligrafi Arab POSCA 2027",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-kaligrafi-arab-posca-2027-gratis.html",
+  "deadline": "2027-01-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "Bagi kamu yang memiliki minat dalam seni kaligrafi Arab dan desain dekoratif, ada kesempatan menarik dari POSCA bersama Uniball Indonesia. Melalui Lomba Kaligrafi Arab…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Lomba Infografis Mahasiswa Jambore Statistika XVI 2027",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-infografis-mahasiswa-jambore.html",
+  "deadline": "2027-01-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Berbayar",
+  "ringkasan": "",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Lomba LKTI Nasional Jambore Statistika XVI 2027",
+  "url": "https://www.kabarlomba.com/2026/11/lomba-lkti-nasional-jambore-statistika.html",
+  "deadline": "2027-01-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "LOMBA KREATIVITAS LUSTRUM IX FIB UNAND 2027",
+  "url": "https://silomba.id/lomba/lomba-kreativitas-lustrum-ix-fib-unand-2027",
+  "deadline": "2027-01-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "LOMBA KREATIVITAS LUSTRUM IX FIB UNAND 2027 Fakultas Ilmu Budaya Universitas Andalas (FIB Unand) mengadakan kompetisi kreativitas dalam rangka Lustrum IX dengan tiga…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "LUNATHON 2027",
+  "url": "https://silomba.id/lomba/lunathon-2027",
+  "deadline": "2027-01-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Berbayar",
+  "ringkasan": "7 hari ngoding, bawa pulang gelar juara nasional? Hackathon LUNATHON 2027 udah buka pendaftaran, Mahasiswa Royal! LUNATHON 2027 adalah hackathon tingkat nasional 100%…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Lomba Ceramah Nasional \"Puasa, Tapi Tak Puasa?\"",
+  "url": "https://silomba.id/lomba/lomba-ceramah-nasional-puasa-tapi-tak-puasa",
+  "deadline": "2027-01-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "LOMBA CERAMAH NASIONAL PUASA, TAPI TAK PUASA? Tidak makan. Tidak minum. Tapi masih gibah, berbohong, dan menyakiti orang lain. Lalu, apa sebenarnya makna puasa? Saatnya…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "SIONESIA 2027 (Science Olympiad of Indonesia)",
+  "url": "https://silomba.id/lomba/sionesia-2027-science-olympiad-of-indonesia",
+  "deadline": "2027-02-06",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "SIONESIA 2027 – BERANI BERKOMPETISI, SIAP MENJADI JUARA! Dengan bangga kami hadirkan SIONESIA 2027 (Science Olympiad of Indonesia), sebuah kompetisi nasional yang…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Lomba Film Pendek Internasional IFF 2027",
+  "url": "https://www.kabarlomba.com/2026/12/lomba-film-pendek-internasional-iff.html",
+  "deadline": "2027-02-08",
+  "status": "cek",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Berbayar",
+  "ringkasan": "Indonesian Film Festival (IFF) kembali mengadakan Short Film Competition untuk edisi ke-21. Kompetisi perfilman berskala internasional ini mengundang para sineas dari…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "Nikola Academy Coding Competition (NACC)",
+  "url": "https://silomba.id/lomba/nikola-academy-coding-competition-nacc",
+  "deadline": "2027-02-08",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus pelajar"
+ },
+ {
+  "judul": "Lomba Karya Tulis Ilmiah Tingkat Nasional",
+  "url": "https://silomba.id/lomba/lomba-karya-tulis-ilmiah-tingkat-nasional",
+  "deadline": "2027-02-15",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "LOMBA BARU TELAH DIBUKA! SIAP JADI BAGIAN DARI GENERASI PEMBAWA PERUBAHAN? Punya ide kreatif, gagasan inovatif, atau solusi untuk masa depan yang lebih baik? Saatnya…",
+  "hadiah": "",
+  "tingkat": "nasional"
+ },
+ {
+  "judul": "LITERA COMPETITION 2027",
+  "url": "https://silomba.id/lomba/litera-competition-2027",
+  "deadline": "2027-02-16",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "LITERA COMPETITION 2027 IS COMING! Saatnya tunjukkan kreativitasmu dan jadilah bagian dari generasi muda yang peduli terhadap literasi dan lingkungan! HIMAPSI proudly…",
+  "hadiah": "",
+  "tingkat": "nasional"
  }
 ]

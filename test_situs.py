@@ -1,5 +1,6 @@
 import unittest
 
+import indonesia
 import internasional
 import lomba
 import saring
@@ -39,6 +40,45 @@ class Saring(unittest.TestCase):
         self.assertEqual((saring.biaya(i), saring.penyelenggara(i), saring.ringkasan(i)), ("Gratis", "BEM", "Lomba esai."))
 
 
+class Indonesia(unittest.TestCase):
+    def test_judul(self):
+        j = indonesia.judul_kabarlomba
+        self.assertEqual(j("PRIME 2027 SPE UB SC Mahasiswa, Hadiah Uang Tunai & Piala"), ("PRIME 2027 SPE UB SC", " Mahasiswa"))
+        self.assertEqual(j("Lomba Poster SiberFest 2027 Gratis: Hadiah Jutaan Rupiah untuk Siswa SMA/SMK")[0], "Lomba Poster SiberFest 2027")
+        self.assertEqual(j("NARASI 2027: Lomba Esai Nasional Mahasiswa, 8 Kategori dan Hadiah Uang")[0],
+                         "NARASI 2027: Lomba Esai Nasional Mahasiswa, 8 Kategori")
+
+    def test_sasaran(self):
+        self.assertEqual(indonesia.nilai(["Mahasiswa", "SMA/SMK"])[0], "cocok")
+        self.assertEqual(indonesia.nilai(["SMA/SMK", "SMP"])[0], "tolak")
+        self.assertEqual(indonesia.nilai([])[0], "cek")
+
+    def test_deadline(self):
+        d = indonesia.deadline_silomba
+        self.assertEqual(d([("28 Des - 17 Jan 2027", "Batch 2"), ("22 Jan 2027", "Pengumpulan"), ("31 Jan 2027", "Pengumuman")], ""), "2027-01-17")
+        self.assertEqual(d([], "Pendaftaran: 21 Desember 2026 – 16 Februari 2027 Pengumuman: 27 Februari 2027"), "2027-02-16")
+        self.assertEqual(d([], "Pendaftaran ditutup Minggu, 31 Januari 2027 pukul 23.59. Final 4 Februari 2027"), "2027-01-31")
+        self.assertIsNone(d([], "Pengumuman 27 Februari 2027"))
+
+    def test_biaya(self):
+        self.assertEqual(indonesia.biaya("Pendaftaran: GRATIS!"), "Gratis")
+        self.assertEqual(indonesia.biaya("GRATIS buat 5 tim pertama!"), "")
+        self.assertEqual(indonesia.biaya("HTM: 60.019 (Batch 1)"), "Berbayar")
+        self.assertEqual(indonesia.biaya("Biaya mulai Rp15.000 per karya. Modul tanpa biaya."), "Berbayar")
+        self.assertEqual(indonesia.biaya("Tahap awal tidak dipungut biaya."), "")
+        self.assertEqual(indonesia.biaya("Abstrak bersifat gratis. Finalis membayar biaya Rp100.000."), "")
+
+    def test_acara_sama(self):
+        x = lambda judul, situs, deadline="2027-01-07", **k: {"judul": judul, "url": f"https://{situs}/{judul}", "deadline": deadline, **k}
+        a = x("Lomba Infografis INVISCO BEM FISIP UNTAN 2027", "a.id")
+        self.assertTrue(lomba.sudah_ada(x("INVISCO - Information to Visual Competition", "b.id"), [a]))
+        self.assertTrue(lomba.sudah_ada(x("LOMBA INFOGRAFIS INVISCO 2026", "b.id", "2027-01-17"), [a]))
+        self.assertFalse(lomba.sudah_ada(x("Lomba Esai BEM FISIP UNTAN", "b.id"), [a]))
+        self.assertFalse(lomba.sudah_ada(x("Lomba Esai INVISCO", "a.id"), [a]))
+        self.assertFalse(lomba.sudah_ada(x("Lomba Esai INVISCO", "b.id"), [a | {"status": "tolak"}]))
+        self.assertFalse(lomba.sudah_ada(x("Lomba Esai INVISCO", "b.id", "2027-05-01"), [a]))
+
+
 class Internasional(unittest.TestCase):
     def test_gugur(self):
         g = internasional.gugur
@@ -48,6 +88,12 @@ class Internasional(unittest.TestCase):
         self.assertIn("profesional", g("Design Awards", "Entry fee applies to studios.", False))
         self.assertIsNone(g("AI Hackathon (ages 7–24)", "students", True))
         self.assertIsNone(g("Poster Competition", "Designers of any nationality.", True))
+
+    def test_aturan_drivendata(self):
+        n = internasional.nilai_aturan
+        self.assertEqual(n("Eligibility The Competition is open to any natural person who is 18 years of age.")[0], "cocok")
+        self.assertEqual(n("Eligibility This competition is open to all, but prizes need a permanent resident of the United States.")[0], "tolak")
+        self.assertEqual(n("Rules")[0], "cek")
 
     def test_kembar_antar_situs(self):
         a = {"judul": "Hult Prize 2027", "url": "https://a.id/1", "deadline": "2027-02-28"}
