@@ -41,5 +41,11 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: publik
-      - id: terbit
+      - uses: actions/deploy-pages@v5
+        id: tayang
+        continue-on-error: true
+      # Berkas yang baru diunggah kadang belum terlihat oleh GitHub, jadi dicoba sekali lagi.
+      - if: steps.tayang.outcome == 'failure'
+        run: sleep 20
+      - if: steps.tayang.outcome == 'failure'
         uses: actions/deploy-pages@v5
