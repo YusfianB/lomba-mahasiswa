@@ -59,11 +59,28 @@ def kunci_judul(judul):
     return " ".join(k for k in kata if not re.fullmatch(r"20\d\d", k))
 
 
+UMUM = set("the of and for in to a an di dan untuk lomba kompetisi competition contest award awards prize international "
+           "internasional national nasional global tingkat edition th nd rd st".split())
+
+
+def judul_termuat(a, b):
+    """Benar bila kata khas judul yang satu termuat di judul lain, misalnya 'X Y' dan 'X Y - Student Challenge'."""
+    # Singkatan dalam kurung diabaikan, kecuali jenjang: "(SMA)" dan "(S1)" memang lomba berbeda.
+    a, b = (re.sub(r"\((?!SD|SMP|SMA|SMK|D\d|S\d)[A-Z&]{2,10}\)", "", j) for j in (a, b))
+    if kunci_judul(a) and kunci_judul(a) == kunci_judul(b):
+        return True
+    a, b = sorted((set(kunci_judul(j).split()) - UMUM for j in (a, b)), key=len)
+    return len(a) >= 2 and a <= b
+
+
 def sudah_ada(item, riwayat):
-    """Sama bila URL sama, atau judul sama (tanpa tahun) dengan deadline berdekatan.
+    """Sama bila URL sama, judul sama (tanpa tahun) dengan deadline berdekatan, atau deadline persis sama
+    dan judul yang satu termuat di judul lain.
     Edisi tahun berikutnya tetap dianggap lomba baru."""
     for r in riwayat:
         if kunci_url(r["url"]) == kunci_url(item["url"]):
+            return True
+        if item.get("deadline") and item["deadline"] == r.get("deadline") and judul_termuat(item["judul"], r["judul"]):
             return True
         if kunci_judul(r["judul"]) and kunci_judul(r["judul"]) == kunci_judul(item["judul"]):
             a, b = r.get("deadline"), item.get("deadline")
@@ -118,6 +135,12 @@ SUMBER = {"luarkampus": luarkampus, "infolomba": infolomba, "lombahub": lombahub
 
 
 def lengkapi(item):
+    import internasional  # modul itu memakai fungsi di berkas ini
+    if "isi" in item:
+        return item
+    for situs, rinci in internasional.RINCI.items():
+        if situs in item["url"]:
+            return rinci(item)
     mentah = unduh(item["url"])
     isi = teks(mentah)
     if not item["judul"]:
@@ -135,9 +158,10 @@ def lengkapi(item):
 
 def kumpulkan(riwayat):
     """Kembalikan (kandidat baru, yang sudah tutup, pesan gagal, jumlah terdaftar)."""
+    import internasional
     hari_ini, gagal, semua = date.today().isoformat(), [], []
     with ThreadPoolExecutor(8) as kolam:
-        for nama, f in {n: kolam.submit(s) for n, s in SUMBER.items()}.items():
+        for nama, f in {n: kolam.submit(s) for n, s in (SUMBER | internasional.SUMBER).items()}.items():
             try:
                 daftar = f.result()
                 if not daftar and nama != "infolomba":  # infolomba wajar kosong bila semua lombanya sudah lewat

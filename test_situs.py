@@ -1,5 +1,7 @@
 import unittest
 
+import internasional
+import lomba
 import saring
 import situs
 
@@ -35,6 +37,27 @@ class Saring(unittest.TestCase):
     def test_rincian(self):
         i = k("Mahasiswa.")
         self.assertEqual((saring.biaya(i), saring.penyelenggara(i), saring.ringkasan(i)), ("Gratis", "BEM", "Lomba esai."))
+
+
+class Internasional(unittest.TestCase):
+    def test_gugur(self):
+        g = internasional.gugur
+        self.assertIn("sekolah", g("Essay Contest", "Are you aged 10-18? University credit.", True))
+        self.assertIn("sekolah", g("Space Contest", "Students up to 12th grade.", True))
+        self.assertIn("bukan", g("IELTS Prep Scholarship", "students", True))
+        self.assertIn("profesional", g("Design Awards", "Entry fee applies to studios.", False))
+        self.assertIsNone(g("AI Hackathon (ages 7–24)", "students", True))
+        self.assertIsNone(g("Poster Competition", "Designers of any nationality.", True))
+
+    def test_kembar_antar_situs(self):
+        a = {"judul": "Hult Prize 2027", "url": "https://a.id/1", "deadline": "2027-02-28"}
+        b = {"judul": "iF Design Student Award", "url": "https://a.id/2", "deadline": "2027-02-03"}
+        r = [{"judul": "iF DESIGN STUDENT AWARD 2027 - Concept", "url": "https://b.id/2", "deadline": "2027-02-03"},
+             {"judul": "Hult Case 2027", "url": "https://b.id/1", "deadline": "2027-02-28"}]
+        self.assertTrue(lomba.sudah_ada(b, r))
+        self.assertTrue(lomba.judul_termuat("Excellence Awards (IEA) 2027", "Excellence Awards 2027"))
+        self.assertFalse(lomba.judul_termuat("Lomba Esai (SMA)", "Lomba Esai (S1)"))
+        self.assertFalse(lomba.sudah_ada(a, r))
 
 
 class Situs(unittest.TestCase):

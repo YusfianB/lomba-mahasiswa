@@ -435,7 +435,8 @@
   "penyelenggara": "STP UPN Veteran Jawa Timur",
   "biaya": "",
   "hadiah": "",
-  "ringkasan": "Proposal inovasi waste to value, dikerjakan tim. Tutup hari ini juga."
+  "ringkasan": "Proposal inovasi waste to value, dikerjakan tim. Tutup hari ini juga.",
+  "tingkat": "nasional"
  },
  {
   "judul": "MIPA Syariah Expo (MSE)",
@@ -446,7 +447,8 @@
   "penyelenggara": "Universitas Negeri Makassar",
   "biaya": "",
   "hadiah": "",
-  "ringkasan": "Esai ilmiah Islami, poster dakwah, tilawah, tartil, dan da'i muda. Individu, khusus mahasiswa Muslim aktif D1-S1."
+  "ringkasan": "Esai ilmiah Islami, poster dakwah, tilawah, tartil, dan da'i muda. Individu, khusus mahasiswa Muslim aktif D1-S1.",
+  "tingkat": "nasional"
  },
  {
   "judul": "DIGINATION Komik AI Competition",
@@ -457,7 +459,8 @@
   "penyelenggara": "OJK Sumatera Selatan dan Gen LIMAS",
   "biaya": "",
   "hadiah": "",
-  "ringkasan": "Membuat komik dengan AI generatif. Individu, terbuka untuk umum, wajib hadir langsung saat lomba."
+  "ringkasan": "Membuat komik dengan AI generatif. Individu, terbuka untuk umum, wajib hadir langsung saat lomba.",
+  "tingkat": "nasional"
  },
  {
   "judul": "Lomba #HUT26 BAZNAS",
@@ -468,7 +471,8 @@
   "penyelenggara": "BAZNAS",
   "biaya": "Gratis",
   "hadiah": "",
-  "ringkasan": "Foto, carousel, video pendek, dan poster edukasi zakat. Terbuka untuk umum; kategori foto mensyaratkan peserta beragama Islam. Sumber menyebut dua tanggal tutup (31 Desember dan 31 Januari 2027), jadi dipakai yang lebih awal."
+  "ringkasan": "Foto, carousel, video pendek, dan poster edukasi zakat. Terbuka untuk umum; kategori foto mensyaratkan peserta beragama Islam. Sumber menyebut dua tanggal tutup (31 Desember dan 31 Januari 2027), jadi dipakai yang lebih awal.",
+  "tingkat": "nasional"
  },
  {
   "judul": "Gala Indonesia Bercerita 2026",
@@ -479,7 +483,8 @@
   "penyelenggara": "Gala Indonesia Bercerita",
   "biaya": "",
   "hadiah": "Total Rp300.000.000",
-  "ringkasan": "Lomba bercerita dan karya budaya, tersedia untuk jenjang D2-S1. Rincian syarat ada di buku panduan."
+  "ringkasan": "Lomba bercerita dan karya budaya, tersedia untuk jenjang D2-S1. Rincian syarat ada di buku panduan.",
+  "tingkat": "nasional"
  },
  {
   "judul": "National Business Plan Competition",
@@ -490,7 +495,8 @@
   "penyelenggara": "Universitas Islam Kadiri",
   "biaya": "",
   "hadiah": "",
-  "ringkasan": "Rencana bisnis (kreatif, agribisnis, sosial, kuliner, ramah lingkungan). Tim mahasiswa maksimal 3 orang."
+  "ringkasan": "Rencana bisnis (kreatif, agribisnis, sosial, kuliner, ramah lingkungan). Tim mahasiswa maksimal 3 orang.",
+  "tingkat": "nasional"
  },
  {
   "judul": "Global Student Entrepreneur Awards (GSEA) Indonesia",
@@ -501,7 +507,8 @@
   "penyelenggara": "Entrepreneurs' Organization",
   "biaya": "",
   "hadiah": "",
-  "ringkasan": "Untuk mahasiswa S1/S2 maksimal 30 tahun yang sudah punya bisnis minimal 6 bulan, dengan pendapatan minimal USD 500 atau investasi minimal USD 1.000."
+  "ringkasan": "Untuk mahasiswa S1/S2 maksimal 30 tahun yang sudah punya bisnis minimal 6 bulan, dengan pendapatan minimal USD 500 atau investasi minimal USD 1.000.",
+  "tingkat": "nasional"
  },
  {
   "judul": "Insightnovation Essay Competition",
@@ -512,7 +519,8 @@
   "penyelenggara": "ESCAPE UI dan UIAC",
   "biaya": "Rp115.000 sampai 27 Desember 2026; sesudahnya tidak disebutkan",
   "hadiah": "",
-  "ringkasan": "Esai tentang transformasi digital, sosial, ekonomi, dan lingkungan. Individu atau tim maksimal 3 orang dari kampus yang sama."
+  "ringkasan": "Esai tentang transformasi digital, sosial, ekonomi, dan lingkungan. Individu atau tim maksimal 3 orang dari kampus yang sama.",
+  "tingkat": "nasional"
  },
  {
   "judul": "Telkomsel 5G Video Competition",
@@ -523,7 +531,8 @@
   "penyelenggara": "Telkomsel",
   "biaya": "",
   "hadiah": "",
-  "ringkasan": "Lomba video 5G, ditandai untuk jenjang D2-S3. Syarat rinci hanya ada di dokumen penyelenggara, jadi cek dulu sebelum mendaftar."
+  "ringkasan": "Lomba video 5G, ditandai untuk jenjang D2-S3. Syarat rinci hanya ada di dokumen penyelenggara, jadi cek dulu sebelum mendaftar.",
+  "tingkat": "nasional"
  },
  {
   "judul": "MoreImpact Grants 2026",
@@ -534,7 +543,8 @@
   "penyelenggara": "MoraRepublic",
   "biaya": "",
   "hadiah": "Pendanaan sampai Rp150.000.000 per proyek",
-  "ringkasan": "Proposal inovasi sosial. Khusus S1 minimal semester 5 dari kampus di Jabodetabek dan Bandung; tim 3 orang dan 1 dosen pembimbing."
+  "ringkasan": "Proposal inovasi sosial. Khusus S1 minimal semester 5 dari kampus di Jabodetabek dan Bandung; tim 3 orang dan 1 dosen pembimbing.",
+  "tingkat": "nasional"
  },
  {
   "judul": "Mechanical and Technological Research Innovation",
@@ -545,7 +555,8 @@
   "penyelenggara": "HMM FT Universitas Hasanuddin",
   "biaya": "",
   "hadiah": "",
-  "ringkasan": "Karya tulis inovasi mesin dan dekarbonisasi, serta robot sumo. Tim maksimal 3 orang."
+  "ringkasan": "Karya tulis inovasi mesin dan dekarbonisasi, serta robot sumo. Tim maksimal 3 orang.",
+  "tingkat": "nasional"
  },
  {
   "judul": "Student Design Competition",
@@ -556,7 +567,8 @@
   "penyelenggara": "IEEE Circuits and Systems Society",
   "biaya": "",
   "hadiah": "",
-  "ringkasan": "Proyek teknik elektro berbasis rangkaian dan sistem. Tim 3-10 mahasiswa S1 dengan minimal 1 mentor."
+  "ringkasan": "Proyek teknik elektro berbasis rangkaian dan sistem. Tim 3-10 mahasiswa S1 dengan minimal 1 mentor.",
+  "tingkat": "internasional"
  },
  {
   "judul": "KRNH National Competition",
@@ -567,7 +579,8 @@
   "penyelenggara": "Takmir Masjid Nurul Huda UNS",
   "biaya": "",
   "hadiah": "",
-  "ringkasan": "Lomba bertema Islam, teknologi digital, sosial, dan lingkungan untuk mahasiswa aktif D3/D4/S1. Satu kategori per peserta."
+  "ringkasan": "Lomba bertema Islam, teknologi digital, sosial, dan lingkungan untuk mahasiswa aktif D3/D4/S1. Satu kategori per peserta.",
+  "tingkat": "nasional"
  },
  {
   "judul": "Medical Technology & Innovation Competition (MTIC)",
@@ -578,7 +591,8 @@
   "penyelenggara": "Telkom University Surabaya",
   "biaya": "",
   "hadiah": "",
-  "ringkasan": "Karya tulis ilmiah inovasi alat medis, AI kesehatan, dan IoT medis. Kategori KTI untuk mahasiswa dan umum."
+  "ringkasan": "Karya tulis ilmiah inovasi alat medis, AI kesehatan, dan IoT medis. Kategori KTI untuk mahasiswa dan umum.",
+  "tingkat": "nasional"
  },
  {
   "judul": "Garudafood IDEAVerse 2027",
@@ -589,7 +603,8 @@
   "penyelenggara": "Garudafood Group",
   "biaya": "Berbayar (nominal tidak disebutkan)",
   "hadiah": "",
-  "ringkasan": "Inovasi logistik dan rantai pasok. Tim 3 mahasiswa D3/D4/S1 dengan 1 dosen pembimbing."
+  "ringkasan": "Inovasi logistik dan rantai pasok. Tim 3 mahasiswa D3/D4/S1 dengan 1 dosen pembimbing.",
+  "tingkat": "nasional"
  },
  {
   "judul": "Accounting Intelligence Fair (ACTION) AIF 4.0",
@@ -600,7 +615,8 @@
   "penyelenggara": "Universitas Sumatera Utara",
   "biaya": "Berbayar (nominal tidak disebutkan)",
   "hadiah": "Total Rp15.500.000",
-  "ringkasan": "Kompetisi akuntansi. Khusus mahasiswa jurusan Akuntansi, tim 3 orang."
+  "ringkasan": "Kompetisi akuntansi. Khusus mahasiswa jurusan Akuntansi, tim 3 orang.",
+  "tingkat": "nasional"
  },
  {
   "judul": "Fatimatuzzahra Islamic Competition (FISCOM) 1448 H",
@@ -611,7 +627,8 @@
   "penyelenggara": "Perpustakaan Masjid Fatimatuzzahra",
   "biaya": "Gratis",
   "hadiah": "",
-  "ringkasan": "Esai tentang kemiskinan, ekonomi umat, dan kesenjangan. Umum usia 17-25 tahun; tidak boleh memakai AI generatif."
+  "ringkasan": "Esai tentang kemiskinan, ekonomi umat, dan kesenjangan. Umum usia 17-25 tahun; tidak boleh memakai AI generatif.",
+  "tingkat": "nasional"
  },
  {
   "judul": "Speed Demon II: Golden Gate Grand Prix, hackathon optimasi online gratis (internasional)",
@@ -622,7 +639,8 @@
   "penyelenggara": "Hackathon Raptors",
   "biaya": "Gratis",
   "hadiah": "Rp32.000.000",
-  "ringkasan": "Hackathon optimasi program, online dan internasional. Tim 1-4 orang."
+  "ringkasan": "Hackathon optimasi program, online dan internasional. Tim 1-4 orang.",
+  "tingkat": "internasional"
  },
  {
   "judul": "Lomba Menulis Dongeng Anak dengan Aksara Nusantara",
@@ -633,7 +651,8 @@
   "penyelenggara": "Kementerian Kebudayaan RI",
   "biaya": "Gratis",
   "hadiah": "",
-  "ringkasan": "Menulis dongeng anak dengan aksara Jawa, Sunda, Bali, Batak, Bugis, atau Ulu. Terbuka untuk mahasiswa dan umum."
+  "ringkasan": "Menulis dongeng anak dengan aksara Jawa, Sunda, Bali, Batak, Bugis, atau Ulu. Terbuka untuk mahasiswa dan umum.",
+  "tingkat": "nasional"
  },
  {
   "judul": "L’Oréal Brandstorm",
@@ -644,7 +663,8 @@
   "penyelenggara": "L'Oréal",
   "biaya": "Gratis",
   "hadiah": "",
-  "ringkasan": "Inovasi AI untuk kesehatan kulit dan kecantikan. Usia 18-30 tahun, tim 3 orang."
+  "ringkasan": "Inovasi AI untuk kesehatan kulit dan kecantikan. Usia 18-30 tahun, tim 3 orang.",
+  "tingkat": "nasional"
  },
  {
   "judul": "The 1st BRICSED 2027",
@@ -655,7 +675,8 @@
   "penyelenggara": "Hubungan Internasional Universitas Brawijaya",
   "biaya": "",
   "hadiah": "",
-  "ringkasan": "Karya tulis ilmiah internasional untuk S1 dan diploma. Tim 2-3 orang dari kampus yang sama."
+  "ringkasan": "Karya tulis ilmiah internasional untuk S1 dan diploma. Tim 2-3 orang dari kampus yang sama.",
+  "tingkat": "internasional"
  },
  {
   "judul": "iF DESIGN STUDENT AWARD 2027",
@@ -666,7 +687,8 @@
   "penyelenggara": "iF Design",
   "biaya": "Gratis",
   "hadiah": "Total EUR 50.000",
-  "ringkasan": "Konsep desain bertema SDGs. Mahasiswa aktif atau lulusan maksimal 2 tahun; individu atau tim maksimal 4 orang."
+  "ringkasan": "Konsep desain bertema SDGs. Mahasiswa aktif atau lulusan maksimal 2 tahun; individu atau tim maksimal 4 orang.",
+  "tingkat": "internasional"
  },
  {
   "judul": "Mega Insurance Writing Challenge 2026",
@@ -677,7 +699,8 @@
   "penyelenggara": "Mega Insurance",
   "biaya": "",
   "hadiah": "",
-  "ringkasan": "Menulis artikel tentang asuransi dan perlindungan. Terbuka untuk umum, boleh lebih dari satu artikel."
+  "ringkasan": "Menulis artikel tentang asuransi dan perlindungan. Terbuka untuk umum, boleh lebih dari satu artikel.",
+  "tingkat": "nasional"
  },
  {
   "judul": "ShARE International Business Case Competition (SIBCC)",
@@ -688,7 +711,8 @@
   "penyelenggara": "Universitas Indonesia (ShARE)",
   "biaya": "Berbayar (nominal tidak disebutkan)",
   "hadiah": "",
-  "ringkasan": "Business case internasional: teknologi, perilaku konsumen, dan pertumbuhan berkelanjutan. Tim mahasiswa aktif."
+  "ringkasan": "Business case internasional: teknologi, perilaku konsumen, dan pertumbuhan berkelanjutan. Tim mahasiswa aktif.",
+  "tingkat": "internasional"
  },
  {
   "judul": "EF Hult Prize 2027 - Global Student Startup Competition",
@@ -699,7 +723,8 @@
   "penyelenggara": "Hult Prize Foundation",
   "biaya": "",
   "hadiah": "Investasi sampai USD 1.000.000",
-  "ringkasan": "Startup sosial mahasiswa tingkat global. Tim 2-4 orang, minimal 18 tahun."
+  "ringkasan": "Startup sosial mahasiswa tingkat global. Tim 2-4 orang, minimal 18 tahun.",
+  "tingkat": "internasional"
  },
  {
   "judul": "Botanical Art Competition 2027",
@@ -710,7 +735,8 @@
   "penyelenggara": "Shiu-Ying Hu Herbarium",
   "biaya": "",
   "hadiah": "",
-  "ringkasan": "Ilustrasi botani internasional. Pilih kategori International Open; satu karya individu."
+  "ringkasan": "Ilustrasi botani internasional. Pilih kategori International Open; satu karya individu.",
+  "tingkat": "internasional"
  },
  {
   "judul": "Short Movies Competition - Leap Fest 75",
@@ -721,7 +747,8 @@
   "penyelenggara": "Penerbit Erlangga",
   "biaya": "",
   "hadiah": "",
-  "ringkasan": "Film pendek bertema pendidikan dan literasi. Mahasiswa aktif usia 18-25 tahun, individu atau kelompok maksimal 10 orang."
+  "ringkasan": "Film pendek bertema pendidikan dan literasi. Mahasiswa aktif usia 18-25 tahun, individu atau kelompok maksimal 10 orang.",
+  "tingkat": "nasional"
  },
  {
   "judul": "AFTECH Innovator Competition (AIC)",
@@ -732,7 +759,8 @@
   "penyelenggara": "AFTECH dan Foundry Collective",
   "biaya": "",
   "hadiah": "",
-  "ringkasan": "Solusi fintech, dari pengembangan sampai pitching di Jakarta. Terbuka untuk mahasiswa, profesional, dan startup."
+  "ringkasan": "Solusi fintech, dari pengembangan sampai pitching di Jakarta. Terbuka untuk mahasiswa, profesional, dan startup.",
+  "tingkat": "nasional"
  },
  {
   "judul": "Global Impact Fellowship (GIF) Summer 2027",
@@ -743,7 +771,8 @@
   "penyelenggara": "IELSco",
   "biaya": "",
   "hadiah": "Total USD 5.000",
-  "ringkasan": "Fellowship bisnis sosial di 3 negara ASEAN dengan kompetisi proyek. Individu atau tim 2-3 orang; pastikan biaya programnya di dokumen penyelenggara."
+  "ringkasan": "Fellowship bisnis sosial di 3 negara ASEAN dengan kompetisi proyek. Individu atau tim 2-3 orang; pastikan biaya programnya di dokumen penyelenggara.",
+  "tingkat": "internasional"
  },
  {
   "judul": "PetroCup Paper Competition",
@@ -984,5 +1013,1361 @@
   "status": "tolak",
   "alasan": "untuk S3",
   "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Lumiere Scholars Essay Award",
+  "url": "https://studentcompetitions.com/competitions/lumiere-scholars-essay-award",
+  "deadline": "2026-12-20",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Just a Few Hours Left to Apply for the OD Impact Challenge 2026 for Young Changemakers!",
+  "url": "https://opportunitydesk.org/2026/12/10/just-a-few-hours-left-to-apply-for-the-od-impact-challenge-2026-for-young-changemakers/",
+  "deadline": "2026-12-10",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Sèmè City NEXT IMPACT Program 2027",
+  "url": "https://opportunitydesk.org/2026/12/07/seme-city-next-impact-program-2027/",
+  "deadline": "2026-12-15",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "1776 Reimagined: A Revolution Without the Declaration Essay Competition 2026",
+  "url": "https://opportunitydesk.org/2026/11/25/1776-reimagined-essay-competition-2026/",
+  "deadline": "2026-12-18",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "ENGYRO Research Proposal Competition 2027",
+  "url": "https://opportunitydesk.org/2026/11/25/engyro-research-proposal-competition-2027/",
+  "deadline": "2026-12-07",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "UN FAO Soil Collage Contest 2026",
+  "url": "https://opportunitydesk.org/2026/11/23/un-fao-soil-collage-contest-2026/",
+  "deadline": "2026-11-25",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Nigeria Sustainability Competition 2026",
+  "url": "https://opportunitydesk.org/2026/11/17/nigeria-sustainability-competition-2026/",
+  "deadline": "2026-11-20",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "BusinessDay Young Economists Writing Challenge 2026",
+  "url": "https://opportunitydesk.org/2026/11/14/businessday-young-economists-writing-challenge-2026/",
+  "deadline": "2026-11-27",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "OD Impact Challenge 2026 for Young Changemakers",
+  "url": "https://opportunitydesk.org/2026/11/13/od-impact-challenge-2026/",
+  "deadline": "2026-12-10",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Walk of Water Photostory Contest 2026: Out of Sight",
+  "url": "https://opportunitydesk.org/2026/11/12/walk-of-water-photostory-contest-2026-out-of-sight/",
+  "deadline": "2026-11-20",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "QNX Global Hackathon 2026",
+  "url": "https://opportunitydesk.org/2026/11/09/qnx-global-hackathon-2026/",
+  "deadline": "2026-12-15",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Global Changemakers’ Media Impact Academy 2027 for Youth in the USA",
+  "url": "https://opportunitydesk.org/2026/11/06/global-changemakers-media-impact-academy-2027-for-youth-in-the-usa/",
+  "deadline": "2026-12-18",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "ILO Writing Competitions on Safe Labour Migration in East and Horn of Africa 2027",
+  "url": "https://opportunitydesk.org/2026/11/05/ilo-writing-competitions-on-safe-labour-migration-in-east-and-horn-of-africa-2027/",
+  "deadline": "2026-11-25",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Erase Indifference Challenge 2026",
+  "url": "https://opportunitydesk.org/2026/11/02/erase-indifference-challenge-2026/",
+  "deadline": "2026-12-04",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Youth4Climate Services Innovation Hackathon 2026",
+  "url": "https://opportunitydesk.org/2026/10/29/youth4climate-services-innovation-hackathon-2026/",
+  "deadline": "2026-11-06",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "AJF × SDRB Somalia Business Plan Competition 2026",
+  "url": "https://opportunitydesk.org/2026/10/20/ajf-sdrb-somalia-business-plan-competition-2026/",
+  "deadline": "2026-11-06",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Apply Now: Allianz x Social Shifters MoveNow Social Innovation Challenge 2026 | $90,000 in Funding for Young Innovators",
+  "url": "https://opportunitydesk.org/2026/10/16/allianz-x-social-shifters-movenow-social-innovation-challenge-2026-for-young-innovators/",
+  "deadline": "2026-12-18",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "AI Ethics and Integrity International Association Startup Pitch Session 2026",
+  "url": "https://opportunitydesk.org/2026/10/12/aiei-startup-pitch-session-2026/",
+  "deadline": "2026-10-31",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "AGRA–SMEDAN Youth Agri‑Innovation Contest 2026",
+  "url": "https://opportunitydesk.org/2026/10/09/agra-smedan-youth-agriinnovation-contest-2026/",
+  "deadline": "2026-10-16",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "AU Theme of the Year 2027 Logo Competition",
+  "url": "https://opportunitydesk.org/2026/10/08/au-theme-of-the-year-2027-logo-competition/",
+  "deadline": "2026-10-23",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "SafeTech Africa HackLab 2026",
+  "url": "https://opportunitydesk.org/2026/10/07/safetech-africa-hacklab-2026/",
+  "deadline": "2026-10-18",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Unearthodox Exploration Co-Lab 2027 for Nature & Social Impact Innovators (CHF 10,000 Grant)",
+  "url": "https://opportunitydesk.org/2026/10/02/unearthodoxs-exploration-co-lab-2027-edges-of-possibility-for-innovators/",
+  "deadline": "2026-11-16",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "University of Oxford x St. Gallen Symposium Global Leadership Challenge 2026",
+  "url": "https://opportunitydesk.org/2026/09/30/global-leadership-challenge-2026/",
+  "deadline": "2026-11-05",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "FoodTech 500 Competition 2026",
+  "url": "https://opportunitydesk.org/2026/09/28/foodtech-500-competition-2026/",
+  "deadline": "2026-11-15",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "National AI Innovation Challenge 2027",
+  "url": "https://opportunitydesk.org/2026/09/28/national-ai-innovation-challenge-2027/",
+  "deadline": "2026-10-12",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "International Machine Learning Competition 2026",
+  "url": "https://opportunitydesk.org/2026/09/24/international-machine-learning-competition-2026/",
+  "deadline": "2026-12-13",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Demographics & Planetary Health Story Prize 2026",
+  "url": "https://opportunitydesk.org/2026/09/23/demographics-planetary-health-story-prize-2026/",
+  "deadline": "2026-10-09",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "D-Prize Global Competition 2026 for Entrepreneurs",
+  "url": "https://opportunitydesk.org/2026/09/18/d-prize-global-competition-2026/",
+  "deadline": "2026-12-06",
+  "status": "tutup",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "judul": "Winter 2026 | 4th ICANEWS International Research Contest",
+  "url": "https://studentcompetitions.com/competitions/winter-2026-4th-icanews-international-research-contest",
+  "deadline": "2026-12-27",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "ICANEWS Global Research",
+  "biaya": "Gratis",
+  "ringkasan": "The 4th ICANEWS International Research Contest (Winter 2026) is an online research competition open to high school, undergraduate...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Can You Speak for a Minute? Without Mixing English...",
+  "url": "https://studentcompetitions.com/competitions/can-you-speak-for-a-minute-without-mixing-english",
+  "deadline": "2026-12-29",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Sudha Muthuraj",
+  "biaya": "Gratis",
+  "ringkasan": "Tamil Muttram (by iLearnTamil.com) is hosting a two-round Tamil speaking competition for college students—challenge yourself to...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Faces Art Competition",
+  "url": "https://studentcompetitions.com/competitions/faces-art-competition",
+  "deadline": "2026-12-30",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Art Room Gallery",
+  "biaya": "Gratis",
+  "ringkasan": "Contemporary Art Room Gallery is proud to announce their 7th “Faces” Online Art Competition for the month of January 2027. This...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Accelerated Pathways Career College December Full-Tuition Scholarship Drawing",
+  "url": "https://studentcompetitions.com/competitions/accelerated-pathways-career-college-december-full-tuition-scholarship-drawing",
+  "deadline": "2026-12-31",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "bukan lomba"
+ },
+ {
+  "judul": "Monoline Design Awards 2027",
+  "url": "https://studentcompetitions.com/competitions/monoline-design-awards-2027-1",
+  "deadline": "2026-12-31",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "YouthX Global Campus Innovation Challenge 2027",
+  "url": "https://studentcompetitions.com/competitions/youthx-global-campus-innovation-challenge-2027",
+  "deadline": "2026-12-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Unicorn Next",
+  "biaya": "Gratis",
+  "ringkasan": "YouthX Global Campus Innovation Challenge 2027 is a free, global innovation competition inviting university students aged 18–25...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Athens Institute Undergraduate Mathematics Competition (AIUMC)",
+  "url": "https://studentcompetitions.com/competitions/athens-institute-undergraduate-mathematics-competition-aiumc",
+  "deadline": "2026-12-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Athens Institute",
+  "biaya": "Gratis",
+  "ringkasan": "About the Initiative The Athens Institute Undergraduate Mathematics Competition (AIUMC) is an international competition designed...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Athens Institute Undergraduate Physics Competition (AIUPC)",
+  "url": "https://studentcompetitions.com/competitions/athens-institute-undergraduate-physics-competition-aiupc",
+  "deadline": "2026-12-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Athens Institute",
+  "biaya": "Gratis",
+  "ringkasan": "About the Initiative The Athens Institute Undergraduate Physics Competition (AIUPC) is an international competition designed to...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Athens Institute Undergraduate Economics Competition (AIUEC)",
+  "url": "https://studentcompetitions.com/competitions/athens-institute-undergraduate-economics-competition-aiuec",
+  "deadline": "2026-12-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Athens Institute",
+  "biaya": "Gratis",
+  "ringkasan": "AIUEC is an international competition designed to promote high-quality economic research among undergraduate students worldwide...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Animayo 2027 International Poster Competition",
+  "url": "https://studentcompetitions.com/competitions/animayo-2027-international-poster-competition",
+  "deadline": "2026-12-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Animayo Gran Canaria, International Summit and Film Festival of Animation, Visual Effects and Video Games",
+  "biaya": "Gratis",
+  "ringkasan": "Entry is free, for designers and illustrators of any nationality aged 16 and over. The winning poster becomes the official image...",
+  "hadiah": "500 EUR",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "United Nations OHCHR Third Youth Human Rights Challenge 2026",
+  "url": "https://opportunitydesk.org/2026/12/11/un-ohchr-third-youth-human-rights-challenge-2026/",
+  "deadline": "2026-12-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "In commemoration of the 2026 World Day for the Prevention of and Healing from Child Sexual Exploitation, Abuse and Violence, the Special Rapporteur on the sale, sexual…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "14th PHODAR Biennial Series Awards: Traces Remain",
+  "url": "https://www.contestwatchers.com/14th-phodar-biennial-series-awards-traces-remain/",
+  "deadline": "2027-01-01",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "bukan lomba"
+ },
+ {
+  "judul": "YAI Singapore: Youth AI Hackathon 2026–27 (ages 7–24)",
+  "url": "https://studentcompetitions.com/competitions/yai-singapore-youth-ai-hackathon-2026-27-ages-7-24",
+  "deadline": "2027-01-02",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "YCESS (Youth and Children Education Society (Singapore))",
+  "biaya": "Berbayar",
+  "ringkasan": "YAI Singapore is an international AI hackathon. This listing is intended for students aged 18 to 24 from any country participating...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "International Chemistry Competition 2027",
+  "url": "https://studentcompetitions.com/competitions/international-chemistry-competition-2027",
+  "deadline": "2027-01-03",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Edu.Harbour",
+  "biaya": "Gratis",
+  "ringkasan": "The International Chemistry Competition (IChC) is open to students from around the world. Participants tackle challenging...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "The Oxford Essay Prize",
+  "url": "https://studentcompetitions.com/competitions/the-oxford-essay-prize",
+  "deadline": "2027-01-03",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus usia sekolah"
+ },
+ {
+  "judul": "MIT Climate & Energy Prize 2027",
+  "url": "https://opportunitydesk.org/2026/12/15/mit-climate-energy-prize-2027/",
+  "deadline": "2027-01-04",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "The MIT Climate & Energy Prize competition seeks to move the world closer to net zero carbon emissions by empowering ambitious entrepreneurs to solve the world’s most…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Seattle International Film Festival (SIFF) 2027",
+  "url": "https://www.contestwatchers.com/seattle-international-film-festival-siff-2027/",
+  "deadline": "2027-01-07",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "PIN@20 Essay Competition",
+  "url": "https://studentcompetitions.com/competitions/pin-at-20-essay-competition",
+  "deadline": "2027-01-08",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Paradigm Initiative",
+  "biaya": "Gratis",
+  "ringkasan": "Governments and social media platforms are thinking harder than ever about age limits. Some want to check how old you are before...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Learning to Be Heard - Global Public Speaking Challenge (TED Summer School)",
+  "url": "https://studentcompetitions.com/competitions/learning-to-be-heard-global-public-speaking-challenge-ted-summer-school",
+  "deadline": "2027-01-10",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus usia sekolah"
+ },
+ {
+  "judul": "YRI Global Essay Competition 2027",
+  "url": "https://studentcompetitions.com/competitions/yri-global-essay-competition-2027",
+  "deadline": "2027-01-10",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "jenjang tidak mencakup S1"
+ },
+ {
+  "judul": "Wisden Cricket Photograph of the Year Competition 2026",
+  "url": "https://opportunitydesk.org/2026/12/08/wisden-cricket-photograph-of-the-year-competition-2026/",
+  "deadline": "2027-01-10",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "Launched in 2010, the Wisden Cricket Photograph of the Year Competition invites both amateur and professional photographers from across the globe to submit one or more…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Sony World Photography Awards 2027",
+  "url": "https://studentcompetitions.com/competitions/sony-world-photography-awards-2027",
+  "deadline": "2027-01-12",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Creo",
+  "biaya": "Gratis",
+  "ringkasan": "The student competition of the Sony World Photography Awards provides a platform for photography students worldwide. Prizes...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "World Press Photo Contest 2027",
+  "url": "https://opportunitydesk.org/2026/12/10/world-press-photo-contest-2027/",
+  "deadline": "2027-01-13",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus profesional"
+ },
+ {
+  "judul": "2027 Global Scaling Challenge",
+  "url": "https://studentcompetitions.com/competitions/2027-global-scaling-challenge",
+  "deadline": "2027-01-15",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "The James & Gail Ellis School of Business Leadership, University of New Mexico",
+  "biaya": "Gratis",
+  "ringkasan": "The Global Scaling Challenge is an international student case competition hosted by the James & Gail Ellis School of Business...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "2027 ZEKE Awards for Documentary Photography",
+  "url": "https://www.contestwatchers.com/2027-zeke-awards-for-documentary-photography/",
+  "deadline": "2027-01-15",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "Organized by Social Documentary Network (SDN), the 2027 ZEKE Awards celebrate documentary photography that raises awareness of critical global issues, deepens public…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Red Dot Award: Product Design 2027",
+  "url": "https://www.contestwatchers.com/red-dot-award-product-design-2027/",
+  "deadline": "2027-01-15",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "Super South Poster Design Competition 2027",
+  "url": "https://www.contestwatchers.com/super-south-poster-design-competition-2027/",
+  "deadline": "2027-01-15",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "Super South has opened entries for the 2027 Poster Design Competition, held under the heading “Designing the Future We Imagine“. The global call invites designers…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Commercial Break: make a video or image ad for walking, biking or transit",
+  "url": "https://studentcompetitions.com/competitions/commercial-break-make-a-video-or-image-ad-for-walking-biking-or-transit",
+  "deadline": "2027-01-17",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "wilayah tidak mencakup Indonesia"
+ },
+ {
+  "judul": "International Linguistics Challenge 2026",
+  "url": "https://studentcompetitions.com/competitions/international-linguistics-challenge-2026-1",
+  "deadline": "2027-01-17",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Edu.Harbour",
+  "biaya": "",
+  "ringkasan": "The International Linguistics Challenge (ILC) 2026 is a competition focused on linguistic puzzles and language analysis. Students...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Global Equity Valuation Competition (Season 4)",
+  "url": "https://studentcompetitions.com/competitions/global-equity-valuation-competition-season-4",
+  "deadline": "2027-01-20",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "A. Stotz Investment Research",
+  "biaya": "Gratis",
+  "ringkasan": "Register on website: https://valuationmasterclass.com/gevc/ Event Overview: The Global Equity Valuation Competition (GEVC) 2027...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "2027 French Fashion Awards",
+  "url": "https://studentcompetitions.com/competitions/2027-french-fashion-awards",
+  "deadline": "2027-01-21",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "2027 French Design Awards",
+  "url": "https://studentcompetitions.com/competitions/2027-french-design-awards",
+  "deadline": "2027-01-21",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "International Awards Associate (IAA)",
+  "biaya": "",
+  "ringkasan": "The French Design Awards is an international design competition honouring excellence across architecture, interior, product...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Africa AiPreneur Prize 2027",
+  "url": "https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/",
+  "deadline": "2027-01-22",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "wilayah tidak mencakup Indonesia"
+ },
+ {
+  "judul": "Horizon Academic Essay Prize",
+  "url": "https://studentcompetitions.com/competitions/horizon-academic-essay-prize",
+  "deadline": "2027-01-24",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "jenjang tidak mencakup S1"
+ },
+ {
+  "judul": "New School Building in Sofia – Architecture Competition",
+  "url": "https://www.contestwatchers.com/new-school-building-in-sofia-architecture-competition/",
+  "deadline": "2027-01-27",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "The 18th Comprehensive School “William Gladstone” in Sofia has announced an international architectural competition for a new educational building. The competition…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "QuillCTF January 2027",
+  "url": "https://studentcompetitions.com/competitions/quillctf-january-2027",
+  "deadline": "2027-01-28",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "QuillAudits",
+  "biaya": "Gratis",
+  "ringkasan": "QuillCTF is a free online contest for people who want to learn how smart contracts get hacked. You get ten small Solidity...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "İstanbul Photo Awards 2027 – News Photography Contest",
+  "url": "https://www.contestwatchers.com/istanbul-photo-awards-2027-news-photography-contest/",
+  "deadline": "2027-01-28",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "Anadolu Ajansı (Anadolu Agency) has opened applications for the 13th edition of the İstanbul Photo Awards, an international news photography contest. Professional…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Rondil Young Scholars Essay Challenge",
+  "url": "https://studentcompetitions.com/competitions/rondil-young-scholars-essay-challenge",
+  "deadline": "2027-01-29",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus usia sekolah"
+ },
+ {
+  "judul": "Entrepreneurs Club Venture Challenge 2027",
+  "url": "https://studentcompetitions.com/competitions/entrepreneurs-club-venture-challenge-2027",
+  "deadline": "2027-01-29",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "wilayah tidak mencakup Indonesia"
+ },
+ {
+  "judul": "AT SPARK AFRICA 2027",
+  "url": "https://studentcompetitions.com/competitions/at-spark-africa-2027",
+  "deadline": "2027-01-31",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "wilayah tidak mencakup Indonesia"
+ },
+ {
+  "judul": "The Lucent Atelier",
+  "url": "https://studentcompetitions.com/competitions/the-lucent-atelier",
+  "deadline": "2027-01-31",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "jenjang tidak mencakup S1"
+ },
+ {
+  "judul": "UniBridge IELTS Prep Scholarship 2027 (20 awards)",
+  "url": "https://studentcompetitions.com/competitions/unibridge-ielts-prep-scholarship-2027-20-awards",
+  "deadline": "2027-01-31",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "bukan lomba"
+ },
+ {
+  "judul": "Cheotseon — AI Creator & Maker Debut Stage (Round 1)",
+  "url": "https://studentcompetitions.com/competitions/cheotseon-ai-creator-maker-debut-stage-round-1",
+  "deadline": "2027-01-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Silsok Plus (Silsok+)",
+  "biaya": "Gratis",
+  "ringkasan": "Cheotseon (첫선, meaning \"first appearance\") is a free international debut stage for AI-made work, run by Silsok Plus in Korea...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "YArchinext",
+  "url": "https://studentcompetitions.com/competitions/yarchinext",
+  "deadline": "2027-01-31",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "jenjang tidak mencakup S1"
+ },
+ {
+  "judul": "The Milton Review Essay Prize",
+  "url": "https://studentcompetitions.com/competitions/the-milton-review-essay-prize",
+  "deadline": "2027-01-31",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "wilayah tidak mencakup Indonesia"
+ },
+ {
+  "judul": "NeuraViz AI Challenge 2026–27",
+  "url": "https://studentcompetitions.com/competitions/neuraviz-ai-challenge-2026-27",
+  "deadline": "2027-01-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "NeuraViz Technologies Pvt. Ltd.",
+  "biaya": "Gratis",
+  "ringkasan": "The NeuraViz AI Challenge 2026–27 is a free, online competition for anyone aged 18 or over, anywhere in the world, who has an...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "High School 3 Minute Thesis",
+  "url": "https://studentcompetitions.com/competitions/high-school-3-minute-thesis",
+  "deadline": "2027-01-31",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "jenjang tidak mencakup S1"
+ },
+ {
+  "judul": "ERI Economics and Business Competition 2026-27",
+  "url": "https://studentcompetitions.com/competitions/eri-economics-and-business-competition-2026-27",
+  "deadline": "2027-01-31",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus usia sekolah"
+ },
+ {
+  "judul": "TOKYO LIGHTS 2027 International Projection Mapping Competition",
+  "url": "https://www.contestwatchers.com/tokyo-lights-2027-international-projection-mapping-competition/",
+  "deadline": "2027-01-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "The International Projection Mapping Award TOKYO Executive Committee has opened entries for the TOKYO LIGHTS 2027 International Projection Mapping Competition. The…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "20th Fest Anča International Animation Festival 2027",
+  "url": "https://www.contestwatchers.com/20th-fest-anca-international-animation-festival-2027/",
+  "deadline": "2027-01-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "The Anča civic association has opened the call for entries for the 20th Fest Anča International Animation Festival. The milestone edition of the Slovak festival will…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "C-IDEA Design Award 2027",
+  "url": "https://www.contestwatchers.com/c-idea-design-award-2027/",
+  "deadline": "2027-01-31",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "St. Gallen Symposium Global Ideas Competition 2027",
+  "url": "https://studentcompetitions.com/competitions/st-gallen-symposium-global-ideas-competition-2027",
+  "deadline": "2027-02-01",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "jenjang tidak mencakup S1"
+ },
+ {
+  "judul": "Comic-Con International Independent Film Festival (CCI-IFF) 2027",
+  "url": "https://www.contestwatchers.com/comic-con-international-independent-film-festival-cci-iff-2027/",
+  "deadline": "2027-02-01",
+  "status": "cek",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "San Diego Comic Convention has announced the Comic-Con International Independent Film Festival 2027. The 2027 edition marks its twentieth year as a juried event and is…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Qynari Story Competition 2027",
+  "url": "https://opportunitydesk.org/2026/11/25/qynari-story-competition-2027/",
+  "deadline": "2027-02-01",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "Fantastic Fibers 2027 – International Exhibition Competition",
+  "url": "https://www.contestwatchers.com/fantastic-fibers-2027-international-exhibition-competition/",
+  "deadline": "2027-02-02",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "Belfast Photo Festival 2027",
+  "url": "https://www.contestwatchers.com/belfast-photo-festival-2027/",
+  "deadline": "2027-02-05",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "World Food Photography Awards 2027",
+  "url": "https://www.contestwatchers.com/world-food-photography-awards-2027/",
+  "deadline": "2027-02-07",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "IIDA Student Design Competition 2027",
+  "url": "https://www.contestwatchers.com/iida-student-design-competition-2027/",
+  "deadline": "2027-02-08",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "The International Interior Design Association (IIDA) has announced the 2027 IIDA Student Design Competition. The 14th annual edition of the competition invites design…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "The Harvard Crimson Global Essay Competition 2027",
+  "url": "https://studentcompetitions.com/competitions/the-harvard-crimson-global-essay-competition-2027",
+  "deadline": "2027-02-10",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus usia sekolah"
+ },
+ {
+  "judul": "European Design Awards 2027",
+  "url": "https://www.contestwatchers.com/european-design-awards-2027/",
+  "deadline": "2027-02-13",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "The Design Federation OÜ has opened entries for the European Design Awards 2027, the annual pan-European award for communication design. The call is open to designers…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Scientific Figure Student Award for Research Figures and Scientific Illustration",
+  "url": "https://studentcompetitions.com/competitions/scientific-figure-student-award-for-research-figures-and-scientific-illustration",
+  "deadline": "2027-02-15",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Scientific Figure",
+  "biaya": "Gratis",
+  "ringkasan": "Scientific Figure is a tool for making publication figures, used by more than 5,000 researchers at 193 universities and...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "NSS Gerard K. O’Neill Space Settlement Contest 2027",
+  "url": "https://www.contestwatchers.com/nss-gerard-k-oneill-space-settlement-contest-2027/",
+  "deadline": "2027-02-15",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus usia sekolah"
+ },
+ {
+  "judul": "World Illustration Awards 2027",
+  "url": "https://www.contestwatchers.com/world-illustration-awards-2027/",
+  "deadline": "2027-02-17",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "DIELINE Awards 2027 – Packaging Design Competition",
+  "url": "https://www.contestwatchers.com/dieline-awards-2027-packaging-design-competition/",
+  "deadline": "2027-02-26",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "Never Such Innocence International Competition 2026/27",
+  "url": "https://www.contestwatchers.com/never-such-innocence-international-competition-2026-27/",
+  "deadline": "2027-02-26",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "khusus usia sekolah"
+ },
+ {
+  "judul": "AZ Awards 2027 – Architecture and Design Competition",
+  "url": "https://www.contestwatchers.com/az-awards-2027-architecture-and-design-competition/",
+  "deadline": "2027-02-26",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "The 2027 edition of the AZ Awards has been announced by AZURE Magazine. The international architecture and design competition showcases the world’s best projects…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "2027 Sejong Writing Competition (Sijo)",
+  "url": "https://studentcompetitions.com/competitions/sejong-international-sijo-competition",
+  "deadline": "2027-02-28",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "wilayah tidak mencakup Indonesia"
+ },
+ {
+  "judul": "The Age of Aesthetic Intelligence: Who Am I?",
+  "url": "https://studentcompetitions.com/competitions/the-age-of-aesthetic-intelligence-who-am-i-1",
+  "deadline": "2027-02-28",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "The Age of Aesthetic Intelligence",
+  "biaya": "Gratis",
+  "ringkasan": "The Age of Aesthetic Intelligence: Who Am I? is a free global touring exhibition of interactive art made by creators aged 13-19...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Before You Share Xperience",
+  "url": "https://studentcompetitions.com/competitions/before-you-share-xperience",
+  "deadline": "2027-02-28",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "wilayah tidak mencakup Indonesia"
+ },
+ {
+  "judul": "AItoNFT Founding Creator Challenge",
+  "url": "https://studentcompetitions.com/competitions/aitonft-founding-creator-challenge",
+  "deadline": "2027-02-28",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "The Bath in the Lake – Madeby Competition",
+  "url": "https://www.contestwatchers.com/the-bath-in-the-lake-madeby-competition/",
+  "deadline": "2027-02-28",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "Families4Families Exceptional Changemaker Award",
+  "url": "https://studentcompetitions.com/competitions/families4families-exceptional-changemaker-award",
+  "deadline": "2027-03-01",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "wilayah tidak mencakup Indonesia"
+ },
+ {
+  "judul": "2027 Science Without Borders® Challenge - International Art Contest",
+  "url": "https://studentcompetitions.com/competitions/2027-science-without-borders-challenge-international-art-contest",
+  "deadline": "2027-03-01",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "jenjang tidak mencakup S1"
+ },
+ {
+  "judul": "Student Essay Competition 2027",
+  "url": "https://studentcompetitions.com/competitions/student-essay-competition-2027",
+  "deadline": "2027-03-02",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Privacy Laws & Business",
+  "biaya": "Gratis",
+  "ringkasan": "Submit 1,500 words in English which answers the following question: \"To what extent is control a useful way to allocate...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "2027 NYX Design Awards — International Call for Entries",
+  "url": "https://studentcompetitions.com/competitions/2027-nyx-design-awards-international-call-for-entries",
+  "deadline": "2027-03-04",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "International Awards Associate (IAA)",
+  "biaya": "Berbayar",
+  "ringkasan": "Honouring Design Influence & Industry Impact Worldwide The 2027 NYX Design Awards invites designers, architects, creative studios...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "The TDC 73rd Annual Competition",
+  "url": "https://www.contestwatchers.com/the-tdc-73rd-annual-competition/",
+  "deadline": "2027-03-05",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "The ADC 106th Annual Awards",
+  "url": "https://www.contestwatchers.com/the-adc-106th-annual-awards/",
+  "deadline": "2027-03-05",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "2027 Tokyo Design Awards",
+  "url": "https://studentcompetitions.com/competitions/2027-tokyo-design-awards",
+  "deadline": "2027-03-11",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "International Awards Associate (IAA)",
+  "biaya": "",
+  "ringkasan": "The Tokyo Design Awards is an international design competition recognizing excellence in architecture, interior, product...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Bogliasco Foundation Fall 2027 & Spring 2028 Fellowships",
+  "url": "https://www.contestwatchers.com/bogliasco-foundation-fall-2027-spring-2028-fellowships/",
+  "deadline": "2027-03-11",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "bukan lomba"
+ },
+ {
+  "judul": "Veritas AI International High School Hackathon",
+  "url": "https://studentcompetitions.com/competitions/veritas-ai-international-high-school-hackathon-2",
+  "deadline": "2027-03-12",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "jenjang tidak mencakup S1"
+ },
+ {
+  "judul": "Verallia Design Awards 2027",
+  "url": "https://www.contestwatchers.com/verallia-design-awards-2027/",
+  "deadline": "2027-03-14",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "Verallia has opened the 18th edition of the Verallia Design Awards, the 2027 student packaging design competition built around the theme “Glass Generations“. The call is…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Power the Community Competition",
+  "url": "https://studentcompetitions.com/competitions/power-the-community-competition",
+  "deadline": "2027-03-15",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Energy mentors",
+  "biaya": "Gratis",
+  "ringkasan": "The Power The Community Competition is an international college energy design challenge open to students worldwide. Energy...",
+  "hadiah": "Up to $31 000 Prize pool",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "S01 Contest - Founding Collection",
+  "url": "https://studentcompetitions.com/competitions/s01-contest-founding-collection",
+  "deadline": "2027-03-15",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Wololoom",
+  "biaya": "Gratis",
+  "ringkasan": "S01 Founding Collection is Wololoom's first open call for independent fashion designers. Wololoom is a made-to-order fashion...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "SEGD Global Design Awards 2027",
+  "url": "https://www.contestwatchers.com/segd-global-design-awards-2027/",
+  "deadline": "2027-03-15",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "The Society for Experiential Graphic Design (SEGD) has opened the entry portal for the SEGD Global Design Awards 2027. The 2027 edition marks 40 years of the program…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "International Excellence Awards 2027",
+  "url": "https://studentcompetitions.com/competitions/international-excellence-awards-2027-1",
+  "deadline": "2027-03-16",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Architecture & Design Community",
+  "biaya": "Berbayar",
+  "ringkasan": "The International Excellence Awards 2027 (IEA), organised by Architecture & Design Community, recognise outstanding work in...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Tap Design Award",
+  "url": "https://studentcompetitions.com/competitions/tap-design-award",
+  "deadline": "2027-03-23",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "desall.com",
+  "biaya": "Gratis",
+  "ringkasan": "Tap Design Award A leading company in the production and distribution of taps and Desall invite you to design a new customisable...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Brugnera Futura – Terraviva Competitions",
+  "url": "https://www.contestwatchers.com/brugnera-futura-terraviva-competitions/",
+  "deadline": "2027-03-26",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "The Fountain Essay Contest: Vulnerable",
+  "url": "https://studentcompetitions.com/competitions/the-fountain-essay-contest-vulnerable",
+  "deadline": "2027-03-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "The Fountain Magazine",
+  "biaya": "Gratis",
+  "ringkasan": "When have you felt vulnerable? You might write about the pressure to get everything right, the cost of college or the first time...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Starbridge Better Communities Scholarship",
+  "url": "https://studentcompetitions.com/competitions/starbridge-better-communities-scholarship",
+  "deadline": "2027-03-31",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "bukan lomba"
+ },
+ {
+  "judul": "MYOCARDIA: Segment Myocarditis Lesions in Cardiac MRI",
+  "url": "https://studentcompetitions.com/competitions/myocardia-segment-myocarditis-lesions-in-cardiac-mri",
+  "deadline": "2027-03-31",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Greater Paris University Hospitals (AP-HP), MIRACL.ai",
+  "biaya": "Gratis",
+  "ringkasan": "MYOCARDIA is a free international data challenge organized by Greater Paris University Hospitals (AP-HP) and its MIRACL.ai...",
+  "hadiah": "€25,000 in cash prizes",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "YourHealthier Health Science Scholarship",
+  "url": "https://studentcompetitions.com/competitions/yourhealthier-health-science-scholarship",
+  "deadline": "2027-03-31",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "bukan lomba"
+ },
+ {
+  "judul": "BIG SEE Awards 2027",
+  "url": "https://www.contestwatchers.com/big-see-awards-2027/",
+  "deadline": "2027-03-31",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "Creative Photo Awards 2027",
+  "url": "https://www.contestwatchers.com/creative-photo-awards-2027/",
+  "deadline": "2027-04-01",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "Siena Awards has opened entries for the Creative Photo Awards 2027, an international photography competition organized under the Siena Awards umbrella. The contest…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Prisma Art Prize – 21st Edition",
+  "url": "https://www.contestwatchers.com/prisma-art-prize-21st-edition/",
+  "deadline": "2027-04-02",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "Il Varco has opened the 21st edition of the Prisma Art Prize, an international art competition for emerging painters and visual artists. The call invites artists from…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "D&AD Awards 2027",
+  "url": "https://www.contestwatchers.com/dad-awards-2027/",
+  "deadline": "2027-04-07",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "ACSA 2027 Design For Freedom Competition",
+  "url": "https://www.contestwatchers.com/acsa-2027-design-for-freedom-competition/",
+  "deadline": "2027-04-07",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "The Association of Collegiate Schools of Architecture (ACSA) and Grace Farms have announced the 2027 Design for Freedom Competition. The student competition runs for the…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "International Architecture & Design Awards (IADA) 2027",
+  "url": "https://www.contestwatchers.com/international-architecture-design-awards-iada-2027/",
+  "deadline": "2027-04-09",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "SOLIWAYS 2027 — IT Event & Web Hackathon in Tangier, Morocco (13–16 April 2027)",
+  "url": "https://studentcompetitions.com/competitions/soliways-2027-it-event-web-hackathon-in-tangier-morocco-13-16-april-2027-1",
+  "deadline": "2027-04-12",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "wilayah tidak mencakup Indonesia"
+ },
+ {
+  "judul": "Freshwood Student Woodworking Competition",
+  "url": "https://studentcompetitions.com/competitions/freshwood-student-woodworking-competition",
+  "deadline": "2027-04-15",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "wilayah tidak mencakup Indonesia"
+ },
+ {
+  "judul": "Voice Talent Online Global Scholarship",
+  "url": "https://studentcompetitions.com/competitions/voice-talent-online-global-scholarship",
+  "deadline": "2027-04-30",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "bukan lomba"
+ },
+ {
+  "judul": "JING SHAN CREATIVE ART AWARDS 2026/27",
+  "url": "https://studentcompetitions.com/competitions/jing-shan-creative-art-awards-202627",
+  "deadline": "2027-04-30",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "Nikon Small World 2027 Photomicrography and Video Competition",
+  "url": "https://www.contestwatchers.com/nikon-small-world-2027-photomicrography-and-video-competition/",
+  "deadline": "2027-04-30",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "Nikon Instruments Inc. has opened entries for the 53rd annual Nikon Small World Photomicrography and Video Competition. The 2027 edition is now accepting submissions…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "MakeDox 2027 – Creative Documentary Film Festival",
+  "url": "https://www.contestwatchers.com/makedox-2027-creative-documentary-film-festival/",
+  "deadline": "2027-05-01",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "The Association MakeDox has announced the call for entries for the 18th edition of MakeDox Creative Documentary Film Festival. The 2027 edition invites creative…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Houzee Awards 2027",
+  "url": "https://www.contestwatchers.com/houzee-awards-2027/",
+  "deadline": "2027-05-07",
+  "status": "cek",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "The Houzee Awards 2027 are an international competition dedicated to residential design: houses, apartments, interiors, gardens and the objects that fill them…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Courtyard Stories – TerraViva Competitions",
+  "url": "https://www.contestwatchers.com/courtyard-stories-terraviva-competitions/",
+  "deadline": "2027-05-07",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "TerraViva Competitions has launched the Courtyard Stories architecture competition for 2026, inviting architects and designers from around the world to submit proposals…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Sharjah Advanced Industrial AI Accelerator 2027",
+  "url": "https://opportunitydesk.org/2026/10/26/sharjah-advanced-industrial-ai-accelerator-2027/",
+  "deadline": "2027-05-24",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "bukan lomba"
+ },
+ {
+  "judul": "SADC Secondary School Essay Competition 2027",
+  "url": "https://opportunitydesk.org/2026/11/21/sadc-secondary-school-essay-competition-2027/",
+  "deadline": "2027-05-31",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "wilayah tidak mencakup Indonesia"
+ },
+ {
+  "judul": "Drone Photo Awards 2027",
+  "url": "https://www.contestwatchers.com/drone-photo-awards-2027/",
+  "deadline": "2027-06-01",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "Siena Awards has opened entries for the Drone Photo Awards 2027, an international competition for aerial photography and video organized under the Siena Awards umbrella…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Ideas 4 Wood 2026/2027 Design Contest",
+  "url": "https://www.contestwatchers.com/ideas-4-wood-2026-2027-design-contest/",
+  "deadline": "2027-06-04",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "TABU Spa has opened the 9th edition of the Ideas4Wood Design Contest 2026/2027. The contest invites designers to propose wood surface decorations for furniture and…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Animest 2027 – 22nd Bucharest International Animation Film Festival",
+  "url": "https://www.contestwatchers.com/animest-2027-22nd-bucharest-international-animation-film-festival/",
+  "deadline": "2027-06-20",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "Animest has opened the call for entries for Animest 2027, the 22nd edition of the Bucharest International Animation Film Festival. The festival will take place in…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Epson International Pano Awards 2027 Competition",
+  "url": "https://www.contestwatchers.com/epson-international-pano-awards-2027-competition/",
+  "deadline": "2027-07-12",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "The Epson International Pano Awards has opened for entries to its 2027 competition, inviting photographers from around the world to submit panoramic images across Open…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Communication Arts 2027 Advertising Competition",
+  "url": "https://www.contestwatchers.com/communication-arts-2027-advertising-competition/",
+  "deadline": "2027-07-16",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "",
+  "biaya": "",
+  "ringkasan": "Communication Arts has announced the call for entries for its 2027 Advertising Competition. The annual competition recognizes creativity in advertising worldwide. The…",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Nurbly build competition",
+  "url": "https://studentcompetitions.com/competitions/nurbly-build-competition",
+  "deadline": "2027-07-25",
+  "status": "cocok",
+  "tanggal": "2026-12-25",
+  "penyelenggara": "Nurbly",
+  "biaya": "Gratis",
+  "ringkasan": "The Nurbly Build Challenge is a free, fully online CAD design competition. Over six months you design one complete drone, one...",
+  "hadiah": "",
+  "tingkat": "internasional"
+ },
+ {
+  "judul": "Poster for___. International Poster Competition – 6th Edition",
+  "url": "https://www.contestwatchers.com/poster-for___-international-poster-competition-6th-edition/",
+  "deadline": "2028-01-10",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
+ },
+ {
+  "judul": "Call for Submissions for Young Voices Anthology 2027",
+  "url": "https://opportunitydesk.org/2026/12/09/young-voices-anthology-2027/",
+  "deadline": "2028-02-28",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "bukan lomba"
+ },
+ {
+  "judul": "Chevalvenda.com",
+  "url": "https://studentcompetitions.com/competitions/logo-design-competition",
+  "deadline": "2034-01-21",
+  "status": "tolak",
+  "tanggal": "2026-12-25",
+  "alasan": "ajang profesional tanpa jalur mahasiswa"
  }
 ]

@@ -75,6 +75,10 @@ def biaya(item):
     return ""
 
 
+def tingkat(item):
+    return "internasional" if re.search(r"Tingkat Internasional|(?i:\binternasional\b|international)", item["judul"] + " " + item["isi"][:600]) else "nasional"
+
+
 def penyelenggara(item):
     m = re.search(r"(.*?) Simpan Bagikan Event Ini", item["isi"])
     if m and item["judul"] in m[1]:

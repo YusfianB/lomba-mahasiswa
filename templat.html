@@ -34,7 +34,7 @@ a{color:var(--tautan);text-underline-offset:.18em}
 .cek{font-size:.925rem;font-weight:600}
 .kosong{color:var(--redup)}
 footer{padding-block:2.5rem;color:var(--redup);font-size:.925rem}
-@media (max-width:36rem){header{padding-top:1.75rem}li{grid-template-columns:1fr;gap:.35rem}.tutup{display:flex;gap:.6rem;align-items:baseline}form label{flex:1 1 100%}form{position:static}}
+@media (max-width:36rem){header{padding-top:1.75rem}li{grid-template-columns:1fr;gap:.35rem}.tutup{display:flex;gap:.6rem;align-items:baseline}form label{flex:1 1 8rem}form label:first-child{flex-basis:100%}form{position:static}}
 </style>
 </head>
 <body>
@@ -45,14 +45,15 @@ footer{padding-block:2.5rem;color:var(--redup);font-size:.925rem}
 <main>
 <form role="search" id="saring" hidden>
 <label>Cari lomba<input type="search" id="cari" placeholder="Misalnya esai, bisnis, desain" autocomplete="off"></label>
+<label>Cakupan<select id="tingkat"><option value="">Semua</option><option value="nasional">Nasional</option><option value="internasional">Internasional</option></select></label>
 <label>Biaya<select id="biaya"><option value="">Semua</option><option value="gratis">Gratis</option><option value="berbayar">Berbayar</option><option value="lain">Tidak disebutkan</option></select></label>
 </form>
-<p id="nihil" class="kosong" role="status" hidden>Tidak ada lomba yang cocok. Coba kata lain atau pilih biaya "Semua".</p>
+<p id="nihil" class="kosong" role="status" hidden>Tidak ada lomba yang cocok. Coba kata lain atau ubah pilihan ke "Semua".</p>
 <section data-dibuat="{{HARI_INI}}"><h2 id="baru">Baru hari ini</h2>{{BARU}}</section>
 <section><h2>Masih buka</h2>{{LAMA}}</section>
 </main>
 <footer>
-<p>Data dikumpulkan otomatis dari <a href="https://luarkampus.id/events">Luarkampus</a>, <a href="https://www.infolomba.id/">Info Lomba</a>, dan <a href="https://lombahub.com/">LombaHub</a>. Deadline, biaya, dan syarat bisa berubah atau salah terbaca, jadi pastikan di halaman penyelenggara sebelum mendaftar.</p>
+<p>Data dikumpulkan otomatis dari <a href="https://luarkampus.id/events">Luarkampus</a>, <a href="https://www.infolomba.id/">Info Lomba</a>, <a href="https://lombahub.com/">LombaHub</a>, <a href="https://studentcompetitions.com/competitions">StudentCompetitions</a>, <a href="https://www.contestwatchers.com/">Contest Watchers</a>, dan <a href="https://opportunitydesk.org/category/contests/">Opportunity Desk</a>. Deadline, biaya, dan syarat bisa berubah atau salah terbaca, jadi pastikan di halaman penyelenggara sebelum mendaftar.</p>
 </footer>
 <script>
 const $=id=>document.getElementById(id), semua=[...document.querySelectorAll("li")];
@@ -66,10 +67,10 @@ const hidup=semua.filter(li=>{
   return true});
 if(document.querySelector("[data-dibuat]").dataset.dibuat!==kini)$("baru").textContent="Baru pada pembaruan terakhir";
 function terapkan(){
-  const kata=$("cari").value.toLowerCase().split(/\s+/).filter(Boolean),b=$("biaya").value;let n=0;
+  const kata=$("cari").value.toLowerCase().split(/\s+/).filter(Boolean),b=$("biaya").value,g=$("tingkat").value;let n=0;
   for(const li of hidup){const t=li.textContent.toLowerCase();
-    li.hidden=!(kata.every(k=>t.includes(k))&&(!b||li.dataset.biaya===b));n+=!li.hidden}
-  const aktif=kata.length||b;
+    li.hidden=!(kata.every(k=>t.includes(k))&&(!b||li.dataset.biaya===b)&&(!g||li.dataset.tingkat===g));n+=!li.hidden}
+  const aktif=kata.length||b||g;
   for(const s of document.querySelectorAll("section"))s.hidden=!!aktif&&!s.querySelector("li:not([hidden])");
   $("jumlah").textContent=n;$("nihil").hidden=!aktif||n>0}
 $("saring").hidden=false;

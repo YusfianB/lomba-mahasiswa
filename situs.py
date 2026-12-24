@@ -9,6 +9,7 @@ from datetime import date
 from html import escape
 from pathlib import Path
 
+import internasional
 import lomba
 import saring
 
@@ -34,14 +35,17 @@ def perbarui(data, kandidat, tutup, hari_ini):
     for k in kandidat:
         if not k["deadline"] or lomba.sudah_ada(k, data):
             continue
-        status, alasan = saring.saring(k)
+        # Sumber internasional menilai dan mengisi rinciannya sendiri.
+        siap = k.get("status")
+        status, alasan = (siap, k.get("alasan", "")) if siap else saring.saring(k)
         catatan = {"judul": k["judul"], "url": k["url"], "deadline": k["deadline"], "status": status,
                    "tanggal": hari_ini}
         if status == "tolak":
             catatan["alasan"] = alasan
         else:
-            catatan |= {"penyelenggara": saring.penyelenggara(k), "biaya": saring.biaya(k),
-                        "ringkasan": saring.ringkasan(k)}
+            catatan |= {x: k.get(x, "") for x in ("penyelenggara", "biaya", "ringkasan", "hadiah", "tingkat")} if siap else \
+                {"penyelenggara": saring.penyelenggara(k), "biaya": saring.biaya(k), "ringkasan": saring.ringkasan(k),
+                 "tingkat": saring.tingkat(k)}
         data.append(catatan)
     return data
 
@@ -50,12 +54,16 @@ def baris(i, hari_ini):
     sisa = (date.fromisoformat(i["deadline"]) - date.fromisoformat(hari_ini)).days
     hitung = "Hari ini" if sisa == 0 else f"{sisa} hari lagi"
     info = [escape(i[k]) for k in ("penyelenggara", "biaya") if i.get(k)]
+    luar = i.get("tingkat") == "internasional"
+    if luar:
+        info.append("Internasional")
     if i.get("hadiah"):
         info.append("Hadiah: " + escape(i["hadiah"]))
     cek = '<p class="cek">Cek syarat: keterangan peserta di sumber tidak jelas atau bertentangan.</p>' if i["status"] == "cek" else ""
-    isi = f"<p>{escape(i['ringkasan'])}</p>" if i.get("ringkasan") else ""
+    bahasa = ' lang="en"' if any(x in i["url"] for x in internasional.HOST) else ""
+    isi = f"<p{bahasa}>{escape(i['ringkasan'])}</p>" if i.get("ringkasan") else ""
     kelompok = "gratis" if i.get("biaya", "").lower() == "gratis" else "berbayar" if i.get("biaya") else "lain"
-    return f"""<li data-deadline="{i['deadline']}" data-biaya="{kelompok}">
+    return f"""<li data-deadline="{i['deadline']}" data-biaya="{kelompok}" data-tingkat="{'internasional' if luar else 'nasional'}">
 <div class="tutup{' dekat' if sisa <= 7 else ''}"><strong>{hitung}</strong><time datetime="{i['deadline']}">{tanggal_id(i['deadline'])}</time></div>
 <div class="isi"><h3><a href="{escape(i['url'])}" rel="noopener nofollow">{escape(i['judul'])}</a></h3>
 <p class="info">{'<span> · </span>'.join(info)}</p>{isi}{cek}</div></li>"""
