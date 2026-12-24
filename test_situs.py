@@ -4,6 +4,7 @@ import indonesia
 import internasional
 import lomba
 import saring
+import terjemah
 import situs
 
 
@@ -77,6 +78,28 @@ class Indonesia(unittest.TestCase):
         self.assertFalse(lomba.sudah_ada(x("Lomba Esai INVISCO", "a.id"), [a]))
         self.assertFalse(lomba.sudah_ada(x("Lomba Esai INVISCO", "b.id"), [a | {"status": "tolak"}]))
         self.assertFalse(lomba.sudah_ada(x("Lomba Esai INVISCO", "b.id", "2027-05-01"), [a]))
+
+
+class Terjemah(unittest.TestCase):
+    EN = "The contest is open to students of all ages and countries."
+
+    def test_bahasa(self):
+        self.assertTrue(terjemah.inggris(self.EN))
+        self.assertFalse(terjemah.inggris("Lomba desain untuk mahasiswa dan umum dari seluruh Indonesia."))
+
+    def test_gagal_tetap_asli(self):
+        def minta(t):
+            raise ValueError("jatah habis")
+        i = {"ringkasan": self.EN, "deadline": "2027-01-01"}
+        self.assertEqual(terjemah.lengkapi([i], minta), (0, ["jatah habis"]))
+        self.assertNotIn("ringkasan_id", i)
+
+    def test_hanya_yang_perlu(self):
+        daftar = [{"ringkasan": self.EN, "deadline": "2027-01-01"}, {"ringkasan": "Lomba esai untuk umum.", "deadline": "2027-01-01"},
+                  {"ringkasan": self.EN, "ringkasan_id": "sudah", "deadline": "2027-01-01"}]
+        self.assertEqual(terjemah.lengkapi(daftar, lambda t: "<b>terjemahan"), (1, []))
+        self.assertEqual(daftar[2]["ringkasan_id"], "sudah")
+        self.assertIn("&lt;b&gt;terjemahan", situs.ringkasan(daftar[0]))
 
 
 class Internasional(unittest.TestCase):

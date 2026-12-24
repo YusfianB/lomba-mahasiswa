@@ -188,4 +188,3 @@ def rinci_drivendata(item):
 SUMBER = {"studentcompetitions": studentcompetitions, "contestwatchers": contestwatchers,
           "opportunitydesk": opportunitydesk, "drivendata": drivendata}
 RINCI = {"studentcompetitions": rinci_studentcompetitions, "drivendata": rinci_drivendata}
-HOST = ("studentcompetitions.com", "contestwatchers.com", "opportunitydesk.org")

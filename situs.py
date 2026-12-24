@@ -8,16 +8,24 @@ import sys
 from datetime import date
 from html import escape
 from pathlib import Path
+from urllib.parse import quote, urlsplit
 
-import internasional
 import lomba
 import saring
+import terjemah
 
 DASAR = Path(__file__).resolve().parent
 DATA = DASAR / "data.json"
 PUBLIK = DASAR / "publik"
 BULAN = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober",
          "November", "Desember"]
+
+
+SUMBER = {"luarkampus.id": "Luarkampus", "infolomba.id": "Info Lomba", "lombahub.com": "LombaHub",
+          "kabarlomba.com": "KabarLomba", "silomba.id": "Silomba", "lombakita.com": "Lombakita",
+          "studentcompetitions.com": "StudentCompetitions", "contestwatchers.com": "Contest Watchers",
+          "opportunitydesk.org": "Opportunity Desk"}
+SITUS_INGGRIS = ("StudentCompetitions", "Contest Watchers", "Opportunity Desk", "DrivenData")
 
 
 def tanggal_id(iso):
@@ -50,30 +58,50 @@ def perbarui(data, kandidat, tutup, hari_ini):
     return data
 
 
+def terbuka(data, hari_ini):
+    return sorted((i for i in data if i["status"] in ("cocok", "cek") and i["deadline"] >= hari_ini
+                   and i["url"].startswith("https://")), key=lambda i: i["deadline"])
+
+
+def ringkasan(i):
+    asli = i.get("ringkasan", "")
+    if not asli:
+        return ""
+    if i.get("ringkasan_id"):
+        return (f'<p class="id">{escape(i["ringkasan_id"])}</p>'
+                f'<p class="asli" lang="en" hidden>{escape(asli)}</p>')
+    return f"<p{' lang=\"en\"' if terjemah.inggris(asli) else ''}>{escape(asli)}</p>"
+
+
 def baris(i, hari_ini):
     sisa = (date.fromisoformat(i["deadline"]) - date.fromisoformat(hari_ini)).days
-    hitung = "Hari ini" if sisa == 0 else f"{sisa} hari lagi"
-    info = [escape(i[k]) for k in ("penyelenggara", "biaya") if i.get(k)]
-    luar = i.get("tingkat") == "internasional"
-    if luar:
-        info.append("Internasional")
+    hitung = "Tutup hari ini" if sisa == 0 else f"Tutup {sisa} hari lagi"
+    luar, biaya = i.get("tingkat") == "internasional", i.get("biaya", "")
+    kelompok = "gratis" if biaya.lower() == "gratis" else "berbayar" if biaya else "lain"
+    info = ["Internasional" if luar else "Nasional", escape(biaya) or "Biaya tidak disebutkan"]
+    if i.get("penyelenggara"):
+        info.append(escape(i["penyelenggara"]))
     if i.get("hadiah"):
         info.append("Hadiah: " + escape(i["hadiah"]))
-    cek = '<p class="cek">Cek syarat: keterangan peserta di sumber tidak jelas atau bertentangan.</p>' if i["status"] == "cek" else ""
-    bahasa = ' lang="en"' if (any(x in i["url"] for x in internasional.HOST) or i.get("penyelenggara") == "DrivenData") else ""
-    isi = f"<p{bahasa}>{escape(i['ringkasan'])}</p>" if i.get("ringkasan") else ""
+    catatan = ""
     if sisa > 300:
-        isi += '<p class="cek">Tanggal ini akhir seluruh rangkaian. Tahap pendaftaran bisa tutup lebih awal.</p>'
-    kelompok = "gratis" if i.get("biaya", "").lower() == "gratis" else "berbayar" if i.get("biaya") else "lain"
+        catatan += '<p class="cek">Tanggal ini akhir seluruh rangkaian. Tahap pendaftaran bisa tutup lebih awal.</p>'
+    if i["status"] == "cek":
+        catatan += '<p class="cek">Cek syarat: keterangan peserta di sumber tidak jelas atau bertentangan.</p>'
+    url = escape(i["url"])
+    sumber = SUMBER.get(urlsplit(i["url"]).netloc.removeprefix("www."), "DrivenData")
+    aksi = f'<a href="{url}" rel="noopener nofollow">Lihat syarat dan daftar di {sumber}</a>'
+    if sumber in SITUS_INGGRIS:
+        aksi += (f'<a href="https://translate.google.com/translate?sl=en&amp;tl=id&amp;u={quote(i["url"], safe="")}"'
+                 ' rel="noopener nofollow">Buka versi bahasa Indonesia</a>')
     return f"""<li data-deadline="{i['deadline']}" data-biaya="{kelompok}" data-tingkat="{'internasional' if luar else 'nasional'}">
 <div class="tutup{' dekat' if sisa <= 7 else ''}"><strong>{hitung}</strong><time datetime="{i['deadline']}">{tanggal_id(i['deadline'])}</time></div>
-<div class="isi"><h3><a href="{escape(i['url'])}" rel="noopener nofollow">{escape(i['judul'])}</a></h3>
-<p class="info">{'<span> · </span>'.join(info)}</p>{isi}{cek}</div></li>"""
+<div class="isi"><h3><a href="{url}" rel="noopener nofollow">{escape(i['judul'])}</a></h3>
+<p class="info">{'<span> · </span>'.join(info)}</p>{ringkasan(i)}{catatan}<p class="aksi">{aksi}</p></div></li>"""
 
 
 def halaman(data, hari_ini):
-    buka = sorted((i for i in data if i["status"] in ("cocok", "cek") and i["deadline"] >= hari_ini
-                   and i["url"].startswith("https://")), key=lambda i: i["deadline"])
+    buka = terbuka(data, hari_ini)
     baru = [i for i in buka if i["tanggal"] == hari_ini]
     lama = [i for i in buka if i["tanggal"] != hari_ini]
     daftar = lambda isi, kosong: (f"<ul>{''.join(baris(i, hari_ini) for i in isi)}</ul>" if isi
@@ -95,8 +123,11 @@ def utama(hanya_halaman=False):
             sys.exit("Semua sumber gagal dibaca. Situs lama dibiarkan apa adanya.")
         sebelum = len(data)
         data = perbarui(data, kandidat, tutup, hari_ini)
+        jumlah_terjemah, gagal = terjemah.lengkapi(terbuka(data, hari_ini))
+        if gagal:
+            print(f"::warning::{len(gagal)} ringkasan belum diterjemahkan: {gagal[0]}")
         lomba.simpan(DATA, data)
-        print(f"{jumlah} terdaftar, {len(data) - sebelum} catatan baru")
+        print(f"{jumlah} terdaftar, {len(data) - sebelum} catatan baru, {jumlah_terjemah} ringkasan diterjemahkan")
         for i in data[sebelum:]:
             if i["status"] != "tutup":
                 print(f"  {i['status']}: {i['judul']} {i.get('alasan', '')}")

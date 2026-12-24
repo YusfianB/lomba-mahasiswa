@@ -14,10 +14,23 @@ main,header,footer{max-width:54rem;margin:auto;padding-inline:1.25rem}
 header{padding-block:2.5rem 1.5rem}
 h1{font-size:clamp(1.75rem,5vw,2.6rem);line-height:1.12;letter-spacing:-.02em;margin:0 0 .6rem;text-wrap:balance}
 header p{margin:0;color:var(--redup);max-width:60ch}
-form{position:sticky;top:0;z-index:1;background:var(--kertas);border-bottom:1px solid var(--garis);padding-block:.75rem;display:flex;flex-wrap:wrap;gap:.75rem}
-label{display:grid;gap:.2rem;font-size:.875rem;color:var(--redup)}
-label:first-child{flex:1 1 15rem}
-input,select{font:inherit;font-size:1rem;color:var(--tinta);background:var(--muka);border:1px solid #7b8b90;border-radius:6px;padding:.5rem .7rem;min-height:2.75rem;width:100%}
+form[hidden]{display:none}
+form{display:grid;grid-template-columns:7rem 1fr;gap:.9rem 1rem;align-items:center;padding-block:1.25rem;border-block:1px solid var(--garis)}
+fieldset{display:contents}
+legend,.nama{float:left;padding:0;font-weight:600}
+.pilihan{display:flex;flex-wrap:wrap;gap:.5rem}
+.pilihan label,button{display:inline-flex;align-items:center;min-height:2.75rem;padding:.35rem .85rem;font:inherit;color:var(--tinta);background:var(--muka);border:1px solid #7b8b90;border-radius:6px;cursor:pointer}
+.pilihan input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0}
+.pilihan label:hover,button:hover{border-color:var(--tinta)}
+.pilihan label:has(:checked),button[aria-pressed=true]{background:var(--tinta);border-color:var(--tinta);color:var(--kertas)}
+.pilihan label:has(:focus-visible){outline:3px solid var(--tautan);outline-offset:2px}
+.pilihan b{font-weight:400;margin-left:.4rem;opacity:.8}
+.cari{display:grid;gap:.5rem}
+.hasil{position:sticky;top:0;z-index:1;background:var(--kertas);display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1rem;min-height:3.25rem;border-bottom:1px solid var(--garis)}
+.hasil p{margin:0}
+.hasil button{min-height:2.25rem;padding-block:.15rem}
+[hidden]{display:none!important}
+input{font:inherit;font-size:1rem;color:var(--tinta);background:var(--muka);border:1px solid #7b8b90;border-radius:6px;padding:.5rem .7rem;min-height:2.75rem;width:100%}
 :focus-visible{outline:3px solid var(--tautan);outline-offset:2px}
 h2{font-size:1.3rem;margin:2.25rem 0 .25rem}
 ul{list-style:none;margin:0;padding:0}
@@ -32,28 +45,34 @@ a{color:var(--tautan);text-underline-offset:.18em}
 .isi p{margin:.3rem 0 0}
 .info{font-size:.925rem;color:var(--redup)}
 .cek{font-size:.925rem;font-weight:600}
+.aksi{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;font-weight:600}
 .kosong{color:var(--redup)}
 footer{padding-block:2.5rem;color:var(--redup);font-size:.925rem}
-@media (max-width:36rem){header{padding-top:1.75rem}li{grid-template-columns:1fr;gap:.35rem}.tutup{display:flex;gap:.6rem;align-items:baseline}form label{flex:1 1 8rem}form label:first-child{flex-basis:100%}form{position:static}}
+@media (max-width:36rem){header{padding-top:1.75rem}li{grid-template-columns:1fr;gap:.35rem}.tutup{display:flex;gap:.6rem;align-items:baseline}form{grid-template-columns:1fr;gap:.4rem}.pilihan,.cari{margin-bottom:.6rem}.aksi a{padding-block:.35rem}}
 </style>
 </head>
 <body>
 <header>
 <h1>Lomba mahasiswa S1 yang masih buka</h1>
-<p><span id="jumlah">{{JUMLAH}}</span> lomba, dari deadline terdekat. Diperbarui {{TANGGAL}}.</p>
+<p>Dikumpulkan otomatis setiap pagi dari 10 situs lomba, dan yang sudah tutup dihapus. Saring sesuai kebutuhanmu, lalu buka tautannya untuk melihat syarat dan mendaftar.</p>
 </header>
 <main>
 <form role="search" id="saring" hidden>
-<label>Cari lomba<input type="search" id="cari" placeholder="Misalnya esai, bisnis, desain" autocomplete="off"></label>
-<label>Cakupan<select id="tingkat"><option value="">Semua</option><option value="nasional">Nasional</option><option value="internasional">Internasional</option></select></label>
-<label>Biaya<select id="biaya"><option value="">Semua</option><option value="gratis">Gratis</option><option value="berbayar">Berbayar</option><option value="lain">Tidak disebutkan</option></select></label>
+<label class="nama" for="cari">Cari</label>
+<div class="cari"><input type="search" id="cari" placeholder="Ketik judul, bidang, atau penyelenggara" autocomplete="off">
+<div class="pilihan" role="group" aria-label="Contoh pencarian"><button type="button" data-kata="esai">Esai</button><button type="button" data-kata="desain">Desain</button><button type="button" data-kata="bisnis">Bisnis</button><button type="button" data-kata="hackathon">Hackathon</button><button type="button" data-kata="foto">Foto</button><button type="button" data-kata="video">Video</button></div></div>
+<fieldset><legend>Cakupan</legend><div class="pilihan"><label><input type="radio" name="tingkat" value="" checked>Semua</label><label><input type="radio" name="tingkat" value="nasional">Nasional</label><label><input type="radio" name="tingkat" value="internasional">Internasional</label></div></fieldset>
+<fieldset><legend>Biaya</legend><div class="pilihan"><label><input type="radio" name="biaya" value="" checked>Semua</label><label><input type="radio" name="biaya" value="gratis">Gratis</label><label><input type="radio" name="biaya" value="berbayar">Berbayar</label><label><input type="radio" name="biaya" value="lain">Tidak disebutkan</label></div></fieldset>
+<fieldset><legend>Bahasa</legend><div class="pilihan"><label><input type="radio" name="bahasa" value="id" checked>Indonesia</label><label><input type="radio" name="bahasa" value="asli">Teks asli</label></div></fieldset>
 </form>
-<p id="nihil" class="kosong" role="status" hidden>Tidak ada lomba yang cocok. Coba kata lain atau ubah pilihan ke "Semua".</p>
+<div class="hasil"><p role="status"><strong id="jumlah">{{JUMLAH}} lomba</strong>, deadline terdekat di atas. Diperbarui {{TANGGAL}}.</p><button type="button" id="hapus" hidden>Hapus saringan</button></div>
+<p id="nihil" class="kosong" hidden>Tidak ada lomba yang cocok. Coba kata lain, atau tekan "Hapus saringan".</p>
 <section data-dibuat="{{HARI_INI}}"><h2 id="baru">Baru hari ini</h2>{{BARU}}</section>
 <section><h2>Masih buka</h2>{{LAMA}}</section>
 </main>
 <footer>
 <p>Data dikumpulkan otomatis dari <a href="https://luarkampus.id/events">Luarkampus</a>, <a href="https://www.infolomba.id/">Info Lomba</a>, <a href="https://lombahub.com/">LombaHub</a>, <a href="https://www.kabarlomba.com/">KabarLomba</a>, <a href="https://silomba.id/">Silomba</a>, <a href="https://lombakita.com/competitions">Lombakita</a>, <a href="https://studentcompetitions.com/competitions">StudentCompetitions</a>, <a href="https://www.contestwatchers.com/">Contest Watchers</a>, <a href="https://www.drivendata.org/competitions/">DrivenData</a>, dan <a href="https://opportunitydesk.org/category/contests/">Opportunity Desk</a>. Deadline, biaya, dan syarat bisa berubah atau salah terbaca, jadi pastikan di halaman penyelenggara sebelum mendaftar.</p>
+<p>Ringkasan lomba internasional diterjemahkan otomatis oleh <a href="https://mymemory.translated.net/">MyMemory</a>, jadi susunan katanya bisa kurang pas.</p>
 </footer>
 <script>
 const $=id=>document.getElementById(id), semua=[...document.querySelectorAll("li")];
@@ -62,20 +81,32 @@ const kini=new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Jakarta"});
 const hidup=semua.filter(li=>{
   const sisa=Math.round((Date.parse(li.dataset.deadline)-Date.parse(kini))/864e5);
   if(sisa<0){li.remove();return false}
-  li.querySelector("strong").textContent=sisa?sisa+" hari lagi":"Hari ini";
+  li.querySelector("strong").textContent=sisa?"Tutup "+sisa+" hari lagi":"Tutup hari ini";
   li.querySelector(".tutup").classList.toggle("dekat",sisa<=7);
   return true});
 if(document.querySelector("[data-dibuat]").dataset.dibuat!==kini)$("baru").textContent="Baru pada pembaruan terakhir";
+const f=$("saring"), kata=()=>$("cari").value.toLowerCase().split(/\s+/).filter(Boolean);
+const cocok=(li,k,b,g)=>k.every(x=>li.textContent.toLowerCase().includes(x))&&(!b||li.dataset.biaya===b)&&(!g||li.dataset.tingkat===g);
+// Angka di tiap pilihan: jumlah lomba yang akan tampil bila pilihan itu ditekan.
+for(const r of f.querySelectorAll("[name=tingkat],[name=biaya]"))r.parentNode.append(document.createElement("b"));
 function terapkan(){
-  const kata=$("cari").value.toLowerCase().split(/\s+/).filter(Boolean),b=$("biaya").value,g=$("tingkat").value;let n=0;
-  for(const li of hidup){const t=li.textContent.toLowerCase();
-    li.hidden=!(kata.every(k=>t.includes(k))&&(!b||li.dataset.biaya===b)&&(!g||li.dataset.tingkat===g));n+=!li.hidden}
-  const aktif=kata.length||b||g;
+  const k=kata(),b=f.biaya.value,g=f.tingkat.value,aktif=k.length||b||g;let n=0;
+  for(const li of hidup){li.hidden=!cocok(li,k,b,g);n+=!li.hidden}
+  for(const r of f.querySelectorAll("[name=tingkat],[name=biaya]"))
+    r.parentNode.lastChild.textContent=hidup.filter(li=>r.name==="biaya"?cocok(li,k,r.value,g):cocok(li,k,b,r.value)).length;
+  for(const t of f.querySelectorAll("[data-kata]"))t.setAttribute("aria-pressed",k.join(" ")===t.dataset.kata);
   for(const s of document.querySelectorAll("section"))s.hidden=!!aktif&&!s.querySelector("li:not([hidden])");
-  $("jumlah").textContent=n;$("nihil").hidden=!aktif||n>0}
-$("saring").hidden=false;
-$("saring").addEventListener("input",terapkan);
-$("saring").addEventListener("submit",e=>e.preventDefault());
+  const asli=f.bahasa.value==="asli";
+  for(const p of document.querySelectorAll(".id"))p.hidden=asli;
+  for(const p of document.querySelectorAll(".asli"))p.hidden=!asli;
+  $("jumlah").textContent=aktif?n+" dari "+hidup.length+" lomba":n+" lomba";
+  $("hapus").hidden=!aktif;$("nihil").hidden=!aktif||n>0}
+f.hidden=false;
+f.addEventListener("input",terapkan);
+f.addEventListener("submit",e=>e.preventDefault());
+f.addEventListener("click",e=>{const t=e.target.closest("[data-kata]");
+  if(t){$("cari").value=t.getAttribute("aria-pressed")==="true"?"":t.dataset.kata;terapkan()}});
+$("hapus").addEventListener("click",()=>{$("cari").value="";for(const r of f.querySelectorAll("[name=tingkat][value=''],[name=biaya][value='']"))r.checked=true;terapkan();$("cari").focus()});
 terapkan();
 </script>
 </body>
