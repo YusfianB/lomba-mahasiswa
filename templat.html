@@ -6,8 +6,8 @@
 <title>Lomba mahasiswa S1 yang masih buka</title>
 <meta name="description" content="Daftar dan kalender lomba untuk mahasiswa S1 yang pendaftarannya masih buka, diperbarui setiap hari dari 10 situs lomba.">
 <style>
-:root{--kertas:#f4f6f5;--muka:#fff;--pilih:#e3eaea;--tinta:#17262b;--redup:#52636a;--garis:#d3dcdc;--tepi:#7b8b90;--dekat:#b3261e;--di-dekat:#fff;--tautan:#0b5568;color-scheme:light dark}
-@media (prefers-color-scheme:dark){:root{--kertas:#11191c;--muka:#19252a;--pilih:#26363c;--tinta:#e6eded;--redup:#a3b3b8;--garis:#2c3b41;--tepi:#71858c;--dekat:#ff9d92;--di-dekat:#2b0f0c;--tautan:#8fd0e2}}
+:root{--kertas:#f4f6f5;--muka:#fff;--pilih:#e3eaea;--tinta:#17262b;--redup:#52636a;--garis:#d3dcdc;--tepi:#7b8b90;--dekat:#b3261e;--di-dekat:#fff;--tautan:#0b5568;--medan:#0b4a5a;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--kertas:#11191c;--muka:#19252a;--pilih:#26363c;--tinta:#e6eded;--redup:#a3b3b8;--garis:#2c3b41;--tepi:#71858c;--dekat:#ff9d92;--di-dekat:#2b0f0c;--tautan:#8fd0e2;--medan:#0d3642}}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 body{margin:0;background:var(--kertas);color:var(--tinta);font:1rem/1.5 "Segoe UI",Roboto,"Noto Sans",system-ui,sans-serif}
@@ -18,21 +18,54 @@ a{color:var(--tautan);text-underline-offset:.18em}
 h1,h2,h3,p,ul{margin:0;padding:0}
 ul{list-style:none}
 .lebar{max-width:74rem;margin:auto;padding-inline:1.5rem}
-header{padding-block:2rem 1.25rem}
-h1{font-size:1.75rem;line-height:1.2;letter-spacing:-.015em}
-header p{margin-top:.35rem;color:var(--redup);max-width:68ch}
-.tata{display:grid;grid-template-columns:14.5rem minmax(0,1fr);gap:2.5rem;align-items:start}
+.tata{display:grid;grid-template-columns:17rem minmax(0,1fr);gap:2.5rem;align-items:start}
+
+/* Pembuka: kalender sobek berisi deadline terdekat */
+header{background:var(--medan);color:#fff;margin-bottom:2rem}
+.pembuka{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2rem 3.5rem;align-items:center;padding-block:3rem}
+h1{font-size:clamp(1.95rem,1rem + 3.4vw,3.6rem);line-height:1.04;letter-spacing:-.035em;font-weight:700;text-wrap:balance}
+.pembuka p{margin-top:1.1rem;max-width:50ch;font-size:1.1rem}
+.pembuka p.kapan{margin-top:.5rem;font-size:.95rem;color:#c5dde3}
+.sobek h2{font-size:1rem;margin-bottom:.7rem}
+#lembar{display:grid;grid-template-columns:12.5rem repeat(2,7.25rem);grid-template-rows:repeat(2,8.4rem);gap:1rem}
+.lembar{position:relative;display:block;padding:0;background:none;border:0;color:#17262b;text-align:center;transition:transform .16s ease-out}
+.lembar:first-child{grid-row:1/3}
+.lembar::before{content:"";position:absolute;inset:.5rem 1px 0;background:#b9cdd2;border-radius:3px}
+.kertas{position:absolute;inset:0 0 .4rem;display:flex;flex-direction:column;background:#fff;border-radius:3px 3px 0 0;clip-path:polygon(0 0,100% 0,100% 97%,91% 99%,83% 96.5%,72% 98.5%,61% 97%,49% 100%,38% 97.5%,27% 99%,16% 96.5%,7% 99%,0 97%)}
+.kertas>*{display:block}
+.kepala{padding:.2rem .3rem;background:#b3261e;color:#fff;font-size:.875rem;line-height:1.45}
+.angka-besar{margin:auto 0;font-size:3.1rem;line-height:1;font-weight:700;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.nama-hari{margin-top:1rem;font-size:1.05rem}
+.kaki{padding:0 .3rem .85rem;font-size:.9rem;line-height:1.3}
+.lembar:first-child .kepala{padding-block:.45rem;font-size:1.05rem}
+.lembar:first-child .angka-besar{font-size:7.25rem}
+.lembar:first-child .kaki{padding-bottom:1.35rem;font-size:1.1rem;font-weight:600}
+.lembar:hover{transform:translateY(-4px)}
+.lembar:active{transform:none}
+header :focus-visible{outline-color:#fff}
+@media (prefers-reduced-motion:no-preference){.jatuh .lembar{animation:jatuh .45s cubic-bezier(.2,.7,.3,1) backwards;animation-delay:calc(var(--n)*60ms)}@keyframes jatuh{from{opacity:0;transform:translateY(-18px)}}}
+@media (prefers-reduced-motion:reduce){.lembar{transition:none}}
 
 /* Saringan */
 #saring{position:sticky;top:0;max-height:100dvh;overflow:hidden auto;margin-inline:-.5rem;padding:.25rem .5rem 1.5rem;scrollbar-width:thin}
 fieldset{border:0;margin:0 0 1.1rem;padding:0;min-width:0}
 legend{padding:0 0 .2rem;font-weight:600}
-fieldset label{display:flex;align-items:center;gap:.55rem;min-height:1.95rem;padding-inline:.4rem;margin-inline:-.4rem;border-radius:6px;cursor:pointer;font-size:.95rem}
+fieldset label{display:flex;align-items:center;gap:.55rem;min-height:1.75rem;padding-inline:.4rem;margin-inline:-.4rem;border-radius:6px;cursor:pointer;font-size:.95rem}
 fieldset label:hover{background:var(--pilih)}
 fieldset label:has(:checked){font-weight:600}
 fieldset input{accent-color:var(--tautan);width:1rem;height:1rem;margin:0;flex:none}
 fieldset b{margin-left:auto;font-weight:400;color:var(--redup);font-variant-numeric:tabular-nums}
 fieldset label.kosong{color:var(--redup)}
+.pil{display:flex;flex-wrap:wrap;gap:.35rem}
+.pil legend{float:left;width:100%;padding-bottom:.35rem}
+#saring .pil label{position:relative;gap:.35rem;min-height:2.1rem;margin:0;padding:.1rem .65rem;background:var(--pilih);font-size:.9rem;font-weight:400}
+#saring .pil label:hover{text-decoration:underline}
+#saring .pil label:has(:checked){background:var(--tinta);color:var(--kertas)}
+#saring .pil label:has(:checked) b{color:inherit}
+#saring .pil label:has(:focus-visible){outline:3px solid var(--tautan);outline-offset:2px}
+.pil input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.pil b{margin:0}
+.pil label:has([value=""]) b{display:none}
 .tutup-saring{display:none}
 
 /* Cari dan tampilan */
@@ -113,14 +146,28 @@ footer p+p{margin-top:.6rem}
 #buka-saring{display:inline-flex}
 #saring{display:none;position:fixed;inset:0;z-index:2;max-height:none;margin:0;background:var(--kertas);padding:1.25rem 1.25rem 0}
 #saring.terbuka{display:block}
-#saring fieldset label{min-height:2.75rem}
+#saring fieldset label,#saring .pil label{min-height:2.75rem}
+.pil{gap:.5rem}
+.pembuka{grid-template-columns:1fr;padding-block:2.25rem}
+#lembar{grid-template-columns:repeat(5,minmax(0,7.25rem));grid-template-rows:8.4rem}
+#lembar .lembar:first-child{grid-row:auto}
+#lembar .lembar:first-child .angka-besar{font-size:3.1rem}
+#lembar .lembar:first-child .kepala{padding-block:.2rem;font-size:.875rem}
+#lembar .lembar:first-child .kaki{padding-bottom:.85rem;font-size:.9rem}
 .tutup-saring{display:flex;position:sticky;bottom:0;padding-block:.75rem;background:var(--kertas)}
 .tutup-saring button{flex:1;background:var(--tinta);border-color:var(--tinta);color:var(--kertas);font-weight:600}
 }
 @media (max-width:36rem){
 .lebar{padding-inline:1.1rem}
-header{padding-block:1.4rem 1rem}
-h1{font-size:1.5rem}
+header{margin-bottom:1.1rem}
+.pembuka{gap:1.25rem;padding-block:1.5rem 1.35rem}
+.pembuka p{margin-top:.7rem;font-size:1rem}
+.pembuka p.kapan{margin-top:.25rem;font-size:.9rem}
+.sobek h2{margin-bottom:.5rem}
+#lembar{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:6.9rem;gap:.6rem}
+.lembar:nth-child(5){display:none}
+#lembar .angka-besar,#lembar .lembar:first-child .angka-besar{font-size:2.4rem}
+#lembar .kaki,#lembar .lembar:first-child .kaki{padding-bottom:.7rem}
 .tab{gap:1.25rem;margin-inline:-1.1rem;padding-inline:1.1rem}
 li,#hari li{grid-template-columns:minmax(0,1fr) auto;padding-block:1rem}
 .tgl{display:flex;gap:.5rem;align-items:baseline;align-self:center}
@@ -136,22 +183,26 @@ li,#hari li{grid-template-columns:minmax(0,1fr) auto;padding-block:1rem}
 </style>
 </head>
 <body>
-<header class="lebar">
-<h1>Lomba mahasiswa S1 yang masih buka</h1>
-<p>Dikumpulkan otomatis tiap pagi dari 10 situs lomba. Klik judulnya untuk membaca syarat dan mendaftar. Diperbarui {{TANGGAL}}.</p>
+<header>
+<div class="lebar pembuka">
+<div><h1>Lomba mahasiswa S1, sebelum keburu tutup</h1>
+<p>Ada <strong id="total">{{JUMLAH}} lomba</strong> yang masih buka, dari 10 situs lomba dalam dan luar negeri. Cari yang sesuai bidangmu, simpan incaranmu, lalu daftar di situs penyelenggaranya.</p>
+<p class="kapan">Diperbarui tiap pagi, terakhir {{TANGGAL}}.</p></div>
+<div class="sobek" id="sobek" hidden><h2>Deadline paling dekat</h2><div id="lembar" class="jatuh"></div></div>
+</div>
 </header>
 <main class="lebar tata" data-dibuat="{{HARI_INI}}">
 <form id="saring" aria-label="Saring lomba" hidden>
 <fieldset><legend>Bidang</legend><label><input type="radio" name="bidang" value="" checked>Semua bidang</label>{{BIDANG}}<label><input type="radio" name="bidang" value="lain">Lainnya</label></fieldset>
-<fieldset><legend>Deadline</legend><label><input type="radio" name="tenggat" value="" checked>Kapan saja</label><label><input type="radio" name="tenggat" value="7">7 hari ke depan</label><label><input type="radio" name="tenggat" value="30">30 hari ke depan</label></fieldset>
-<fieldset><legend>Cakupan</legend><label><input type="radio" name="tingkat" value="" checked>Semua cakupan</label><label><input type="radio" name="tingkat" value="nasional">Nasional</label><label><input type="radio" name="tingkat" value="internasional">Internasional</label></fieldset>
-<fieldset><legend>Biaya</legend><label><input type="radio" name="biaya" value="" checked>Semua biaya</label><label><input type="radio" name="biaya" value="gratis">Gratis</label><label><input type="radio" name="biaya" value="berbayar">Berbayar</label><label><input type="radio" name="biaya" value="lain">Tidak disebutkan</label></fieldset>
-<fieldset><legend>Bahasa ringkasan</legend><label><input type="radio" name="bahasa" value="id" checked>Indonesia</label><label><input type="radio" name="bahasa" value="asli">Teks asli</label></fieldset>
+<fieldset class="pil"><legend>Deadline</legend><label><input type="radio" name="tenggat" value="" checked>Kapan saja</label><label><input type="radio" name="tenggat" value="7">7 hari</label><label><input type="radio" name="tenggat" value="30">30 hari</label></fieldset>
+<fieldset class="pil"><legend>Biaya</legend><label><input type="radio" name="biaya" value="" checked>Semua</label><label><input type="radio" name="biaya" value="gratis">Gratis</label><label><input type="radio" name="biaya" value="berbayar">Berbayar</label><label><input type="radio" name="biaya" value="lain">Tidak disebutkan</label></fieldset>
+<fieldset class="pil"><legend>Cakupan</legend><label><input type="radio" name="tingkat" value="" checked>Semua</label><label><input type="radio" name="tingkat" value="nasional">Nasional</label><label><input type="radio" name="tingkat" value="internasional">Internasional</label></fieldset>
+<fieldset class="pil"><legend>Bahasa ringkasan</legend><label><input type="radio" name="bahasa" value="id" checked>Indonesia</label><label><input type="radio" name="bahasa" value="asli">Teks asli</label></fieldset>
 <div class="tutup-saring"><button type="button" class="tombol" id="tutup-saring">Tampilkan lomba</button></div>
 </form>
 <div id="hasil">
 <div id="kendali" hidden>
-<div class="cari"><input type="search" id="cari" aria-label="Cari lomba" placeholder="Cari judul atau penyelenggara" autocomplete="off"><button type="button" class="tombol" id="buka-saring" aria-expanded="false" aria-controls="saring">Saring</button></div>
+<div class="cari"><input type="search" id="cari" aria-label="Cari lomba" placeholder="Cari judul atau bidang" autocomplete="off"><button type="button" class="tombol" id="buka-saring" aria-expanded="false" aria-controls="saring">Saring</button></div>
 <div class="tab" role="group" aria-label="Tampilan"><button type="button" data-tampil="semua">Semua <b></b></button><button type="button" data-tampil="kalender">Kalender</button><button type="button" data-tampil="baru">Baru <b></b></button><button type="button" data-tampil="tersimpan">Tersimpan <b></b></button></div>
 <div class="status"><p role="status" id="jumlah"></p><span id="aktif"></span><button type="button" id="hapus" hidden>Hapus semua saringan</button></div>
 </div>
@@ -214,6 +265,19 @@ const cocok=(l,k,p)=>k.every(x=>l.teks.includes(x))&&(!p.bidang||l.bidang.includ
 let tampil=(location.hash.match(/^#lihat-(kalender|baru|tersimpan)$/)||[])[1]||"semua", bulan="", hari="", lolos=[];
 const dasar=t=>t==="baru"?lomba.filter(l=>l.baru):t==="tersimpan"?lomba.filter(l=>simpanan.has(l.url)):lomba;
 
+// Kalender sobek di bagian atas mengikuti saringan, jadi angkanya sama dengan yang terlihat di kalender.
+function gambarLembar(isi){
+  const hitung=new Map();for(const l of isi)hitung.set(l.deadline,(hitung.get(l.deadline)||0)+1);
+  const kecil=matchMedia("(max-width:60rem)").matches;
+  $("sobek").hidden=!hitung.size;
+  $("lembar").replaceChildren(...[...hitung].sort().slice(0,5).map(([d,n],i)=>{
+    const b=buat("button",null,"lembar"),k=buat("span",null,"kertas"),besar=!i&&!kecil;
+    b.type="button";b.dataset.hari=d;b.style.setProperty("--n",i);
+    k.append(buat("span",tulis(d,{month:"long"}),"kepala"),buat("span",+d.slice(8),"angka-besar"),buat("span",besar?n+" lomba tutup":n+" lomba","kaki"));
+    if(besar)k.children[1].before(buat("span",d===kini?"Hari ini, "+tulis(d,{weekday:"long"}):tulis(d,{weekday:"long"}),"nama-hari"));
+    b.setAttribute("aria-label",tulis(d,{weekday:"long",day:"numeric",month:"long"})+", "+n+" lomba tutup. Lihat di kalender");
+    b.append(k);return b}))}
+
 function terapkan(){
   const k=$("cari").value.toLowerCase().split(/\s+/).filter(Boolean),p=Object.fromEntries(GRUP.map(x=>[x,f[x].value])),daftar=dasar(tampil);
   lolos=daftar.filter(l=>cocok(l,k,p));
@@ -226,13 +290,14 @@ function terapkan(){
   for(const t of document.querySelectorAll("[data-tampil]")){t.setAttribute("aria-pressed",t.dataset.tampil===tampil);const b=t.querySelector("b");if(b)b.textContent=dasar(t.dataset.tampil).length}
   const saring=k.length||dipilih.length;
   $("jumlah").replaceChildren(buat("strong",lolos.length+" lomba"),saring?" dari "+daftar.length:kal?" di kalender ini":", deadline terdekat di atas");
-  $("aktif").replaceChildren(...dipilih.map(r=>{const b=buat("button",r.nextSibling.textContent+" ×");b.type="button";b.dataset.lepas=r.name;b.setAttribute("aria-label","Hapus saringan "+r.nextSibling.textContent);return b}));
+  $("aktif").replaceChildren(...dipilih.map(r=>{const b=buat("button",(r.name==="tenggat"?"Tutup dalam ":"")+r.nextSibling.textContent+" ×");b.type="button";b.dataset.lepas=r.name;b.setAttribute("aria-label","Hapus saringan "+r.nextSibling.textContent);return b}));
   $("aktif").hidden=!dipilih.length;$("hapus").hidden=!saring;
   $("buka-saring").textContent=dipilih.length?"Saring ("+dipilih.length+")":"Saring";
   $("tutup-saring").textContent="Tampilkan "+lolos.length+" lomba";
   $("daftar").hidden=kal;$("kalender").hidden=!kal;
   $("nihil").hidden=kal||lolos.length>0;
   $("nihil").textContent=daftar.length?"Tidak ada lomba yang cocok. Coba kata lain atau hapus sebagian saringan.":tampil==="tersimpan"?"Belum ada lomba tersimpan. Tekan Simpan pada lomba yang kamu incar, lalu temukan lagi di sini.":"Belum ada lomba baru pada pembaruan terakhir. Pencarian berikutnya besok pagi.";
+  gambarLembar(lomba.filter(l=>cocok(l,k,p)));
   if(kal)gambarKalender()}
 
 function gambarKalender(){
@@ -265,10 +330,10 @@ function gambarKalender(){
   $("hari").replaceChildren(...isi)}
 
 function bukaSaring(ya){f.classList.toggle("terbuka",ya);$("buka-saring").setAttribute("aria-expanded",ya);$("hasil").inert=ya;document.body.style.overflow=ya?"hidden":"";(ya?f.querySelector("input:checked"):$("buka-saring")).focus()}
-f.hidden=$("kendali").hidden=false;
-f.addEventListener("input",terapkan);
+f.hidden=$("kendali").hidden=false;$("total").textContent=lomba.length+" lomba";
+f.addEventListener("input",()=>{$("lembar").classList.remove("jatuh");terapkan()});
 f.addEventListener("submit",e=>e.preventDefault());
-$("cari").addEventListener("input",terapkan);
+$("cari").addEventListener("input",()=>{$("lembar").classList.remove("jatuh");terapkan()});
 $("buka-saring").addEventListener("click",()=>bukaSaring(true));
 $("tutup-saring").addEventListener("click",()=>bukaSaring(false));
 addEventListener("keydown",e=>{if(e.key==="Escape"&&f.classList.contains("terbuka"))bukaSaring(false)});
@@ -276,7 +341,13 @@ matchMedia("(min-width:60.01rem)").addEventListener("change",e=>{if(e.matches&&f
 const lepas=nama=>{for(const r of radio)if(!nama||r.name===nama)r.checked=!r.value};
 $("hapus").addEventListener("click",()=>{$("cari").value="";lepas();terapkan();$("cari").focus()});
 $("aktif").addEventListener("click",e=>{const b=e.target.closest("[data-lepas]");if(b){lepas(b.dataset.lepas);terapkan();$("cari").focus({preventScroll:true})}});
-document.querySelector(".tab").addEventListener("click",e=>{const t=e.target.closest("[data-tampil]");if(t){tampil=t.dataset.tampil;history.replaceState(null,"",tampil==="semua"?location.pathname+location.search:"#lihat-"+tampil);terapkan()}});
+const ganti=t=>{tampil=t;history.replaceState(null,"",tampil==="semua"?location.pathname+location.search:"#lihat-"+tampil);terapkan()};
+document.querySelector(".tab").addEventListener("click",e=>{const t=e.target.closest("[data-tampil]");if(t)ganti(t.dataset.tampil)});
+$("lembar").addEventListener("click",e=>{const b=e.target.closest("[data-hari]");if(!b)return;
+  $("lembar").classList.remove("jatuh");hari=b.dataset.hari;bulan=hari.slice(0,7);ganti("kalender");
+  $("kendali").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});
+  $("tanggal").querySelector(`[data-hari="${hari}"]`).focus({preventScroll:true})});
+matchMedia("(max-width:60rem)").addEventListener("change",terapkan);
 const pindah=n=>{const d=new Date(bulan+"-01T00:00:00Z");d.setUTCMonth(d.getUTCMonth()+n);bulan=d.toISOString().slice(0,7);gambarKalender()};
 $("mundur").addEventListener("click",()=>pindah(-1));
 $("maju").addEventListener("click",()=>pindah(1));

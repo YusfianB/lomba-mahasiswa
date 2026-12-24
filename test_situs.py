@@ -105,10 +105,18 @@ class Terjemah(unittest.TestCase):
 class Bidang(unittest.TestCase):
     def test_bidang(self):
         from bidang import bidang
-        self.assertEqual(bidang("National Business Plan & Essay Competition"), ["tulis", "bisnis"])
+        self.assertEqual(bidang("National Business Plan & Essay Competition"), ["esai", "bisnis"])
         self.assertEqual(bidang("QuillCTF January 2027"), ["teknologi"])
         self.assertEqual(bidang("LUNATHON 2027", "7 hari ngoding"), ["teknologi"])
-        self.assertEqual(bidang("Lomba Ceramah Nasional"), ["lain"])
+        self.assertEqual(bidang("Lomba Ceramah Nasional"), ["pidato"])
+        self.assertEqual(bidang("Lomba Desain Poster Nasional"), ["poster"])
+        self.assertEqual(bidang("Architecture and Design Awards"), ["desain", "arsitektur"])
+        self.assertEqual(bidang("Cipta Karya Nasional"), ["lain"])
+
+    def test_uraian_melengkapi_judul_yang_hanya_tema(self):
+        from bidang import bidang
+        self.assertEqual(bidang("MIPA Syariah Expo", "Esai ilmiah dan poster dakwah"), ["esai", "poster", "islam"])
+        self.assertEqual(bidang("Lomba Puisi Nasional", "Hadiah untuk penulis esai dan artikel"), ["sastra"])
 
 
 class Internasional(unittest.TestCase):

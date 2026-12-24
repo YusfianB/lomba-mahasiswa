@@ -85,7 +85,8 @@ def baris(i, hari_ini):
     sisa = (date.fromisoformat(i["deadline"]) - date.fromisoformat(hari_ini)).days
     luar, biaya = i.get("tingkat") == "internasional", i.get("biaya", "")
     kelompok = "gratis" if biaya.lower() == "gratis" else "berbayar" if biaya else "lain"
-    info = ["Internasional" if luar else "Nasional", escape(biaya) or "Biaya tidak disebutkan"]
+    kelas = bidang(i["judul"], " ".join(i.get(k, "") for k in ("ringkasan", "ringkasan_id", "penyelenggara")))
+    info = [", ".join(BIDANG[k][0] for k in kelas[:3] if k in BIDANG), "Internasional" if luar else "Nasional", escape(biaya) or "Biaya tidak disebutkan"]
     if i.get("penyelenggara"):
         info.append(escape(i["penyelenggara"]))
     if i.get("hadiah"):
@@ -98,16 +99,15 @@ def baris(i, hari_ini):
     if i["status"] == "cek":
         catatan += '<p class="cek">Cek syarat: keterangan peserta di sumber tidak jelas atau bertentangan.</p>'
     url = escape(i["url"])
-    kelas = " ".join(bidang(i["judul"], " ".join(i.get(k, "") for k in ("ringkasan", "ringkasan_id", "penyelenggara"))))
     sumber = SUMBER.get(urlsplit(i["url"]).netloc.removeprefix("www."), "DrivenData")
     aksi = f'<a href="{url}" rel="noopener nofollow">Syarat dan pendaftaran di {sumber}</a>'
     if sumber in SITUS_INGGRIS:
         aksi += (f'<a href="https://translate.google.com/translate?sl=en&amp;tl=id&amp;u={quote(i["url"], safe="")}"'
                  ' rel="noopener nofollow">Versi bahasa Indonesia</a>')
-    return f"""<li data-deadline="{i['deadline']}" data-mulai="{i.get('mulai', '')}" data-baru="{i['tanggal']}" data-biaya="{kelompok}" data-tingkat="{'internasional' if luar else 'nasional'}" data-bidang="{kelas}">
+    return f"""<li data-deadline="{i['deadline']}" data-mulai="{i.get('mulai', '')}" data-baru="{i['tanggal']}" data-biaya="{kelompok}" data-tingkat="{'internasional' if luar else 'nasional'}" data-bidang="{' '.join(kelas)}">
 <div class="tgl{' dekat' if sisa <= 7 else ''}"><time datetime="{i['deadline']}">{pendek(i['deadline'])}</time><span>{f'tutup {sisa} hari lagi' if sisa else 'tutup hari ini'}</span></div>
 <div class="isi"><h3><a href="{url}" rel="noopener nofollow">{escape(i['judul'])}</a></h3>
-<p class="info">{' · '.join(info)}</p>{ringkasan(i)}{catatan}<p class="aksi">{aksi}</p></div></li>"""
+<p class="info">{' · '.join(filter(None, info))}</p>{ringkasan(i)}{catatan}<p class="aksi">{aksi}</p></div></li>"""
 
 
 def halaman(data, hari_ini):
@@ -115,7 +115,7 @@ def halaman(data, hari_ini):
     return (DASAR / "templat.html").read_text(encoding="utf-8") \
         .replace("{{BIDANG}}", "".join(f'<label><input type="radio" name="bidang" value="{k}">{nama}</label>'
                                        for k, (nama, _) in BIDANG.items())) \
-        .replace("{{HARI_INI}}", hari_ini).replace("{{TANGGAL}}", tanggal_id(hari_ini)) \
+        .replace("{{JUMLAH}}", str(len(buka))).replace("{{HARI_INI}}", hari_ini).replace("{{TANGGAL}}", tanggal_id(hari_ini)) \
         .replace("{{DAFTAR}}", "".join(baris(i, hari_ini) for i in buka))
 
 
