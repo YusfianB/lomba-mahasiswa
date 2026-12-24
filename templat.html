@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lomba mahasiswa S1 yang masih buka</title>
+<meta name="description" content="Daftar lomba untuk mahasiswa S1 yang pendaftarannya masih buka, diperbarui setiap hari dan diurutkan dari deadline terdekat.">
+<style>
+:root{--kertas:#f4f6f5;--muka:#fff;--tinta:#17262b;--redup:#52636a;--garis:#cfd8d8;--dekat:#b3261e;--tautan:#0b5568;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--kertas:#11191c;--muka:#19252a;--tinta:#e6eded;--redup:#a3b3b8;--garis:#33444a;--dekat:#ff9d92;--tautan:#8fd0e2}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--kertas);color:var(--tinta);font:1rem/1.55 "Segoe UI",Roboto,"Noto Sans",system-ui,sans-serif}
+main,header,footer{max-width:54rem;margin:auto;padding-inline:1.25rem}
+header{padding-block:2.5rem 1.5rem}
+h1{font-size:clamp(1.75rem,5vw,2.6rem);line-height:1.12;letter-spacing:-.02em;margin:0 0 .6rem;text-wrap:balance}
+header p{margin:0;color:var(--redup);max-width:60ch}
+form{position:sticky;top:0;z-index:1;background:var(--kertas);border-bottom:1px solid var(--garis);padding-block:.75rem;display:flex;flex-wrap:wrap;gap:.75rem}
+label{display:grid;gap:.2rem;font-size:.875rem;color:var(--redup)}
+label:first-child{flex:1 1 15rem}
+input,select{font:inherit;font-size:1rem;color:var(--tinta);background:var(--muka);border:1px solid #7b8b90;border-radius:6px;padding:.5rem .7rem;min-height:2.75rem;width:100%}
+:focus-visible{outline:3px solid var(--tautan);outline-offset:2px}
+h2{font-size:1.3rem;margin:2.25rem 0 .25rem}
+ul{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:9.5rem 1fr;gap:1.25rem;padding-block:1.25rem;border-bottom:1px solid var(--garis)}
+li[hidden]{display:none}
+.tutup strong{display:block;font-size:1.15rem;line-height:1.35}
+.tutup time{font-size:.875rem;color:var(--redup)}
+.dekat strong{color:var(--dekat)}
+.isi{min-width:0;overflow-wrap:anywhere}
+h3{font-size:1.1rem;line-height:1.35;margin:0}
+a{color:var(--tautan);text-underline-offset:.18em}
+.isi p{margin:.3rem 0 0}
+.info{font-size:.925rem;color:var(--redup)}
+.cek{font-size:.925rem;font-weight:600}
+.kosong{color:var(--redup)}
+footer{padding-block:2.5rem;color:var(--redup);font-size:.925rem}
+@media (max-width:36rem){header{padding-top:1.75rem}li{grid-template-columns:1fr;gap:.35rem}.tutup{display:flex;gap:.6rem;align-items:baseline}form label{flex:1 1 100%}form{position:static}}
+</style>
+</head>
+<body>
+<header>
+<h1>Lomba mahasiswa S1 yang masih buka</h1>
+<p><span id="jumlah">{{JUMLAH}}</span> lomba, dari deadline terdekat. Diperbarui {{TANGGAL}}.</p>
+</header>
+<main>
+<form role="search" id="saring" hidden>
+<label>Cari lomba<input type="search" id="cari" placeholder="Misalnya esai, bisnis, desain" autocomplete="off"></label>
+<label>Biaya<select id="biaya"><option value="">Semua</option><option value="gratis">Gratis</option><option value="berbayar">Berbayar</option><option value="lain">Tidak disebutkan</option></select></label>
+</form>
+<p id="nihil" class="kosong" role="status" hidden>Tidak ada lomba yang cocok. Coba kata lain atau pilih biaya "Semua".</p>
+<section data-dibuat="{{HARI_INI}}"><h2 id="baru">Baru hari ini</h2>{{BARU}}</section>
+<section><h2>Masih buka</h2>{{LAMA}}</section>
+</main>
+<footer>
+<p>Data dikumpulkan otomatis dari <a href="https://luarkampus.id/events">Luarkampus</a>, <a href="https://www.infolomba.id/">Info Lomba</a>, dan <a href="https://lombahub.com/">LombaHub</a>. Deadline, biaya, dan syarat bisa berubah atau salah terbaca, jadi pastikan di halaman penyelenggara sebelum mendaftar.</p>
+</footer>
+<script>
+const $=id=>document.getElementById(id), semua=[...document.querySelectorAll("li")];
+const kini=new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Jakarta"});
+// Tetap benar walau halaman dibuka sebelum pembaruan harian berjalan.
+const hidup=semua.filter(li=>{
+  const sisa=Math.round((Date.parse(li.dataset.deadline)-Date.parse(kini))/864e5);
+  if(sisa<0){li.remove();return false}
+  li.querySelector("strong").textContent=sisa?sisa+" hari lagi":"Hari ini";
+  li.querySelector(".tutup").classList.toggle("dekat",sisa<=7);
+  return true});
+if(document.querySelector("[data-dibuat]").dataset.dibuat!==kini)$("baru").textContent="Baru pada pembaruan terakhir";
+function terapkan(){
+  const kata=$("cari").value.toLowerCase().split(/\s+/).filter(Boolean),b=$("biaya").value;let n=0;
+  for(const li of hidup){const t=li.textContent.toLowerCase();
+    li.hidden=!(kata.every(k=>t.includes(k))&&(!b||li.dataset.biaya===b));n+=!li.hidden}
+  const aktif=kata.length||b;
+  for(const s of document.querySelectorAll("section"))s.hidden=!!aktif&&!s.querySelector("li:not([hidden])");
+  $("jumlah").textContent=n;$("nihil").hidden=!aktif||n>0}
+$("saring").hidden=false;
+$("saring").addEventListener("input",terapkan);
+$("saring").addEventListener("submit",e=>e.preventDefault());
+terapkan();
+</script>
+</body>
+</html>

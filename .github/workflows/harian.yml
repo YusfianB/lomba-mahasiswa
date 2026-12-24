@@ -1,0 +1,45 @@
+name: Perbarui lomba
+
+on:
+  schedule:
+    - cron: "17 0 * * *" # 07.17 WIB
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: lomba
+
+env:
+  TZ: Asia/Jakarta
+
+jobs:
+  perbarui:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.terbit.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -m unittest
+      - run: python situs.py
+      - name: Simpan catatan lomba
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git diff --cached --quiet || git commit -m "Perbarui lomba $(date +%F)"
+          git push
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: publik
+      - id: terbit
+        uses: actions/deploy-pages@v5
