@@ -437,7 +437,12 @@
   "hadiah": "",
   "ringkasan": "Proposal inovasi waste to value, dikerjakan tim. Tutup hari ini juga.",
   "tingkat": "nasional",
-  "mulai": "2026-11-23"
+  "mulai": "2026-11-23",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "kampus"
  },
  {
   "judul": "MIPA Syariah Expo (MSE)",
@@ -450,7 +455,12 @@
   "hadiah": "",
   "ringkasan": "Esai ilmiah Islami, poster dakwah, tilawah, tartil, dan da'i muda. Individu, khusus mahasiswa Muslim aktif D1-S1.",
   "tingkat": "nasional",
-  "mulai": "2026-12-07"
+  "mulai": "2026-12-07",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [],
+  "lembaga": "kampus"
  },
  {
   "judul": "DIGINATION Komik AI Competition",
@@ -463,7 +473,12 @@
   "hadiah": "",
   "ringkasan": "Membuat komik dengan AI generatif. Individu, terbuka untuk umum, wajib hadir langsung saat lomba.",
   "tingkat": "nasional",
-  "mulai": "2026-12-04"
+  "mulai": "2026-12-04",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Lomba #HUT26 BAZNAS",
@@ -476,7 +491,10 @@
   "hadiah": "",
   "ringkasan": "Foto, carousel, video pendek, dan poster edukasi zakat. Terbuka untuk umum; kategori foto mensyaratkan peserta beragama Islam. Sumber menyebut dua tanggal tutup (31 Desember dan 31 Januari 2027), jadi dipakai yang lebih awal.",
   "tingkat": "nasional",
-  "mulai": "2026-12-23"
+  "mulai": "2026-12-23",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lembaga"
  },
  {
   "judul": "Gala Indonesia Bercerita 2026",
@@ -489,7 +507,12 @@
   "hadiah": "Total Rp300.000.000",
   "ringkasan": "Lomba bercerita dan karya budaya, tersedia untuk jenjang D2-S1. Rincian syarat ada di buku panduan.",
   "tingkat": "nasional",
-  "mulai": "2026-11-20"
+  "mulai": "2026-11-20",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "National Business Plan Competition",
@@ -502,7 +525,12 @@
   "hadiah": "",
   "ringkasan": "Rencana bisnis (kreatif, agribisnis, sosial, kuliner, ramah lingkungan). Tim mahasiswa maksimal 3 orang.",
   "tingkat": "nasional",
-  "mulai": "2026-12-09"
+  "mulai": "2026-12-09",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "kampus"
  },
  {
   "judul": "Global Student Entrepreneur Awards (GSEA) Indonesia",
@@ -515,7 +543,10 @@
   "hadiah": "",
   "ringkasan": "Untuk mahasiswa S1/S2 maksimal 30 tahun yang sudah punya bisnis minimal 6 bulan, dengan pendapatan minimal USD 500 atau investasi minimal USD 1.000.",
   "tingkat": "nasional",
-  "mulai": "2026-10-03"
+  "mulai": "2026-10-03",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Insightnovation Essay Competition",
@@ -528,7 +559,13 @@
   "hadiah": "",
   "ringkasan": "Esai tentang transformasi digital, sosial, ekonomi, dan lingkungan. Individu atau tim maksimal 3 orang dari kampus yang sama.",
   "tingkat": "nasional",
-  "mulai": "2026-11-01"
+  "mulai": "2026-11-01",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Telkomsel 5G Video Competition",
@@ -541,7 +578,10 @@
   "hadiah": "",
   "ringkasan": "Lomba video 5G, ditandai untuk jenjang D2-S3. Syarat rinci hanya ada di dokumen penyelenggara, jadi cek dulu sebelum mendaftar.",
   "tingkat": "nasional",
-  "mulai": "2026-12-01"
+  "mulai": "2026-12-01",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "MoreImpact Grants 2026",
@@ -554,7 +594,15 @@
   "hadiah": "Pendanaan sampai Rp150.000.000 per proyek",
   "ringkasan": "Proposal inovasi sosial. Khusus S1 minimal semester 5 dari kampus di Jabodetabek dan Bandung; tim 3 orang dan 1 dosen pembimbing.",
   "tingkat": "nasional",
-  "mulai": "2026-11-01"
+  "mulai": "2026-11-01",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [
+   "uang",
+   "dana"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Mechanical and Technological Research Innovation",
@@ -567,7 +615,12 @@
   "hadiah": "",
   "ringkasan": "Karya tulis inovasi mesin dan dekarbonisasi, serta robot sumo. Tim maksimal 3 orang.",
   "tingkat": "nasional",
-  "mulai": "2026-11-22"
+  "mulai": "2026-11-22",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "kampus"
  },
  {
   "judul": "Student Design Competition",
@@ -580,7 +633,12 @@
   "hadiah": "",
   "ringkasan": "Proyek teknik elektro berbasis rangkaian dan sistem. Tim 3-10 mahasiswa S1 dengan minimal 1 mentor.",
   "tingkat": "internasional",
-  "mulai": "2026-11-02"
+  "mulai": "2026-11-02",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "KRNH National Competition",
@@ -593,7 +651,10 @@
   "hadiah": "",
   "ringkasan": "Lomba bertema Islam, teknologi digital, sosial, dan lingkungan untuk mahasiswa aktif D3/D4/S1. Satu kategori per peserta.",
   "tingkat": "nasional",
-  "mulai": "2026-12-14"
+  "mulai": "2026-12-14",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Medical Technology & Innovation Competition (MTIC)",
@@ -606,7 +667,13 @@
   "hadiah": "",
   "ringkasan": "Karya tulis ilmiah inovasi alat medis, AI kesehatan, dan IoT medis. Kategori KTI untuk mahasiswa dan umum.",
   "tingkat": "nasional",
-  "mulai": "2026-12-09"
+  "mulai": "2026-12-09",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "kampus"
  },
  {
   "judul": "Garudafood IDEAVerse 2027",
@@ -619,7 +686,12 @@
   "hadiah": "",
   "ringkasan": "Inovasi logistik dan rantai pasok. Tim 3 mahasiswa D3/D4/S1 dengan 1 dosen pembimbing.",
   "tingkat": "nasional",
-  "mulai": "2026-11-30"
+  "mulai": "2026-11-30",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Accounting Intelligence Fair (ACTION) AIF 4.0",
@@ -632,7 +704,14 @@
   "hadiah": "Total Rp15.500.000",
   "ringkasan": "Kompetisi akuntansi. Khusus mahasiswa jurusan Akuntansi, tim 3 orang.",
   "tingkat": "nasional",
-  "mulai": "2026-12-03"
+  "mulai": "2026-12-03",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "Fatimatuzzahra Islamic Competition (FISCOM) 1448 H",
@@ -645,7 +724,10 @@
   "hadiah": "",
   "ringkasan": "Esai tentang kemiskinan, ekonomi umat, dan kesenjangan. Umum usia 17-25 tahun; tidak boleh memakai AI generatif.",
   "tingkat": "nasional",
-  "mulai": "2026-12-22"
+  "mulai": "2026-12-22",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Speed Demon II: Golden Gate Grand Prix, hackathon optimasi online gratis (internasional)",
@@ -657,7 +739,14 @@
   "biaya": "Gratis",
   "hadiah": "Rp32.000.000",
   "ringkasan": "Hackathon optimasi program, online dan internasional. Tim 1-4 orang.",
-  "tingkat": "internasional"
+  "tingkat": "internasional",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Lomba Menulis Dongeng Anak dengan Aksara Nusantara",
@@ -670,7 +759,12 @@
   "hadiah": "",
   "ringkasan": "Menulis dongeng anak dengan aksara Jawa, Sunda, Bali, Batak, Bugis, atau Ulu. Terbuka untuk mahasiswa dan umum.",
   "tingkat": "nasional",
-  "mulai": "2026-09-01"
+  "mulai": "2026-09-01",
+  "peserta": [],
+  "dapat": [
+   "publikasi"
+  ],
+  "lembaga": "lembaga"
  },
  {
   "judul": "L’Oréal Brandstorm",
@@ -683,7 +777,12 @@
   "hadiah": "",
   "ringkasan": "Inovasi AI untuk kesehatan kulit dan kecantikan. Usia 18-30 tahun, tim 3 orang.",
   "tingkat": "nasional",
-  "mulai": "2026-12-03"
+  "mulai": "2026-12-03",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "The 1st BRICSED 2027",
@@ -696,7 +795,12 @@
   "hadiah": "",
   "ringkasan": "Karya tulis ilmiah internasional untuk S1 dan diploma. Tim 2-3 orang dari kampus yang sama.",
   "tingkat": "internasional",
-  "mulai": "2026-11-01"
+  "mulai": "2026-11-01",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "kampus"
  },
  {
   "judul": "iF DESIGN STUDENT AWARD 2027",
@@ -709,7 +813,16 @@
   "hadiah": "Total EUR 50.000",
   "ringkasan": "Konsep desain bertema SDGs. Mahasiswa aktif atau lulusan maksimal 2 tahun; individu atau tim maksimal 4 orang.",
   "tingkat": "internasional",
-  "mulai": "2026-12-01"
+  "mulai": "2026-12-01",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [
+   "uang",
+   "publikasi"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Mega Insurance Writing Challenge 2026",
@@ -722,7 +835,10 @@
   "hadiah": "",
   "ringkasan": "Menulis artikel tentang asuransi dan perlindungan. Terbuka untuk umum, boleh lebih dari satu artikel.",
   "tingkat": "nasional",
-  "mulai": "2026-12-10"
+  "mulai": "2026-12-10",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "ShARE International Business Case Competition (SIBCC)",
@@ -735,7 +851,12 @@
   "hadiah": "",
   "ringkasan": "Business case internasional: teknologi, perilaku konsumen, dan pertumbuhan berkelanjutan. Tim mahasiswa aktif.",
   "tingkat": "internasional",
-  "mulai": "2026-11-01"
+  "mulai": "2026-11-01",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "kampus"
  },
  {
   "judul": "EF Hult Prize 2027 - Global Student Startup Competition",
@@ -748,7 +869,15 @@
   "hadiah": "Investasi sampai USD 1.000.000",
   "ringkasan": "Startup sosial mahasiswa tingkat global. Tim 2-4 orang, minimal 18 tahun.",
   "tingkat": "internasional",
-  "mulai": "2026-11-28"
+  "mulai": "2026-11-28",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [
+   "uang",
+   "dana"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Botanical Art Competition 2027",
@@ -761,7 +890,12 @@
   "hadiah": "",
   "ringkasan": "Ilustrasi botani internasional. Pilih kategori International Open; satu karya individu.",
   "tingkat": "internasional",
-  "mulai": "2026-11-02"
+  "mulai": "2026-11-02",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Short Movies Competition - Leap Fest 75",
@@ -774,7 +908,13 @@
   "hadiah": "",
   "ringkasan": "Film pendek bertema pendidikan dan literasi. Mahasiswa aktif usia 18-25 tahun, individu atau kelompok maksimal 10 orang.",
   "tingkat": "nasional",
-  "mulai": "2026-12-21"
+  "mulai": "2026-12-21",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "kampus"
  },
  {
   "judul": "AFTECH Innovator Competition (AIC)",
@@ -787,7 +927,12 @@
   "hadiah": "",
   "ringkasan": "Solusi fintech, dari pengembangan sampai pitching di Jakarta. Terbuka untuk mahasiswa, profesional, dan startup.",
   "tingkat": "nasional",
-  "mulai": "2026-12-01"
+  "mulai": "2026-12-01",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Global Impact Fellowship (GIF) Summer 2027",
@@ -800,7 +945,16 @@
   "hadiah": "Total USD 5.000",
   "ringkasan": "Fellowship bisnis sosial di 3 negara ASEAN dengan kompetisi proyek. Individu atau tim 2-3 orang; pastikan biaya programnya di dokumen penyelenggara.",
   "tingkat": "internasional",
-  "mulai": "2026-11-25"
+  "mulai": "2026-11-25",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [
+   "uang",
+   "dana"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "PetroCup Paper Competition",
@@ -1249,7 +1403,13 @@
   "ringkasan": "The 4th ICANEWS International Research Contest (Winter 2026) is an online research competition open to high school, undergraduate...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Kompetisi Penelitian Internasional ICANEWS ke-4 (Musim Dingin 2026) adalah kompetisi penelitian online yang terbuka bagi siswa SMA, mahasiswa sarjana..."
+  "ringkasan_id": "Kompetisi Penelitian Internasional ICANEWS ke-4 (Musim Dingin 2026) adalah kompetisi penelitian online yang terbuka bagi siswa SMA, mahasiswa sarjana...",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Can You Speak for a Minute? Without Mixing English...",
@@ -1262,7 +1422,12 @@
   "ringkasan": "Tamil Muttram (by iLearnTamil.com) is hosting a two-round Tamil speaking competition for college students—challenge yourself to...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Tamil Muttram (oleh iLearnTamil.com) menyelenggarakan kompetisi berbahasa Tamil dua babak untuk mahasiswa—tantang diri Anda untuk..."
+  "ringkasan_id": "Tamil Muttram (oleh iLearnTamil.com) menyelenggarakan kompetisi berbahasa Tamil dua babak untuk mahasiswa—tantang diri Anda untuk...",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Faces Art Competition",
@@ -1275,7 +1440,10 @@
   "ringkasan": "Contemporary Art Room Gallery is proud to announce their 7th “Faces” Online Art Competition for the month of January 2027. This...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Galeri Ruang Seni Kontemporer dengan bangga mengumumkan Kompetisi Seni Online \"Wajah\" ke-7 mereka untuk bulan Januari 2027. Ini..."
+  "ringkasan_id": "Galeri Ruang Seni Kontemporer dengan bangga mengumumkan Kompetisi Seni Online \"Wajah\" ke-7 mereka untuk bulan Januari 2027. Ini...",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Accelerated Pathways Career College December Full-Tuition Scholarship Drawing",
@@ -1303,7 +1471,12 @@
   "biaya": "Gratis",
   "ringkasan": "YouthX Global Campus Innovation Challenge 2027 is a free, global innovation competition inviting university students aged 18–25...",
   "hadiah": "",
-  "tingkat": "internasional"
+  "tingkat": "internasional",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Athens Institute Undergraduate Mathematics Competition (AIUMC)",
@@ -1316,7 +1489,10 @@
   "ringkasan": "About the Initiative The Athens Institute Undergraduate Mathematics Competition (AIUMC) is an international competition designed...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Tentang Inisiatif Kompetisi Matematika Mahasiswa Sarjana Institut Athena (AIUMC) adalah kompetisi internasional yang dirancang..."
+  "ringkasan_id": "Tentang Inisiatif Kompetisi Matematika Mahasiswa Sarjana Institut Athena (AIUMC) adalah kompetisi internasional yang dirancang...",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Athens Institute Undergraduate Physics Competition (AIUPC)",
@@ -1329,7 +1505,10 @@
   "ringkasan": "About the Initiative The Athens Institute Undergraduate Physics Competition (AIUPC) is an international competition designed to...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Tentang Inisiatif Kompetisi Fisika Mahasiswa Sarjana Athens Institute (AIUPC) adalah kompetisi internasional yang dirancang untuk..."
+  "ringkasan_id": "Tentang Inisiatif Kompetisi Fisika Mahasiswa Sarjana Athens Institute (AIUPC) adalah kompetisi internasional yang dirancang untuk...",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Athens Institute Undergraduate Economics Competition (AIUEC)",
@@ -1342,7 +1521,10 @@
   "ringkasan": "AIUEC is an international competition designed to promote high-quality economic research among undergraduate students worldwide...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "AIUEC adalah kompetisi internasional yang dirancang untuk mempromosikan penelitian ekonomi berkualitas tinggi di kalangan mahasiswa sarjana di seluruh dunia..."
+  "ringkasan_id": "AIUEC adalah kompetisi internasional yang dirancang untuk mempromosikan penelitian ekonomi berkualitas tinggi di kalangan mahasiswa sarjana di seluruh dunia...",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Animayo 2027 International Poster Competition",
@@ -1355,7 +1537,12 @@
   "ringkasan": "Entry is free, for designers and illustrators of any nationality aged 16 and over. The winning poster becomes the official image...",
   "hadiah": "500 EUR",
   "tingkat": "internasional",
-  "ringkasan_id": "Pendaftaran gratis, untuk desainer dan ilustrator dari negara mana pun yang berusia 16 tahun ke atas. Poster pemenang menjadi gambar resmi..."
+  "ringkasan_id": "Pendaftaran gratis, untuk desainer dan ilustrator dari negara mana pun yang berusia 16 tahun ke atas. Poster pemenang menjadi gambar resmi...",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "United Nations OHCHR Third Youth Human Rights Challenge 2026",
@@ -1368,7 +1555,10 @@
   "ringkasan": "In commemoration of the 2026 World Day for the Prevention of and Healing from Child Sexual Exploitation, Abuse and Violence, the Special Rapporteur on the sale, sexual…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Untuk memperingati Hari Dunia Pencegahan dan Pemulihan dari Eksploitasi Seksual, Pelecehan, dan Kekerasan terhadap Anak tahun 2026, Pelapor Khusus PBB untuk masalah penjualan, eksploitasi seksual…"
+  "ringkasan_id": "Untuk memperingati Hari Dunia Pencegahan dan Pemulihan dari Eksploitasi Seksual, Pelecehan, dan Kekerasan terhadap Anak tahun 2026, Pelapor Khusus PBB untuk masalah penjualan, eksploitasi seksual…",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lembaga"
  },
  {
   "judul": "14th PHODAR Biennial Series Awards: Traces Remain",
@@ -1389,7 +1579,15 @@
   "ringkasan": "YAI Singapore is an international AI hackathon. This listing is intended for students aged 18 to 24 from any country participating...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "YAI Singapura adalah hackathon AI internasional. Iklan ini ditujukan untuk pelajar berusia 18 hingga 24 tahun dari negara mana pun yang berpartisipasi..."
+  "ringkasan_id": "YAI Singapura adalah hackathon AI internasional. Iklan ini ditujukan untuk pelajar berusia 18 hingga 24 tahun dari negara mana pun yang berpartisipasi...",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "International Chemistry Competition 2027",
@@ -1402,7 +1600,10 @@
   "ringkasan": "The International Chemistry Competition (IChC) is open to students from around the world. Participants tackle challenging...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Kompetisi Kimia Internasional (IChC) terbuka bagi pelajar dari seluruh dunia. Para peserta menghadapi..."
+  "ringkasan_id": "Kompetisi Kimia Internasional (IChC) terbuka bagi pelajar dari seluruh dunia. Para peserta menghadapi...",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "The Oxford Essay Prize",
@@ -1423,7 +1624,10 @@
   "ringkasan": "The MIT Climate & Energy Prize competition seeks to move the world closer to net zero carbon emissions by empowering ambitious entrepreneurs to solve the world’s most…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Kompetisi MIT Climate & Energy Prize bertujuan untuk membawa dunia lebih dekat ke emisi karbon nol bersih dengan memberdayakan para wirausahawan ambisius untuk memecahkan masalah dunia yang paling…"
+  "ringkasan_id": "Kompetisi MIT Climate & Energy Prize bertujuan untuk membawa dunia lebih dekat ke emisi karbon nol bersih dengan memberdayakan para wirausahawan ambisius untuk memecahkan masalah dunia yang paling…",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "kampus"
  },
  {
   "judul": "Seattle International Film Festival (SIFF) 2027",
@@ -1444,7 +1648,10 @@
   "ringkasan": "Governments and social media platforms are thinking harder than ever about age limits. Some want to check how old you are before...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Pemerintah dan platform media sosial sedang memikirkan batas usia lebih serius dari sebelumnya. Sebagian ingin memeriksa usia Anda sebelum..."
+  "ringkasan_id": "Pemerintah dan platform media sosial sedang memikirkan batas usia lebih serius dari sebelumnya. Sebagian ingin memeriksa usia Anda sebelum...",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Learning to Be Heard - Global Public Speaking Challenge (TED Summer School)",
@@ -1473,7 +1680,10 @@
   "ringkasan": "Launched in 2010, the Wisden Cricket Photograph of the Year Competition invites both amateur and professional photographers from across the globe to submit one or more…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Diluncurkan pada tahun 2010, Kompetisi Foto Kriket Wisden Tahun Ini mengundang para fotografer amatir dan profesional dari seluruh dunia untuk mengirimkan satu atau lebih…"
+  "ringkasan_id": "Diluncurkan pada tahun 2010, Kompetisi Foto Kriket Wisden Tahun Ini mengundang para fotografer amatir dan profesional dari seluruh dunia untuk mengirimkan satu atau lebih…",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Sony World Photography Awards 2027",
@@ -1486,7 +1696,12 @@
   "ringkasan": "The student competition of the Sony World Photography Awards provides a platform for photography students worldwide. Prizes...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Kompetisi mahasiswa Sony World Photography Awards menyediakan platform bagi para mahasiswa fotografi di seluruh dunia. Hadiah..."
+  "ringkasan_id": "Kompetisi mahasiswa Sony World Photography Awards menyediakan platform bagi para mahasiswa fotografi di seluruh dunia. Hadiah...",
+  "peserta": [],
+  "dapat": [
+   "publikasi"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "World Press Photo Contest 2027",
@@ -1507,7 +1722,12 @@
   "ringkasan": "The Global Scaling Challenge is an international student case competition hosted by the James & Gail Ellis School of Business...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Global Scaling Challenge adalah kompetisi studi kasus internasional untuk mahasiswa yang diselenggarakan oleh James & Gail Ellis School of Business..."
+  "ringkasan_id": "Global Scaling Challenge adalah kompetisi studi kasus internasional untuk mahasiswa yang diselenggarakan oleh James & Gail Ellis School of Business...",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "kampus"
  },
  {
   "judul": "2027 ZEKE Awards for Documentary Photography",
@@ -1520,7 +1740,13 @@
   "ringkasan": "Organized by Social Documentary Network (SDN), the 2027 ZEKE Awards celebrate documentary photography that raises awareness of critical global issues, deepens public…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Diselenggarakan oleh Social Documentary Network (SDN), ZEKE Awards 2027 merayakan fotografi dokumenter yang meningkatkan kesadaran akan isu-isu global yang krusial, memperdalam…"
+  "ringkasan_id": "Diselenggarakan oleh Social Documentary Network (SDN), ZEKE Awards 2027 merayakan fotografi dokumenter yang meningkatkan kesadaran akan isu-isu global yang krusial, memperdalam…",
+  "peserta": [],
+  "dapat": [
+   "uang",
+   "publikasi"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Red Dot Award: Product Design 2027",
@@ -1541,7 +1767,13 @@
   "ringkasan": "Super South has opened entries for the 2027 Poster Design Competition, held under the heading “Designing the Future We Imagine“. The global call invites designers…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Super South telah membuka pendaftaran untuk Kompetisi Desain Poster 2027, yang diselenggarakan dengan tema “Mendesain Masa Depan yang Kita Bayangkan”. Undangan global ini mengajak para desainer…"
+  "ringkasan_id": "Super South telah membuka pendaftaran untuk Kompetisi Desain Poster 2027, yang diselenggarakan dengan tema “Mendesain Masa Depan yang Kita Bayangkan”. Undangan global ini mengajak para desainer…",
+  "peserta": [],
+  "dapat": [
+   "uang",
+   "publikasi"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Commercial Break: make a video or image ad for walking, biking or transit",
@@ -1562,7 +1794,10 @@
   "ringkasan": "The International Linguistics Challenge (ILC) 2026 is a competition focused on linguistic puzzles and language analysis. Students...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "International Linguistics Challenge (ILC) 2026 adalah kompetisi yang berfokus pada teka-teki linguistik dan analisis bahasa. Siswa..."
+  "ringkasan_id": "International Linguistics Challenge (ILC) 2026 adalah kompetisi yang berfokus pada teka-teki linguistik dan analisis bahasa. Siswa...",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Global Equity Valuation Competition (Season 4)",
@@ -1574,7 +1809,14 @@
   "biaya": "Gratis",
   "ringkasan": "Register on website: https://valuationmasterclass.com/gevc/ Event Overview: The Global Equity Valuation Competition (GEVC) 2027...",
   "hadiah": "",
-  "tingkat": "internasional"
+  "tingkat": "internasional",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "2027 French Fashion Awards",
@@ -1595,7 +1837,12 @@
   "ringkasan": "The French Design Awards is an international design competition honouring excellence across architecture, interior, product...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "French Design Awards adalah kompetisi desain internasional yang memberikan penghargaan atas keunggulan di bidang arsitektur, interior, produk..."
+  "ringkasan_id": "French Design Awards adalah kompetisi desain internasional yang memberikan penghargaan atas keunggulan di bidang arsitektur, interior, produk...",
+  "peserta": [],
+  "dapat": [
+   "publikasi"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Africa AiPreneur Prize 2027",
@@ -1624,7 +1871,14 @@
   "ringkasan": "The 18th Comprehensive School “William Gladstone” in Sofia has announced an international architectural competition for a new educational building. The competition…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Sekolah Menengah Umum ke-18 \"William Gladstone\" di Sofia telah mengumumkan sayembara arsitektur internasional untuk gedung pendidikan baru. Sayembara ini…"
+  "ringkasan_id": "Sekolah Menengah Umum ke-18 \"William Gladstone\" di Sofia telah mengumumkan sayembara arsitektur internasional untuk gedung pendidikan baru. Sayembara ini…",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "QuillCTF January 2027",
@@ -1637,7 +1891,13 @@
   "ringkasan": "QuillCTF is a free online contest for people who want to learn how smart contracts get hacked. You get ten small Solidity...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "QuillCTF adalah kontes online gratis bagi mereka yang ingin mempelajari bagaimana smart contract diretas. Anda mendapatkan sepuluh Solidity kecil..."
+  "ringkasan_id": "QuillCTF adalah kontes online gratis bagi mereka yang ingin mempelajari bagaimana smart contract diretas. Anda mendapatkan sepuluh Solidity kecil...",
+  "peserta": [],
+  "dapat": [
+   "uang",
+   "dana"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "İstanbul Photo Awards 2027 – News Photography Contest",
@@ -1650,7 +1910,12 @@
   "ringkasan": "Anadolu Ajansı (Anadolu Agency) has opened applications for the 13th edition of the İstanbul Photo Awards, an international news photography contest. Professional…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Anadolu Ajansı (Kantor Berita Anadolu) telah membuka pendaftaran untuk İstanbul Photo Awards ke-13, sebuah kompetisi fotografi berita internasional. Fotografer…"
+  "ringkasan_id": "Anadolu Ajansı (Kantor Berita Anadolu) telah membuka pendaftaran untuk İstanbul Photo Awards ke-13, sebuah kompetisi fotografi berita internasional. Fotografer…",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Rondil Young Scholars Essay Challenge",
@@ -1703,7 +1968,12 @@
   "ringkasan": "Cheotseon (첫선, meaning \"first appearance\") is a free international debut stage for AI-made work, run by Silsok Plus in Korea...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Cheotseon (첫선, yang berarti \"penampilan pertama\") adalah panggung debut internasional gratis untuk karya buatan AI, yang dikelola oleh Silsok Plus di Korea..."
+  "ringkasan_id": "Cheotseon (첫선, yang berarti \"penampilan pertama\") adalah panggung debut internasional gratis untuk karya buatan AI, yang dikelola oleh Silsok Plus di Korea...",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "YArchinext",
@@ -1732,7 +2002,12 @@
   "ringkasan": "The NeuraViz AI Challenge 2026–27 is a free, online competition for anyone aged 18 or over, anywhere in the world, who has an...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "NeuraViz AI Challenge 2026–27 adalah kompetisi online gratis untuk siapa saja yang berusia 18 tahun ke atas, di mana pun di dunia, yang memiliki..."
+  "ringkasan_id": "NeuraViz AI Challenge 2026–27 adalah kompetisi online gratis untuk siapa saja yang berusia 18 tahun ke atas, di mana pun di dunia, yang memiliki...",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "High School 3 Minute Thesis",
@@ -1761,7 +2036,15 @@
   "ringkasan": "The International Projection Mapping Award TOKYO Executive Committee has opened entries for the TOKYO LIGHTS 2027 International Projection Mapping Competition. The…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Komite Eksekutif International Projection Mapping Award TOKYO telah membuka pendaftaran untuk Kompetisi Pemetaan Proyeksi Internasional TOKYO LIGHTS 2027."
+  "ringkasan_id": "Komite Eksekutif International Projection Mapping Award TOKYO telah membuka pendaftaran untuk Kompetisi Pemetaan Proyeksi Internasional TOKYO LIGHTS 2027.",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lembaga"
  },
  {
   "judul": "20th Fest Anča International Animation Festival 2027",
@@ -1774,7 +2057,10 @@
   "ringkasan": "The Anča civic association has opened the call for entries for the 20th Fest Anča International Animation Festival. The milestone edition of the Slovak festival will…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Asosiasi sipil Anča telah membuka pendaftaran untuk Festival Animasi Internasional Fest Anča ke-20. Edisi bersejarah festival Slowakia ini akan…"
+  "ringkasan_id": "Asosiasi sipil Anča telah membuka pendaftaran untuk Festival Animasi Internasional Fest Anča ke-20. Edisi bersejarah festival Slowakia ini akan…",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "C-IDEA Design Award 2027",
@@ -1803,7 +2089,12 @@
   "ringkasan": "San Diego Comic Convention has announced the Comic-Con International Independent Film Festival 2027. The 2027 edition marks its twentieth year as a juried event and is…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "San Diego Comic Convention telah mengumumkan Comic-Con International Independent Film Festival 2027. Edisi tahun 2027 menandai tahun kedua puluhnya sebagai acara yang dinilai oleh juri dan…"
+  "ringkasan_id": "San Diego Comic Convention telah mengumumkan Comic-Con International Independent Film Festival 2027. Edisi tahun 2027 menandai tahun kedua puluhnya sebagai acara yang dinilai oleh juri dan…",
+  "peserta": [],
+  "dapat": [
+   "publikasi"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Qynari Story Competition 2027",
@@ -1848,7 +2139,13 @@
   "ringkasan": "The International Interior Design Association (IIDA) has announced the 2027 IIDA Student Design Competition. The 14th annual edition of the competition invites design…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "International Interior Design Association (IIDA) telah mengumumkan Kompetisi Desain Mahasiswa IIDA 2027. Edisi tahunan ke-14 kompetisi ini mengundang para desainer…"
+  "ringkasan_id": "International Interior Design Association (IIDA) telah mengumumkan Kompetisi Desain Mahasiswa IIDA 2027. Edisi tahunan ke-14 kompetisi ini mengundang para desainer…",
+  "peserta": [],
+  "dapat": [
+   "uang",
+   "publikasi"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "The Harvard Crimson Global Essay Competition 2027",
@@ -1869,7 +2166,12 @@
   "ringkasan": "The Design Federation OÜ has opened entries for the European Design Awards 2027, the annual pan-European award for communication design. The call is open to designers…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Design Federation OÜ telah membuka pendaftaran untuk European Design Awards 2027, penghargaan tahunan tingkat Eropa untuk desain komunikasi. Undangan ini terbuka bagi para desainer…"
+  "ringkasan_id": "Design Federation OÜ telah membuka pendaftaran untuk European Design Awards 2027, penghargaan tahunan tingkat Eropa untuk desain komunikasi. Undangan ini terbuka bagi para desainer…",
+  "peserta": [],
+  "dapat": [
+   "publikasi"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Scientific Figure Student Award for Research Figures and Scientific Illustration",
@@ -1882,7 +2184,10 @@
   "ringkasan": "Scientific Figure is a tool for making publication figures, used by more than 5,000 researchers at 193 universities and...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Scientific Figure adalah alat untuk membuat gambar publikasi, yang digunakan oleh lebih dari 5.000 peneliti di 193 universitas dan..."
+  "ringkasan_id": "Scientific Figure adalah alat untuk membuat gambar publikasi, yang digunakan oleh lebih dari 5.000 peneliti di 193 universitas dan...",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "NSS Gerard K. O’Neill Space Settlement Contest 2027",
@@ -1927,7 +2232,13 @@
   "ringkasan": "The 2027 edition of the AZ Awards has been announced by AZURE Magazine. The international architecture and design competition showcases the world’s best projects…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Edisi AZ Awards tahun 2027 telah diumumkan oleh Majalah AZURE. Kompetisi arsitektur dan desain internasional ini menampilkan proyek-proyek terbaik di dunia…"
+  "ringkasan_id": "Edisi AZ Awards tahun 2027 telah diumumkan oleh Majalah AZURE. Kompetisi arsitektur dan desain internasional ini menampilkan proyek-proyek terbaik di dunia…",
+  "peserta": [],
+  "dapat": [
+   "uang",
+   "publikasi"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "2027 Sejong Writing Competition (Sijo)",
@@ -1948,7 +2259,14 @@
   "ringkasan": "The Age of Aesthetic Intelligence: Who Am I? is a free global touring exhibition of interactive art made by creators aged 13-19...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "The Age of Aesthetic Intelligence: Who Am I? adalah pameran keliling global gratis yang menampilkan karya seni interaktif buatan para kreator berusia 13-19 tahun..."
+  "ringkasan_id": "The Age of Aesthetic Intelligence: Who Am I? adalah pameran keliling global gratis yang menampilkan karya seni interaktif buatan para kreator berusia 13-19 tahun...",
+  "peserta": [],
+  "dapat": [
+   "uang",
+   "publikasi",
+   "dana"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Before You Share Xperience",
@@ -2001,7 +2319,12 @@
   "ringkasan": "Submit 1,500 words in English which answers the following question: \"To what extent is control a useful way to allocate...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Kirimkan 1.500 kata dalam bahasa Inggris yang menjawab pertanyaan berikut: \"Sejauh mana pengendalian merupakan cara yang berguna untuk mengalokasikan..."
+  "ringkasan_id": "Kirimkan 1.500 kata dalam bahasa Inggris yang menjawab pertanyaan berikut: \"Sejauh mana pengendalian merupakan cara yang berguna untuk mengalokasikan...",
+  "peserta": [],
+  "dapat": [
+   "publikasi"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "2027 NYX Design Awards — International Call for Entries",
@@ -2013,7 +2336,12 @@
   "biaya": "Berbayar",
   "ringkasan": "Honouring Design Influence & Industry Impact Worldwide The 2027 NYX Design Awards invites designers, architects, creative studios...",
   "hadiah": "",
-  "tingkat": "internasional"
+  "tingkat": "internasional",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "The TDC 73rd Annual Competition",
@@ -2042,7 +2370,12 @@
   "ringkasan": "The Tokyo Design Awards is an international design competition recognizing excellence in architecture, interior, product...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Tokyo Design Awards adalah kompetisi desain internasional yang memberikan penghargaan atas keunggulan dalam bidang arsitektur, interior, produk..."
+  "ringkasan_id": "Tokyo Design Awards adalah kompetisi desain internasional yang memberikan penghargaan atas keunggulan dalam bidang arsitektur, interior, produk...",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Bogliasco Foundation Fall 2027 & Spring 2028 Fellowships",
@@ -2071,7 +2404,10 @@
   "ringkasan": "Verallia has opened the 18th edition of the Verallia Design Awards, the 2027 student packaging design competition built around the theme “Glass Generations“. The call is…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Verallia telah membuka Verallia Design Awards ke-18, kompetisi desain kemasan mahasiswa tahun 2027 yang bertema “Glass Generations”. Undangan ini…"
+  "ringkasan_id": "Verallia telah membuka Verallia Design Awards ke-18, kompetisi desain kemasan mahasiswa tahun 2027 yang bertema “Glass Generations”. Undangan ini…",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Power the Community Competition",
@@ -2084,7 +2420,12 @@
   "ringkasan": "The Power The Community Competition is an international college energy design challenge open to students worldwide. Energy...",
   "hadiah": "Up to $31 000 Prize pool",
   "tingkat": "internasional",
-  "ringkasan_id": "Kompetisi The Power The Community adalah kompetisi desain energi perguruan tinggi internasional yang terbuka bagi mahasiswa di seluruh dunia. Energi..."
+  "ringkasan_id": "Kompetisi The Power The Community adalah kompetisi desain energi perguruan tinggi internasional yang terbuka bagi mahasiswa di seluruh dunia. Energi...",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "S01 Contest - Founding Collection",
@@ -2097,7 +2438,10 @@
   "ringkasan": "S01 Founding Collection is Wololoom's first open call for independent fashion designers. Wololoom is a made-to-order fashion...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "S01 Founding Collection adalah ajakan terbuka pertama Wololoom bagi para desainer busana independen. Wololoom adalah merek busana yang diproduksi sesuai pesanan..."
+  "ringkasan_id": "S01 Founding Collection adalah ajakan terbuka pertama Wololoom bagi para desainer busana independen. Wololoom adalah merek busana yang diproduksi sesuai pesanan...",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "SEGD Global Design Awards 2027",
@@ -2110,7 +2454,12 @@
   "ringkasan": "The Society for Experiential Graphic Design (SEGD) has opened the entry portal for the SEGD Global Design Awards 2027. The 2027 edition marks 40 years of the program…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Society for Experiential Graphic Design (SEGD) telah membuka portal pendaftaran untuk SEGD Global Design Awards 2027. Edisi tahun 2027 menandai 40 tahun program ini…"
+  "ringkasan_id": "Society for Experiential Graphic Design (SEGD) telah membuka portal pendaftaran untuk SEGD Global Design Awards 2027. Edisi tahun 2027 menandai 40 tahun program ini…",
+  "peserta": [],
+  "dapat": [
+   "publikasi"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "International Excellence Awards 2027",
@@ -2123,7 +2472,10 @@
   "ringkasan": "The International Excellence Awards 2027 (IEA), organised by Architecture & Design Community, recognise outstanding work in...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "International Excellence Awards 2027 (IEA), yang diselenggarakan oleh Architecture & Design Community, memberikan penghargaan atas karya luar biasa di..."
+  "ringkasan_id": "International Excellence Awards 2027 (IEA), yang diselenggarakan oleh Architecture & Design Community, memberikan penghargaan atas karya luar biasa di...",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Tap Design Award",
@@ -2136,7 +2488,12 @@
   "ringkasan": "Tap Design Award A leading company in the production and distribution of taps and Desall invite you to design a new customisable...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Tap Design Award Sebuah perusahaan terkemuka dalam produksi dan distribusi keran dan Desall mengundang Anda untuk merancang..."
+  "ringkasan_id": "Tap Design Award Sebuah perusahaan terkemuka dalam produksi dan distribusi keran dan Desall mengundang Anda untuk merancang...",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Brugnera Futura – Terraviva Competitions",
@@ -2157,7 +2514,12 @@
   "ringkasan": "When have you felt vulnerable? You might write about the pressure to get everything right, the cost of college or the first time...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Kapan Anda merasa rentan? Anda mungkin menulis tentang tekanan untuk melakukan segalanya dengan benar, biaya kuliah, atau pengalaman pertama..."
+  "ringkasan_id": "Kapan Anda merasa rentan? Anda mungkin menulis tentang tekanan untuk melakukan segalanya dengan benar, biaya kuliah, atau pengalaman pertama...",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Starbridge Better Communities Scholarship",
@@ -2178,7 +2540,15 @@
   "ringkasan": "MYOCARDIA is a free international data challenge organized by Greater Paris University Hospitals (AP-HP) and its MIRACL.ai...",
   "hadiah": "€25,000 in cash prizes",
   "tingkat": "internasional",
-  "ringkasan_id": "MYOCARDIA adalah kompetisi data internasional gratis yang diselenggarakan oleh Rumah Sakit Universitas Greater Paris (AP-HP) dan MIRACL.ai..."
+  "ringkasan_id": "MYOCARDIA adalah kompetisi data internasional gratis yang diselenggarakan oleh Rumah Sakit Universitas Greater Paris (AP-HP) dan MIRACL.ai...",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "YourHealthier Health Science Scholarship",
@@ -2207,7 +2577,13 @@
   "ringkasan": "Siena Awards has opened entries for the Creative Photo Awards 2027, an international photography competition organized under the Siena Awards umbrella. The contest…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Siena Awards telah membuka pendaftaran untuk Creative Photo Awards 2027, kompetisi fotografi internasional yang diselenggarakan di bawah naungan Siena Awards. Kompetisi ini…"
+  "ringkasan_id": "Siena Awards telah membuka pendaftaran untuk Creative Photo Awards 2027, kompetisi fotografi internasional yang diselenggarakan di bawah naungan Siena Awards. Kompetisi ini…",
+  "peserta": [],
+  "dapat": [
+   "uang",
+   "publikasi"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Prisma Art Prize – 21st Edition",
@@ -2220,7 +2596,12 @@
   "ringkasan": "Il Varco has opened the 21st edition of the Prisma Art Prize, an international art competition for emerging painters and visual artists. The call invites artists from…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Il Varco telah membuka Prisma Art Prize ke-21, sebuah kompetisi seni internasional untuk pelukis dan seniman visual yang sedang naik daun. Undangan ini mengajak para seniman dari…"
+  "ringkasan_id": "Il Varco telah membuka Prisma Art Prize ke-21, sebuah kompetisi seni internasional untuk pelukis dan seniman visual yang sedang naik daun. Undangan ini mengajak para seniman dari…",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "D&AD Awards 2027",
@@ -2241,7 +2622,13 @@
   "ringkasan": "The Association of Collegiate Schools of Architecture (ACSA) and Grace Farms have announced the 2027 Design for Freedom Competition. The student competition runs for the…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Association of Collegiate Schools of Architecture (ACSA) dan Grace Farms telah mengumumkan Kompetisi Desain untuk Kebebasan 2027. Kompetisi mahasiswa ini berlangsung selama…"
+  "ringkasan_id": "Association of Collegiate Schools of Architecture (ACSA) dan Grace Farms telah mengumumkan Kompetisi Desain untuk Kebebasan 2027. Kompetisi mahasiswa ini berlangsung selama…",
+  "peserta": [],
+  "dapat": [
+   "uang",
+   "publikasi"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "International Architecture & Design Awards (IADA) 2027",
@@ -2294,7 +2681,12 @@
   "ringkasan": "Nikon Instruments Inc. has opened entries for the 53rd annual Nikon Small World Photomicrography and Video Competition. The 2027 edition is now accepting submissions…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Nikon Instruments Inc. telah membuka pendaftaran untuk Kompetisi Fotomikrografi dan Video Nikon Small World tahunan ke-53. Edisi tahun 2027 kini menerima kiriman…"
+  "ringkasan_id": "Nikon Instruments Inc. telah membuka pendaftaran untuk Kompetisi Fotomikrografi dan Video Nikon Small World tahunan ke-53. Edisi tahun 2027 kini menerima kiriman…",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "MakeDox 2027 – Creative Documentary Film Festival",
@@ -2307,7 +2699,10 @@
   "ringkasan": "The Association MakeDox has announced the call for entries for the 18th edition of MakeDox Creative Documentary Film Festival. The 2027 edition invites creative…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Asosiasi MakeDox telah mengumumkan ajakan untuk mengirimkan karya ke Festival Film Dokumenter Kreatif MakeDox ke-18. Edisi tahun 2027 mengundang para pembuat film dokumenter kreatif…"
+  "ringkasan_id": "Asosiasi MakeDox telah mengumumkan ajakan untuk mengirimkan karya ke Festival Film Dokumenter Kreatif MakeDox ke-18. Edisi tahun 2027 mengundang para pembuat film dokumenter kreatif…",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Houzee Awards 2027",
@@ -2320,7 +2715,12 @@
   "ringkasan": "The Houzee Awards 2027 are an international competition dedicated to residential design: houses, apartments, interiors, gardens and the objects that fill them…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Houzee Awards 2027 adalah kompetisi internasional yang didedikasikan untuk desain hunian: rumah, apartemen, interior, taman, dan benda-benda yang ada di dalamnya…"
+  "ringkasan_id": "Houzee Awards 2027 adalah kompetisi internasional yang didedikasikan untuk desain hunian: rumah, apartemen, interior, taman, dan benda-benda yang ada di dalamnya…",
+  "peserta": [],
+  "dapat": [
+   "publikasi"
+  ],
+  "lembaga": ""
  },
  {
   "judul": "Courtyard Stories – TerraViva Competitions",
@@ -2333,7 +2733,16 @@
   "ringkasan": "TerraViva Competitions has launched the Courtyard Stories architecture competition for 2026, inviting architects and designers from around the world to submit proposals…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "TerraViva Competitions telah meluncurkan kompetisi arsitektur Courtyard Stories untuk tahun 2026, mengundang para arsitek dan desainer dari seluruh dunia untuk mengajukan proposal…"
+  "ringkasan_id": "TerraViva Competitions telah meluncurkan kompetisi arsitektur Courtyard Stories untuk tahun 2026, mengundang para arsitek dan desainer dari seluruh dunia untuk mengajukan proposal…",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [
+   "uang",
+   "publikasi"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Sharjah Advanced Industrial AI Accelerator 2027",
@@ -2362,7 +2771,13 @@
   "ringkasan": "Siena Awards has opened entries for the Drone Photo Awards 2027, an international competition for aerial photography and video organized under the Siena Awards umbrella…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Siena Awards telah membuka pendaftaran untuk Drone Photo Awards 2027, kompetisi internasional untuk fotografi dan video udara yang diselenggarakan di bawah naungan Siena Awards…"
+  "ringkasan_id": "Siena Awards telah membuka pendaftaran untuk Drone Photo Awards 2027, kompetisi internasional untuk fotografi dan video udara yang diselenggarakan di bawah naungan Siena Awards…",
+  "peserta": [],
+  "dapat": [
+   "uang",
+   "publikasi"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Ideas 4 Wood 2026/2027 Design Contest",
@@ -2375,7 +2790,12 @@
   "ringkasan": "TABU Spa has opened the 9th edition of the Ideas4Wood Design Contest 2026/2027. The contest invites designers to propose wood surface decorations for furniture and…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "TABU Spa telah membuka Kompetisi Desain Ideas4Wood 2026/2027 edisi ke-9. Kontes ini mengundang para desainer untuk mengusulkan dekorasi permukaan kayu untuk furnitur dan…"
+  "ringkasan_id": "TABU Spa telah membuka Kompetisi Desain Ideas4Wood 2026/2027 edisi ke-9. Kontes ini mengundang para desainer untuk mengusulkan dekorasi permukaan kayu untuk furnitur dan…",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Animest 2027 – 22nd Bucharest International Animation Film Festival",
@@ -2388,7 +2808,10 @@
   "ringkasan": "Animest has opened the call for entries for Animest 2027, the 22nd edition of the Bucharest International Animation Film Festival. The festival will take place in…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Animest telah membuka pendaftaran untuk Animest 2027, Festival Film Animasi Internasional Bucharest ke-22. Festival ini akan berlangsung di…"
+  "ringkasan_id": "Animest telah membuka pendaftaran untuk Animest 2027, Festival Film Animasi Internasional Bucharest ke-22. Festival ini akan berlangsung di…",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Epson International Pano Awards 2027 Competition",
@@ -2401,7 +2824,12 @@
   "ringkasan": "The Epson International Pano Awards has opened for entries to its 2027 competition, inviting photographers from around the world to submit panoramic images across Open…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Epson International Pano Awards telah membuka pendaftaran untuk kompetisi tahun 2027, mengundang para fotografer dari seluruh dunia untuk mengirimkan gambar panorama di seluruh kategori Open…"
+  "ringkasan_id": "Epson International Pano Awards telah membuka pendaftaran untuk kompetisi tahun 2027, mengundang para fotografer dari seluruh dunia untuk mengirimkan gambar panorama di seluruh kategori Open…",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Communication Arts 2027 Advertising Competition",
@@ -2414,7 +2842,14 @@
   "ringkasan": "Communication Arts has announced the call for entries for its 2027 Advertising Competition. The annual competition recognizes creativity in advertising worldwide. The…",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Communication Arts telah mengumumkan ajakan untuk mengirimkan karya ke Kompetisi Periklanan 2027. Kompetisi tahunan ini memberikan penghargaan atas kreativitas dalam periklanan di seluruh dunia. Kompetisi ini…"
+  "ringkasan_id": "Communication Arts telah mengumumkan ajakan untuk mengirimkan karya ke Kompetisi Periklanan 2027. Kompetisi tahunan ini memberikan penghargaan atas kreativitas dalam periklanan di seluruh dunia. Kompetisi ini…",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [
+   "publikasi"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Nurbly build competition",
@@ -2427,7 +2862,13 @@
   "ringkasan": "The Nurbly Build Challenge is a free, fully online CAD design competition. Over six months you design one complete drone, one...",
   "hadiah": "",
   "tingkat": "internasional",
-  "ringkasan_id": "Nurbly Build Challenge adalah kompetisi desain CAD gratis yang sepenuhnya berlangsung secara online. Selama enam bulan, Anda merancang satu drone lengkap, satu..."
+  "ringkasan_id": "Nurbly Build Challenge adalah kompetisi desain CAD gratis yang sepenuhnya berlangsung secara online. Selama enam bulan, Anda merancang satu drone lengkap, satu...",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Poster for___. International Poster Competition – 6th Edition",
@@ -2465,7 +2906,12 @@
   "hadiah": "",
   "tingkat": "internasional",
   "ringkasan_id": "Memprediksi skor membaca akhir tahun anak-anak TK dari audio penyaringan literasi, dan menemukan fitur bicara mana yang membawa sinyal di luar skor kebenaran",
-  "mulai": "2026-11-19"
+  "mulai": "2026-11-19",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Speaking Fast and Slow",
@@ -2479,7 +2925,12 @@
   "hadiah": "",
   "tingkat": "internasional",
   "ringkasan_id": "Kompetisi ilmu data untuk kebaikan sosial: Berbicara Cepat dan Lambat. Bergabunglah sekarang dan berkompetisilah!",
-  "mulai": "2026-12-08"
+  "mulai": "2026-12-08",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Data to Discovery: Advancing Space Crops & Astronaut Health",
@@ -2501,7 +2952,12 @@
   "hadiah": "",
   "tingkat": "internasional",
   "ringkasan_id": "Kompetisi ilmu data untuk kebaikan sosial: Liga Prediksi AI & Ilmu Sosial. Bergabunglah sekarang dan berkompetisilah!",
-  "mulai": "2026-12-15"
+  "mulai": "2026-12-15",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Lomba Karya Tulis Ilmiah Harlah ke-8 ITSNU Pekalongan 2026",
@@ -3739,7 +4195,14 @@
   "ringkasan": "STIKES Pemkab Jombang menyelenggarakan kompetisi desain poster nasional dalam rangka memperingati Dies Natalis ke-20 tahun 2026. Kegiatan ini menjadi wadah bagi generasi…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-15"
+  "mulai": "2026-12-15",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "Lomba Esai Ilmiah Mukernas BEM Pesantren 2026 Gratis: 6 Subtema",
@@ -3752,7 +4215,14 @@
   "ringkasan": "Pesantren memiliki peran penting dalam membangun peradaban melalui pendidikan, pengembangan ilmu pengetahuan, pemberdayaan ekonomi, dan transformasi sosial. Untuk…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-01"
+  "mulai": "2026-12-01",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "IDN IT FEST 2026",
@@ -3772,7 +4242,12 @@
   "biaya": "Gratis",
   "ringkasan": "",
   "hadiah": "",
-  "tingkat": "nasional"
+  "tingkat": "nasional",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Lomba Poster dan Logo FKIP UST Yogyakarta 2026",
@@ -3792,7 +4267,10 @@
   "biaya": "",
   "ringkasan": "H-7 PENUTUPAN NORMAL WAVE! Punya ide hebat dan berani menyuarakannya? Saatnya tunjukkan kemampuanmu melalui Pemuda Internasional Pidato Competition 3! Hadiah jutaan…",
   "hadiah": "",
-  "tingkat": "internasional"
+  "tingkat": "nasional",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": ""
  },
  {
   "judul": "OLIMNAS 2026 - Olimpiade Nasional 2026",
@@ -3805,7 +4283,10 @@
   "ringkasan": "",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-07"
+  "mulai": "2026-12-07",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "Event Menulis Nasional (Royalti 10 Juta)",
@@ -3817,7 +4298,12 @@
   "biaya": "Gratis",
   "ringkasan": "",
   "hadiah": "",
-  "tingkat": "nasional"
+  "tingkat": "nasional",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Lomba Desain Poster Publik Nasional BKMI Untan 2026",
@@ -3830,7 +4316,14 @@
   "ringkasan": "Badan Kerohanian Mahasiswa Islam (BKMI) Universitas Tanjungpura (Untan) menggelar Lomba Desain Poster Publik Nasional dalam rangka memperingati Milad ke-45 BKMI Untan…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-18"
+  "mulai": "2026-12-18",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "Lomba Cipta Puisi Jaga Indonesia 2026",
@@ -3843,7 +4336,13 @@
   "ringkasan": "",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-11-28"
+  "mulai": "2026-11-28",
+  "peserta": [],
+  "dapat": [
+   "uang",
+   "publikasi"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Lomba Karya Tulis Ilmiah Nasional 2026 untuk Mahasiswa, Peluang Publikasi Jurnal Open Access",
@@ -3856,7 +4355,15 @@
   "ringkasan": "Bagi kamu mahasiswa yang memiliki minat dalam penelitian, analisis kebijakan, dan pengembangan gagasan akademis, ada kesempatan menarik melalui Lomba Karya Tulis Ilmiah…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-11-17"
+  "mulai": "2026-11-17",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [
+   "publikasi"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Lomba Puisi Nasional #2 2026 Gratis?",
@@ -3869,7 +4376,14 @@
   "ringkasan": "",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-09-21"
+  "mulai": "2026-09-21",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Business Plan Competition - Management Innovation Festival (MIFI)",
@@ -3882,7 +4396,14 @@
   "ringkasan": "BUSINESS PLAN COMPETITION IS HERE! Punya ide bisnis inovatif dan ingin mengembangkannya menjadi peluang nyata? Inilah saatnya kamu dan tim menunjukkan potensi terbaik…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-09"
+  "mulai": "2026-12-09",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "FORWARD to 2027: Lomba Video Kreatif",
@@ -3896,7 +4417,12 @@
   "hadiah": "",
   "tingkat": "nasional",
   "ringkasan_id": "LOMBA VIDEO KREATIF FORWARD to 2027 Indo-Pacific Strategic Intelligence (ISI) mengadakan kompetisi FORWARD to 2027: Lomba Video Kreatif. Tema Jika Aku Menjadi Menteri…",
-  "mulai": "2026-11-28"
+  "mulai": "2026-11-28",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Innobiz Challenge",
@@ -3909,7 +4435,12 @@
   "ringkasan": "",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-15"
+  "mulai": "2026-12-15",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "kampus"
  },
  {
   "judul": "BINATION Vol. 6.0 UNIBI National Business Plan Competition",
@@ -3922,7 +4453,12 @@
   "ringkasan": "",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-06"
+  "mulai": "2026-12-06",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "kampus"
  },
  {
   "judul": "Lomba Menulis Karya Ilmiah Sejarah Masjid Kemayoran Surabaya 2026",
@@ -3934,7 +4470,14 @@
   "biaya": "Gratis",
   "ringkasan": "",
   "hadiah": "",
-  "tingkat": "nasional"
+  "tingkat": "nasional",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": ""
  },
  {
   "judul": "FSTORIA 2026 UAI: Lomba Esai, Fotografi, Poster, dan Mobile Legends",
@@ -3955,7 +4498,15 @@
   "ringkasan": "Bagi kamu yang sedang mencari lomba kepenulisan terbaru, khususnya lomba opini , ada kesempatan menarik dari Universitas Bung Hatta. Dalam rangka memperingati Dies…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-11-13"
+  "mulai": "2026-11-13",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [
+   "uang",
+   "publikasi"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "Sayembara Puisi Nasional bertema Umrah",
@@ -3968,7 +4519,13 @@
   "ringkasan": "GRATIS PENDAFTARAN & SEMUA KARYA DIBUKUKAN SAYEMBARA PUISI NASIONAL Punya kerinduan mendalam pada Tanah Suci atau kisah menyentuh seputar ibadah Umrah? Tuangkan rasa dan…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-01"
+  "mulai": "2026-12-01",
+  "peserta": [],
+  "dapat": [
+   "uang",
+   "publikasi"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "NACHIO 2026 (National Academic Achievement Competition)",
@@ -3981,7 +4538,12 @@
   "ringkasan": "SPECIAL COLLABORATION IS HERE! SIAP JADI JUARA DAN TERBANG KE SINGAPURA? PATERON OLYMPIADE X SAINSFES X PUSPRESINDO X GLOBAL MIND mempersembahkan NACHIO 2026 (National…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-11-23"
+  "mulai": "2026-11-23",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Lomba Video Inspirasi Aksi Nyata",
@@ -3994,7 +4556,10 @@
   "ringkasan": "OPEN REGISTRATION! LOMBA VIDEO INSPIRASI AKSI NYATA Tingkat Nasional Halo, Sobat Inspiratif! UKM Bakti Care STIM Budi Bakti mengajak seluruh pelajar, mahasiswa, dan…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-11"
+  "mulai": "2026-12-11",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "kampus"
  },
  {
   "judul": "Einstein Science Competition 2027",
@@ -4007,7 +4572,10 @@
   "ringkasan": "Kesempatan menguji kemampuan akademik hadir melalui Einstein Science Competition 2027. Kompetisi nasional ini menghadirkan bidang IPA, Matematika, Biologi, Fisika, dan…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-10"
+  "mulai": "2026-12-10",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "kampus"
  },
  {
   "judul": "COCOMATH 2027",
@@ -4020,7 +4588,14 @@
   "ringkasan": "OPEN REGISTRATION COCOMATH 2027 \"Math Beyond Border, Culture Beyond Time\" Hello, Math Enthusiasts! Siap menunjukkan kemampuan dan kreativitasmu di dunia matematika?…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-11-16"
+  "mulai": "2026-11-16",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": ""
  },
  {
   "judul": "Tech League 2026",
@@ -4033,7 +4608,12 @@
   "ringkasan": "",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-10"
+  "mulai": "2026-12-10",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "kampus"
  },
  {
   "judul": "Paper & Poster Competition PRIME 2027 SPE UB SC",
@@ -4046,7 +4626,14 @@
   "ringkasan": "Society of Petroleum Engineers Universitas Brawijaya Student Chapter (SPE UB SC) kembali menyelenggarakan ajang bergengsi Paper & Poster Competition (PPC) PRIME 2027…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-11-27"
+  "mulai": "2026-11-27",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "NARASI 2027: Lomba Esai Nasional Mahasiswa, 8 Kategori",
@@ -4059,7 +4646,15 @@
   "ringkasan": "Yayasan Inteleksa Tuas Indonesia kembali menghadirkan National Academic Research and Essay Competition (NARASI) 2027. Kompetisi esai ilmiah tingkat nasional ini menjadi…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-10"
+  "mulai": "2026-12-10",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "DESCOM 2027: Lomba Esai Ilmiah Internasional",
@@ -4080,7 +4675,14 @@
   "ringkasan": "Badan Eksekutif Mahasiswa Fakultas Ilmu Sosial dan Ilmu Politik Universitas Tanjungpura (BEM FISIP UNTAN) menyelenggarakan lomba infografis bertajuk INVISCO (Information…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-09"
+  "mulai": "2026-12-09",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "OSBN 7.0",
@@ -4100,7 +4702,12 @@
   "biaya": "Gratis",
   "ringkasan": "Dalam rangka memperingati Bulan K3 Nasional 2027, STIKES YKY Yogyakarta menyelenggarakan kompetisi desain poster yang terbuka bagi masyarakat umum. Kegiatan ini menjadi…",
   "hadiah": "",
-  "tingkat": "nasional"
+  "tingkat": "nasional",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "DENTINE 2027 International Poster Competition: Lomba Poster Internasional",
@@ -4128,7 +4735,12 @@
   "biaya": "Gratis",
   "ringkasan": "Punya ide visual yang out of the box? Saatnya karya desainmu bersinar dan raih hadiah JUTAAN RUPIAH! Dalam rangka Dies Natalis Poltek SCI Ke-4 & Siber Fest, ikuti…",
   "hadiah": "",
-  "tingkat": "nasional"
+  "tingkat": "nasional",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "KREAFEST 2027 — NASIONAL KREATIF FESTIVAL",
@@ -4142,7 +4754,10 @@
   "hadiah": "",
   "tingkat": "nasional",
   "ringkasan_id": "PEMBUKAAN PENDAFTARAN KREAFEST 2027 Masa Depan Milik Mereka yang Berani Berkarya! Di tengah dunia yang semakin canggih, ketika teknologi mampu menciptakan hampir…",
-  "mulai": "2026-12-17"
+  "mulai": "2026-12-17",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "kampus"
  },
  {
   "judul": "INFOGRAPHIC COMPETITION 2027",
@@ -4163,7 +4778,12 @@
   "ringkasan": "",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-11-18"
+  "mulai": "2026-11-18",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "kampus"
  },
  {
   "judul": "Commistra Kompetisi",
@@ -4176,7 +4796,12 @@
   "ringkasan": "GRATIS buat 5 tim pertama! Sumpah, ini sayang banget kalau sampe kelewat. Commistra Kompetisi balik lagi! Kompetisi ekonomi skala nasional, buat semua anak ekonomi di…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-11-15"
+  "mulai": "2026-11-15",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": ""
  },
  {
   "judul": "Olimpiade Saintis Nasional",
@@ -4205,7 +4830,15 @@
   "ringkasan": "",
   "hadiah": "",
   "tingkat": "internasional",
-  "mulai": "2026-10-19"
+  "mulai": "2026-10-19",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": ""
  },
  {
   "judul": "National Business Plan & Essay Competition 2027",
@@ -4218,7 +4851,14 @@
   "ringkasan": "InspireX Summit Fest Chapter Bandung resmi dibuka! National Business Plan & Essay Competition 2027 oleh Eduact Creative Hub x BINUS Bandung - Paskal Campus. Tema…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-21"
+  "mulai": "2026-12-21",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "Lomba Pidato Melayu Culture Festival Vol. 2",
@@ -4255,7 +4895,14 @@
   "ringkasan": "Himpunan Mahasiswa Pendidikan Ekonomi (HMPE) Universitas PGRI Wiranegara kembali mengadakan WISE (Wiranegara National Essay on Economics Education) Competition 2027…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-11-28"
+  "mulai": "2026-11-28",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "DINACOM 12.0 (Dinus Application Competition)",
@@ -4268,7 +4915,14 @@
   "ringkasan": "ITS OFFICIAL! DINACOM 12.0 IS HERE! Bagaimana jadinya jika warisan budaya dipacu dengan kecepatan inovasi digital? Lewat DINACOM 12.0, kami nantang kamu dan tim buat…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-07"
+  "mulai": "2026-12-07",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": ""
  },
  {
   "judul": "Lomba Esai KOMPASIA 2026 BU Undip",
@@ -4289,7 +4943,15 @@
   "ringkasan": "Ramadhan di Kampus (RDK) Universitas Gadjah Mada kembali menggelar Lomba Poster Infografis RDK Competition 1448 H . Ajang lomba poster yang masuk dalam rangkaian lomba…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-20"
+  "mulai": "2026-12-20",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "Lomba Esai RDK UGM 1448 H 2027",
@@ -4302,7 +4964,15 @@
   "ringkasan": "Ramadhan di Kampus (RDK) Universitas Gadjah Mada menghadirkan Lomba Esai RDK Competition 1448 H . Ajang lomba esai yang termasuk rangkaian lomba islami ini dilaksanakan…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-20"
+  "mulai": "2026-12-20",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "Kompetisi Baca Puisi Nasional 2027",
@@ -4315,7 +4985,14 @@
   "ringkasan": "Puisi bukan sekadar rangkaian kata, melainkan media untuk menyampaikan perasaan, pemikiran, dan pesan melalui kekuatan bahasa. Kemampuan membacakan puisi dengan…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-11-21"
+  "mulai": "2026-11-21",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Eudaimoniart 5.0 International Art Competition",
@@ -4328,7 +5005,12 @@
   "ringkasan": "",
   "hadiah": "",
   "tingkat": "internasional",
-  "mulai": "2026-11-20"
+  "mulai": "2026-11-20",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "KOMPETISI SAINS BIOLOGI OSAGI XVII 2027",
@@ -4341,7 +5023,12 @@
   "ringkasan": "KOMPETISI SAINS BIOLOGI OSAGI XVII 2027 Himpunan Mahasiswa Pendidikan Biologi (HIMAPBIO) FKIP Universitas Mulawarman kembali menghadirkan OSAGI XVII 2027, ajang…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-11-09"
+  "mulai": "2026-11-09",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "Olimpiade Pelajar Unggul (OPU) 2027",
@@ -4362,7 +5049,14 @@
   "ringkasan": "UKM Pers Mahasiswa Visi Universitas Pendidikan Ganesha (Undiksha) menyelenggarakan Lomba VINATION 5 berupa lomba esai jurnalistik dengan tema \"Beyond the Words: Ideas…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-21"
+  "mulai": "2026-12-21",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "Lomba Esai Eropa 2026",
@@ -4375,7 +5069,14 @@
   "ringkasan": "Ada kesempatan menarik bagi kamu yang memiliki minat dalam dunia kepenulisan dan ingin mendapatkan pengalaman internasional. Global Youth Action menyelenggarakan Lomba…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-07-10"
+  "mulai": "2026-07-10",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "SCIENCE FAIR 2027",
@@ -4388,7 +5089,10 @@
   "ringkasan": "Saatnya ide, kreativitas, dan inovasimu mengambil bagian dalam menciptakan masa depan yang lebih baik! Ikatan Pelajar Sains Nusantara (IPSN) menghadirkan SCIENCE FAIR…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-15"
+  "mulai": "2026-12-15",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain"
  },
  {
   "judul": "JECS 2027 Video Competition",
@@ -4401,7 +5105,15 @@
   "ringkasan": "Bikin Reels maks. 60 detik, menangkan total hadiah Rp10.000.000! JECS 2027 Video Competition hadir buat kamu yang siap cerita tentang adaptasi, peluang, dan bertumbuh di…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-11"
+  "mulai": "2026-12-11",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": ""
  },
  {
   "judul": "Golden Quill 2027: Lomba Esai Nasional",
@@ -4414,7 +5126,16 @@
   "ringkasan": "Aksa Inovasi Indonesia bekerja sama dengan Pusat Bisnis Nasional (Pusbisnas) menghadirkan GOLDEN QUILL 2027 - National Essay Competition. Kompetisi tingkat nasional ini…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-08"
+  "mulai": "2026-12-08",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [
+   "uang",
+   "publikasi"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Lomba Esai Nasional IYIEC 2027",
@@ -4427,7 +5148,15 @@
   "ringkasan": "Ajang Gagasan Indonesia menghadirkan lomba esai tingkat nasional bertajuk Indonesia Youth Innovation Essay Competition (IYIEC) 2027 . Kompetisi ini diselenggarakan 100%…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-20"
+  "mulai": "2026-12-20",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Kela Esai Nasional Competition 2026: Lomba Esai",
@@ -4440,7 +5169,14 @@
   "ringkasan": "Kela Academy bersama Lombamahasiswa.id kembali menghadirkan kompetisi penulisan tingkat nasional melalui Kela Esai Nasional Competition 2026. Mengangkat tema \"Inovasi…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-01"
+  "mulai": "2026-12-01",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Lomba Kaligrafi Arab POSCA 2027",
@@ -4453,7 +5189,12 @@
   "ringkasan": "Bagi kamu yang memiliki minat dalam seni kaligrafi Arab dan desain dekoratif, ada kesempatan menarik dari POSCA bersama Uniball Indonesia. Melalui Lomba Kaligrafi Arab…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-10-21"
+  "mulai": "2026-10-21",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": ""
  },
  {
   "judul": "Lomba Infografis Mahasiswa Jambore Statistika XVI 2027",
@@ -4466,7 +5207,14 @@
   "ringkasan": "",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-11-10"
+  "mulai": "2026-11-10",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "Lomba LKTI Nasional Jambore Statistika XVI 2027",
@@ -4479,7 +5227,14 @@
   "ringkasan": "",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-11-10"
+  "mulai": "2026-11-10",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "LOMBA KREATIVITAS LUSTRUM IX FIB UNAND 2027",
@@ -4492,7 +5247,15 @@
   "ringkasan": "LOMBA KREATIVITAS LUSTRUM IX FIB UNAND 2027 Fakultas Ilmu Budaya Universitas Andalas (FIB Unand) mengadakan kompetisi kreativitas dalam rangka Lustrum IX dengan tiga…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-15"
+  "mulai": "2026-12-15",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [
+   "uang",
+   "publikasi"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "LUNATHON 2027",
@@ -4504,7 +5267,15 @@
   "biaya": "Berbayar",
   "ringkasan": "7 hari ngoding, bawa pulang gelar juara nasional? Hackathon LUNATHON 2027 udah buka pendaftaran, Mahasiswa Royal! LUNATHON 2027 adalah hackathon tingkat nasional 100%…",
   "hadiah": "",
-  "tingkat": "nasional"
+  "tingkat": "nasional",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "kampus"
  },
  {
   "judul": "Lomba Ceramah Nasional \"Puasa, Tapi Tak Puasa?\"",
@@ -4516,7 +5287,10 @@
   "biaya": "",
   "ringkasan": "LOMBA CERAMAH NASIONAL PUASA, TAPI TAK PUASA? Tidak makan. Tidak minum. Tapi masih gibah, berbohong, dan menyakiti orang lain. Lalu, apa sebenarnya makna puasa? Saatnya…",
   "hadiah": "",
-  "tingkat": "nasional"
+  "tingkat": "nasional",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": ""
  },
  {
   "judul": "SIONESIA 2027 (Science Olympiad of Indonesia)",
@@ -4529,7 +5303,13 @@
   "ringkasan": "SIONESIA 2027 – BERANI BERKOMPETISI, SIAP MENJADI JUARA! Dengan bangga kami hadirkan SIONESIA 2027 (Science Olympiad of Indonesia), sebuah kompetisi nasional yang…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-11"
+  "mulai": "2026-12-11",
+  "peserta": [],
+  "dapat": [
+   "publikasi",
+   "dana"
+  ],
+  "lembaga": ""
  },
  {
   "judul": "Lomba Film Pendek Internasional IFF 2027",
@@ -4541,7 +5321,13 @@
   "biaya": "Berbayar",
   "ringkasan": "Indonesian Film Festival (IFF) kembali mengadakan Short Film Competition untuk edisi ke-21. Kompetisi perfilman berskala internasional ini mengundang para sineas dari…",
   "hadiah": "",
-  "tingkat": "nasional"
+  "tingkat": "internasional",
+  "peserta": [],
+  "dapat": [
+   "uang",
+   "publikasi"
+  ],
+  "lembaga": "lain"
  },
  {
   "judul": "Nikola Academy Coding Competition (NACC)",
@@ -4562,7 +5348,12 @@
   "ringkasan": "LOMBA BARU TELAH DIBUKA! SIAP JADI BAGIAN DARI GENERASI PEMBAWA PERUBAHAN? Punya ide kreatif, gagasan inovatif, atau solusi untuk masa depan yang lebih baik? Saatnya…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-19"
+  "mulai": "2026-12-19",
+  "peserta": [],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": ""
  },
  {
   "judul": "LITERA COMPETITION 2027",
@@ -4575,6 +5366,12 @@
   "ringkasan": "LITERA COMPETITION 2027 IS COMING! Saatnya tunjukkan kreativitasmu dan jadilah bagian dari generasi muda yang peduli terhadap literasi dan lingkungan! HIMAPSI proudly…",
   "hadiah": "",
   "tingkat": "nasional",
-  "mulai": "2026-12-21"
+  "mulai": "2026-12-21",
+  "peserta": [],
+  "dapat": [
+   "uang",
+   "dana"
+  ],
+  "lembaga": "kampus"
  }
 ]

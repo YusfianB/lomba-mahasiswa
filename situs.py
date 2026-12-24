@@ -5,12 +5,14 @@
 """
 import json
 import sys
+from collections import Counter
 from datetime import date
 from html import escape
 from pathlib import Path
 from urllib.parse import quote, urlsplit
 
 import lomba
+import mawapres
 import saring
 import terjemah
 from bidang import BIDANG, bidang
@@ -57,6 +59,7 @@ def perbarui(data, kandidat, tutup, hari_ini):
                  "tingkat": saring.tingkat(k)}
             if k.get("mulai"):
                 catatan["mulai"] = k["mulai"]
+            catatan |= mawapres.baca(k | catatan, catatan["tingkat"])
         data.append(catatan)
     return data
 
@@ -81,19 +84,29 @@ def ringkasan(i):
     return f"<p{' lang=\"en\"' if terjemah.inggris(asli) else ''}>{escape(asli)}</p>"
 
 
+PESERTA = {"perorangan": "Perorangan", "tim": "Tim"}
+DAPAT = {"uang": "Hadiah uang", "publikasi": "Publikasi atau pameran", "dana": "Pendanaan, beasiswa, atau magang"}
+
+
+def jenis(i):
+    return bidang(i["judul"], " ".join(i.get(k, "") for k in ("ringkasan", "ringkasan_id", "penyelenggara")))
+
+
 def baris(i, hari_ini):
     sisa = (date.fromisoformat(i["deadline"]) - date.fromisoformat(hari_ini)).days
-    luar, biaya = i.get("tingkat") == "internasional", i.get("biaya", "")
-    kelompok = "gratis" if biaya.lower() == "gratis" else "berbayar" if biaya else "lain"
-    kelas = bidang(i["judul"], " ".join(i.get(k, "") for k in ("ringkasan", "ringkasan_id", "penyelenggara")))
-    info = [", ".join(BIDANG[k][0] for k in kelas[:3] if k in BIDANG), "Internasional" if luar else "Nasional", escape(biaya) or "Biaya tidak disebutkan"]
-    if i.get("penyelenggara"):
-        info.append(escape(i["penyelenggara"]))
-    if i.get("hadiah"):
-        info.append("Hadiah: " + escape(i["hadiah"]))
+    tingkat, biaya, kelas = i.get("tingkat") or "nasional", i.get("biaya", ""), jenis(i)
+    peserta, dapat, (rendah, tinggi) = i.get("peserta", []), i.get("dapat", []), mawapres.skor(i)
+    kelompok = "gratis" if biaya.lower() == "gratis" else "berbayar" if biaya else "tidak"
+    fakta = [f"<b>Skor juara 1: {rendah}–{tinggi}</b>", tingkat.capitalize(),
+             " atau ".join(PESERTA[p] for p in peserta).capitalize(), escape(biaya) or "Biaya tidak disebutkan",
+             "Hadiah: " + escape(i["hadiah"]) if i.get("hadiah") else ""]
+    fakta += [DAPAT[d] for d in dapat if not (d == "uang" and i.get("hadiah"))]
+    info = [", ".join(BIDANG[k][0] for k in kelas[:3] if k in BIDANG), escape(i.get("penyelenggara", ""))]
     if i.get("mulai"):
-        info.append(f"Daftar sejak {tanggal_id(i['mulai'])}" if i["mulai"] <= hari_ini else f"Pendaftaran baru dibuka {tanggal_id(i['mulai'])}")
+        info.append(("Daftar sejak " if i["mulai"] <= hari_ini else "Pendaftaran baru dibuka ") + tanggal_id(i["mulai"]))
     catatan = ""
+    if mawapres.perlu_cek(i):
+        catatan += '<p class="cek">Cek pengakuan kampus: lomba ini berbayar dan penyelenggaranya tidak disebutkan.</p>'
     if sisa > 300:
         catatan += '<p class="cek">Tanggal ini akhir seluruh rangkaian. Tahap pendaftaran bisa tutup lebih awal.</p>'
     if i["status"] == "cek":
@@ -104,17 +117,23 @@ def baris(i, hari_ini):
     if sumber in SITUS_INGGRIS:
         aksi += (f'<a href="https://translate.google.com/translate?sl=en&amp;tl=id&amp;u={quote(i["url"], safe="")}"'
                  ' rel="noopener nofollow">Versi bahasa Indonesia</a>')
-    return f"""<li data-deadline="{i['deadline']}" data-mulai="{i.get('mulai', '')}" data-baru="{i['tanggal']}" data-biaya="{kelompok}" data-tingkat="{'internasional' if luar else 'nasional'}" data-bidang="{' '.join(kelas)}">
+    atribut = {"deadline": i["deadline"], "mulai": i.get("mulai", ""), "baru": i["tanggal"], "bidang": " ".join(kelas),
+               "tingkat": tingkat, "biaya": kelompok, "peserta": " ".join(peserta) or "tidak", "dapat": " ".join(dapat) or "tidak",
+               "lembaga": i.get("lembaga") or "tidak", "skor": f"{rendah} {tinggi}"}
+    return f"""<li {' '.join(f'data-{k}="{v}"' for k, v in atribut.items())}>
 <div class="tgl{' dekat' if sisa <= 7 else ''}"><time datetime="{i['deadline']}">{pendek(i['deadline'])}</time><span>{f'tutup {sisa} hari lagi' if sisa else 'tutup hari ini'}</span></div>
 <div class="isi"><h3><a href="{url}" rel="noopener nofollow">{escape(i['judul'])}</a></h3>
-<p class="info">{' · '.join(filter(None, info))}</p>{ringkasan(i)}{catatan}<p class="aksi">{aksi}</p></div></li>"""
+<p class="fakta">{' · '.join(filter(None, fakta))}</p><p class="info">{' · '.join(filter(None, info))}</p>{ringkasan(i)}{catatan}<p class="aksi">{aksi}</p></div></li>"""
 
 
 def halaman(data, hari_ini):
     buka = terbuka(data, hari_ini)
+    # Bidang yang paling banyak lombanya di atas, karena daftar bidang awalnya hanya menampilkan sebagian.
+    banyak = Counter(k for i in buka for k in jenis(i))
+    urut = sorted(BIDANG, key=lambda k: -banyak[k])
     return (DASAR / "templat.html").read_text(encoding="utf-8") \
-        .replace("{{BIDANG}}", "".join(f'<label><input type="radio" name="bidang" value="{k}">{nama}</label>'
-                                       for k, (nama, _) in BIDANG.items())) \
+        .replace("{{BIDANG}}", "".join(f'<label><input type="checkbox" name="bidang" value="{k}">{BIDANG[k][0]}</label>'
+                                       for k in urut)) \
         .replace("{{JUMLAH}}", str(len(buka))).replace("{{HARI_INI}}", hari_ini).replace("{{TANGGAL}}", tanggal_id(hari_ini)) \
         .replace("{{DAFTAR}}", "".join(baris(i, hari_ini) for i in buka))
 

@@ -3,6 +3,7 @@ import unittest
 import indonesia
 import internasional
 import lomba
+import mawapres
 import saring
 import terjemah
 import situs
@@ -39,6 +40,55 @@ class Saring(unittest.TestCase):
     def test_rincian(self):
         i = k("Mahasiswa.")
         self.assertEqual((saring.biaya(i), saring.penyelenggara(i), saring.ringkasan(i)), ("Gratis", "BEM", "Lomba esai."))
+
+
+class Mawapres(unittest.TestCase):
+    def baca(self, isi, tingkat="nasional", **b):
+        return mawapres.baca({"judul": "Lomba X", "url": "https://silomba.com/x", "isi": isi} | b, tingkat)
+
+    def test_peserta(self):
+        for isi, harap in (("Dapat diikuti secara individu maupun tim maksimal 3 orang.", ["perorangan", "tim"]),
+                           ("Lomba bersifat individu, bukan kelompok atau perwakilan instansi.", ["perorangan"]),
+                           ("Take part alone or in a team of 2 to 5 members.", ["perorangan", "tim"]),
+                           ("Keputusan tim juri tidak dapat diganggu gugat.", []), ("Terbuka untuk mahasiswa.", [])):
+            self.assertEqual(self.baca(isi)["peserta"], harap, isi)
+
+    def test_dapat(self):
+        for isi, harap in (("Total hadiah Rp 5.000.000 dan karya dibukukan.", ["uang", "publikasi"]),
+                           ("Biaya pendaftaran Rp 50.000.", []), ("Karya belum pernah dipublikasikan.", []),
+                           ("Subtema: literasi investasi.", []), ("Pemenang memperoleh beasiswa.", ["dana"])):
+            self.assertEqual(self.baca(isi)["dapat"], harap, isi)
+
+    def test_lembaga(self):
+        self.assertEqual(self.baca("Lomba esai.", penyelenggara="BEM Universitas X")["lembaga"], "kampus")
+        self.assertEqual(self.baca("Lomba esai.", penyelenggara="Kementerian Agama")["lembaga"], "lembaga")
+        self.assertEqual(self.baca("Lomba esai.", penyelenggara="PT Maju")["lembaga"], "lain")
+        self.assertEqual(self.baca("Terbuka untuk mahasiswa universitas mana pun.")["lembaga"], "")
+
+    def test_tingkat(self):
+        self.assertEqual(self.baca("Open to students in Southeast Asia.", "internasional")["tingkat"], "regional")
+        self.assertEqual(self.baca("Open to students in Southeast Asia and worldwide.", "internasional")["tingkat"], "internasional")
+        self.assertEqual(self.baca("E-sertifikat juara nasional.", "internasional")["tingkat"], "nasional")
+        self.assertEqual(self.baca("Kompetisi berskala internasional.")["tingkat"], "internasional")
+
+    def test_skor(self):
+        for tingkat, peserta, harap in (("internasional", ["perorangan"], (40, 50)), ("internasional", ["tim"], (30, 40)),
+                                        ("regional", ["perorangan"], (30, 40)), ("nasional", ["tim"], (10, 20)),
+                                        ("nasional", [], (10, 30)), ("nasional", ["perorangan", "tim"], (10, 30))):
+            self.assertEqual(mawapres.skor({"tingkat": tingkat, "peserta": peserta}), harap)
+
+    def test_perlu_cek(self):
+        self.assertTrue(mawapres.perlu_cek({"biaya": "Rp 50.000", "lembaga": ""}))
+        self.assertFalse(mawapres.perlu_cek({"biaya": "Rp 50.000", "lembaga": "kampus"}))
+        self.assertFalse(mawapres.perlu_cek({"biaya": "Gratis", "lembaga": ""}))
+        self.assertFalse(mawapres.perlu_cek({"biaya": "", "lembaga": ""}))
+
+    def test_tersimpan_dan_tampil(self):
+        d = situs.perbarui([], [k("Mahasiswa aktif S1, individu.")], [], "2027-01-01")
+        self.assertEqual((d[0]["peserta"], d[0]["lembaga"]), (["perorangan"], "kampus"))
+        li = situs.baris(d[0], "2027-01-01")
+        self.assertIn('data-skor="20 30"', li)
+        self.assertIn("Skor juara 1: 20–30", li)
 
 
 class Indonesia(unittest.TestCase):
