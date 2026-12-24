@@ -4,6 +4,7 @@
   python situs.py halaman  -> tulis ulang halaman saja dari data.json
 """
 import json
+import shutil
 import sys
 from collections import Counter
 from datetime import date
@@ -156,7 +157,7 @@ def utama(hanya_halaman=False):
         for i in data[sebelum:]:
             if i["status"] != "tutup":
                 print(f"  {i['status']}: {i['judul']} {i.get('alasan', '')}")
-    PUBLIK.mkdir(exist_ok=True)
+    shutil.copytree(DASAR / "aset", PUBLIK, dirs_exist_ok=True)
     (PUBLIK / "index.html").write_text(halaman(data, hari_ini), encoding="utf-8")
 
 

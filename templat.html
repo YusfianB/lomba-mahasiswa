@@ -5,12 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lomba mahasiswa S1 yang masih buka</title>
 <meta name="description" content="Daftar dan kalender lomba untuk mahasiswa S1 yang pendaftarannya masih buka, diperbarui setiap hari dari 10 situs lomba.">
+<link rel="icon" href="ikon.svg" type="image/svg+xml">
+<link rel="icon" href="ikon-180.png" type="image/png" sizes="180x180">
+<link rel="apple-touch-icon" href="ikon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Lomba Mahasiswa">
+<meta property="og:url" content="https://yusfianb.github.io/lomba-mahasiswa/">
+<meta property="og:title" content="Temukan lomba yang pas buat kamu">
+<meta property="og:description" content="Lomba nasional dan internasional untuk mahasiswa S1 yang masih buka, diperbarui setiap pagi.">
+<meta property="og:image" content="https://yusfianb.github.io/lomba-mahasiswa/pratinjau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo piala Lomba Mahasiswa dan tulisan Temukan lomba yang pas buat kamu">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 <style>
-:root{--kertas:#f4f6f5;--muka:#fff;--pilih:#e3eaea;--tinta:#17262b;--redup:#52636a;--garis:#d3dcdc;--tepi:#7b8b90;--dekat:#b3261e;--di-dekat:#fff;--tautan:#0b5568;--medan:#dfeceb;color-scheme:light dark}
-@media (prefers-color-scheme:dark){:root{--kertas:#11191c;--muka:#19252a;--pilih:#26363c;--tinta:#e6eded;--redup:#a3b3b8;--garis:#2c3b41;--tepi:#71858c;--dekat:#ff9d92;--di-dekat:#2b0f0c;--tautan:#8fd0e2;--medan:#22383f}}
+:root{--kertas:#f4f6f5;--muka:#fff;--pilih:#e3eaea;--tinta:#17262b;--redup:#52636a;--garis:#d3dcdc;--tepi:#7b8b90;--dekat:#b3261e;--di-dekat:#fff;--tautan:#0b5568;--medan:#dfeceb;--piala:#0b5568;--emas:#e08e00;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--kertas:#11191c;--muka:#19252a;--pilih:#26363c;--tinta:#e6eded;--redup:#a3b3b8;--garis:#2c3b41;--tepi:#71858c;--dekat:#ff9d92;--di-dekat:#2b0f0c;--tautan:#8fd0e2;--medan:#22383f;--piala:#4aa9bd;--emas:#ffc145}}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 body{margin:0;background:var(--kertas);color:var(--tinta);font:1rem/1.5 "Plus Jakarta Sans","Segoe UI",Roboto,"Noto Sans",system-ui,sans-serif}
@@ -26,8 +40,9 @@ ul{list-style:none}
 /* Pembuka */
 header{background:var(--medan)}
 .nav{display:flex;align-items:center;gap:2rem;min-height:4.5rem}
-.nav strong{margin-right:auto;font-size:1.1rem;font-weight:800;letter-spacing:-.015em}
+.nav strong{display:flex;align-items:center;gap:.65rem;margin-right:auto;font-size:1.2rem;font-weight:800;letter-spacing:-.015em}
 .nav a{display:flex;align-items:center;min-height:2.75rem;color:inherit;font-size:.95rem;font-weight:500;text-decoration:none}
+.logo{flex:none;width:2.25rem;height:2.25rem}
 .nav a:hover{text-decoration:underline}
 .pembuka{display:grid;grid-template-columns:minmax(0,1fr) 33rem;gap:4rem;align-items:center;padding-top:2.25rem}
 .ajakan{padding-bottom:3.25rem}
@@ -182,7 +197,10 @@ footer p+p{margin-top:.6rem}
 @media (max-width:36rem){
 .lebar{padding-inline:1.1rem}
 .tata{margin-top:1.1rem}
-.nav{gap:1.1rem;min-height:3.5rem}
+.nav{gap:.9rem;min-height:3.5rem}
+.nav strong{gap:.5rem;font-size:1rem}
+.nav a{font-size:.9rem}
+.logo{width:1.9rem;height:1.9rem}
 .nav a:first-of-type{display:none}
 .pembuka{gap:1.25rem;padding-top:.6rem}
 .ajakan p{margin-top:.6rem;font-size:1rem;line-height:1.55}
@@ -212,11 +230,12 @@ li,#hari li{grid-template-columns:minmax(0,1fr) auto;padding-block:1rem}
 .simpan{grid-column:2;grid-row:1;min-height:2.75rem}
 .aksi a{padding-block:.55rem}
 }
+@media (max-width:23.5rem){.nav a:last-of-type{display:none}}
 </style>
 </head>
 <body>
 <header>
-<nav class="lebar nav" aria-label="Utama"><strong>Lomba Mahasiswa</strong><a href="#hasil" data-ke="semua">Daftar lomba</a><a href="#lihat-kalender" data-ke="kalender">Kalender</a><a href="#lihat-tersimpan" data-ke="tersimpan">Tersimpan</a></nav>
+<nav class="lebar nav" aria-label="Utama"><strong><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><mask id="potong" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64"><path d="M0 0h64v64H0z" fill="#fff"/><path d="M19.500 0h13v21.500H64v13H19.500z"/></mask><g mask="url(#potong)"><path d="M15 11H6v4c0 8 5 13 13 13M49 11h9v4c0 8-5 13-13 13" fill="none" stroke="var(--piala)" stroke-width="5"/><path d="M14 4h36v21a18 18 0 0 1-15 17.700V50h9a2 2 0 0 1 2 2v7H18v-7a2 2 0 0 1 2-2h9v-7.300A18 18 0 0 1 14 25z" fill="var(--piala)"/></g><path d="M22.500 4h7v20.500H54v7H22.500z" fill="var(--emas)"/></svg>Lomba Mahasiswa</strong><a href="#hasil" data-ke="semua">Daftar lomba</a><a href="#lihat-kalender" data-ke="kalender">Kalender</a><a href="#lihat-tersimpan" data-ke="tersimpan">Tersimpan</a></nav>
 <div class="lebar pembuka">
 <div class="ajakan"><h1>Temukan lomba yang pas buat kamu</h1>
 <p><span class="total">{{JUMLAH}}</span> lomba mahasiswa S1 yang masih buka, nasional dan internasional, dikumpulkan dari 10 situs setiap pagi.</p>
