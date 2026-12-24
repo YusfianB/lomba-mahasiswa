@@ -101,7 +101,7 @@ def umpan(url, halaman):
             ambil = lambda tag: [re.sub(r"<!\[CDATA\[|\]\]>", "", x).strip()
                                  for x in re.findall(rf"(?s)<{tag}>(.*?)</{tag}>", blok)]
             yield (html.unescape(ambil("title")[0]), html.unescape(ambil("link")[0]),
-                   [html.unescape(k) for k in ambil("category")], "".join(ambil("content:encoded")))
+                   [html.unescape(k) for k in ambil("category")], "".join(ambil("content:encoded") or ambil("description")))
 
 
 def contestwatchers():
@@ -123,39 +123,34 @@ def contestwatchers():
     return hasil
 
 
-# --- opportunitydesk.org: kategori memuat wilayah, syarat ada di halaman rincian ---
+# --- opportunitydesk.org: halaman rincian menolak server GitHub, jadi hanya umpan RSS yang dibaca ---
 
 WILAYAH = {"Africa", "Asia", "America", "Europe", "Australia and Oceania"}
 
 
 def opportunitydesk():
-    return [{"judul": re.sub(r"\s*\([^()]*(?:prize|win|\$)[^()]*\)$", "", judul, flags=re.I), "url": url, "kategori": kategori}
-            for judul, url, kategori, _ in umpan("https://opportunitydesk.org/category/contests/feed/", 4)]
-
-
-def rinci_opportunitydesk(item):
-    mentah = unduh(item["url"])
-    isi = teks(mentah)
-    isi = isi[max(isi.find("Mins Read"), 0):].split("Previous Article")[0]
-    wilayah = WILAYAH & set(item.pop("kategori", []))
-    m = re.search(r"Deadline:? (.{0,20}?\w+ \d{1,2}, \d{4})", isi)
-    syarat = isi[isi.find("Eligibility"):][:900].lower() if "Eligibility" in isi else ""
-    pembuka = re.search(r"Applications are open for .*?\d{4} ?\. (.*?)(?: Eligibility |$)", isi)
-    item |= {"deadline": baca_tanggal(m[1]) if m else None, "isi": isi[:3500], "tingkat": "internasional",
-             "penyelenggara": "", "ringkasan": potong(pembuka[1].strip()) if pembuka else "", "biaya": biaya(isi)}
-    alasan = gugur(item["judul"], isi, item["biaya"] == "Gratis")
-    if wilayah and "Asia" not in wilayah:
-        item["status"], item["alasan"] = "tolak", "wilayah tidak mencakup Indonesia"
-    elif re.search(SEKOLAH, (item["judul"] + " " + syarat).lower()) and not re.search(PERGURUAN, syarat):
-        item["status"], item["alasan"] = "tolak", "khusus pelajar"
-    elif alasan:
-        item["status"], item["alasan"] = "tolak", alasan
-    else:
-        item["status"] = "cocok" if re.search(SEMUA + r"|open globally|any person|college or university", syarat) else "cek"
-    return item
+    hasil = []
+    for judul, url, kategori, mentah in umpan("https://opportunitydesk.org/category/contests/feed/", 4):
+        isi = teks(mentah)
+        m = re.search(r"Deadline:? (.{0,20}?\w+ \d{1,2}, \d{4})", isi)
+        pembuka = re.search(r"(?:Applications|Entries|Nominations) are open for .*?\d{4} ?\. (.*)", isi)
+        i = {"judul": re.sub(r"\s*\([^()]*(?:prize|win|\$)[^()]*\)$", "", judul, flags=re.I), "url": url,
+             "deadline": baca_tanggal(m[1]) if m else None, "isi": isi[:3500], "tingkat": "internasional",
+             "penyelenggara": "", "biaya": biaya(isi),
+             "ringkasan": potong(re.sub(r"\s*\[(?:…|\.\.\.)\]$", "…", pembuka[1])) if pembuka else ""}
+        wilayah = WILAYAH & set(kategori)
+        # Syarat peserta tidak ada di umpan, jadi yang tersisa selalu ditandai "cek".
+        alasan = gugur(judul, isi, True)
+        if wilayah and "Asia" not in wilayah:
+            alasan = "wilayah tidak mencakup Indonesia"
+        elif re.search(SEKOLAH, (judul + " " + isi).lower()) and not re.search(PERGURUAN, isi.lower()):
+            alasan = "khusus pelajar"
+        i["status"], i["alasan"] = ("tolak", alasan) if alasan else ("cek", "syarat tidak ada di umpan")
+        hasil.append(i)
+    return hasil
 
 
 SUMBER = {"studentcompetitions": studentcompetitions, "contestwatchers": contestwatchers,
           "opportunitydesk": opportunitydesk}
-RINCI = {"studentcompetitions.com": rinci_studentcompetitions, "opportunitydesk.org": rinci_opportunitydesk}
+RINCI = {"studentcompetitions.com": rinci_studentcompetitions}
 HOST = ("studentcompetitions.com", "contestwatchers.com", "opportunitydesk.org")
