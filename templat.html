@@ -16,7 +16,8 @@ h1{font-size:clamp(1.75rem,5vw,2.6rem);line-height:1.12;letter-spacing:-.02em;ma
 header p{margin:0;color:var(--redup);max-width:60ch}
 form[hidden]{display:none}
 form{display:grid;grid-template-columns:7rem 1fr;gap:.9rem 1rem;align-items:center;padding-block:1.25rem;border-block:1px solid var(--garis)}
-fieldset{display:contents}
+fieldset,#lanjut{display:contents}
+#lagi{display:none}
 legend,.nama{float:left;padding:0;font-weight:600}
 .pilihan{display:flex;flex-wrap:wrap;gap:.5rem}
 .pilihan label,button{display:inline-flex;align-items:center;min-height:2.75rem;padding:.35rem .85rem;font:inherit;color:var(--tinta);background:var(--muka);border:1px solid #7b8b90;border-radius:6px;cursor:pointer}
@@ -24,9 +25,8 @@ legend,.nama{float:left;padding:0;font-weight:600}
 .pilihan label:hover,button:hover{border-color:var(--tinta)}
 .pilihan label:has(:checked),button[aria-pressed=true]{background:var(--tinta);border-color:var(--tinta);color:var(--kertas)}
 .pilihan label:has(:focus-visible){outline:3px solid var(--tautan);outline-offset:2px}
-.pilihan b{font-weight:400;margin-left:.4rem;opacity:.8}
-.cari{display:grid;gap:.5rem}
-.hasil{position:sticky;top:0;z-index:1;background:var(--kertas);display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1rem;min-height:3.25rem;border-bottom:1px solid var(--garis)}
+.pilihan b,#tersimpan b{font-weight:400;margin-left:.4rem;opacity:.8}
+.hasil{position:sticky;top:0;z-index:1;background:var(--kertas);display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1rem;min-height:3.25rem;padding-block:.4rem;border-bottom:1px solid var(--garis)}
 .hasil p{margin:0}
 .hasil button{min-height:2.25rem;padding-block:.15rem}
 [hidden]{display:none!important}
@@ -46,9 +46,12 @@ a{color:var(--tautan);text-underline-offset:.18em}
 .info{font-size:.925rem;color:var(--redup)}
 .cek{font-size:.925rem;font-weight:600}
 .aksi{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;font-weight:600}
+.alat{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+.alat button,.alat a{display:inline-flex;align-items:center;min-height:2.25rem;padding:.1rem .7rem;font-size:.925rem;color:var(--tinta);background:var(--muka);border:1px solid var(--garis);border-radius:6px;text-decoration:none}
+.alat a:hover{border-color:var(--tinta)}
 .kosong{color:var(--redup)}
 footer{padding-block:2.5rem;color:var(--redup);font-size:.925rem}
-@media (max-width:36rem){header{padding-top:1.75rem}li{grid-template-columns:1fr;gap:.35rem}.tutup{display:flex;gap:.6rem;align-items:baseline}form{grid-template-columns:1fr;gap:.4rem}.pilihan,.cari{margin-bottom:.6rem}.aksi a{padding-block:.35rem}}
+@media (max-width:36rem){header{padding-top:1.75rem}li{grid-template-columns:1fr;gap:.35rem}.tutup{display:flex;gap:.6rem;align-items:baseline}form{grid-template-columns:1fr;gap:.4rem}.pilihan,#cari{margin-bottom:.6rem}#lagi{display:flex;justify-content:center}#lanjut{display:none}#lagi[aria-expanded=true]+#lanjut{display:grid;gap:.4rem;margin-top:.6rem}.alat button,.alat a{min-height:2.75rem}.aksi a{padding-block:.35rem}}
 </style>
 </head>
 <body>
@@ -59,19 +62,25 @@ footer{padding-block:2.5rem;color:var(--redup);font-size:.925rem}
 <main>
 <form role="search" id="saring" hidden>
 <label class="nama" for="cari">Cari</label>
-<div class="cari"><input type="search" id="cari" placeholder="Ketik judul, bidang, atau penyelenggara" autocomplete="off">
-<div class="pilihan" role="group" aria-label="Contoh pencarian"><button type="button" data-kata="esai">Esai</button><button type="button" data-kata="desain">Desain</button><button type="button" data-kata="bisnis">Bisnis</button><button type="button" data-kata="hackathon">Hackathon</button><button type="button" data-kata="foto">Foto</button><button type="button" data-kata="video">Video</button></div></div>
+<input type="search" id="cari" placeholder="Ketik judul atau penyelenggara" autocomplete="off">
+<fieldset><legend>Bidang</legend><div class="pilihan"><label><input type="radio" name="bidang" value="" checked>Semua</label>{{BIDANG}}<label><input type="radio" name="bidang" value="lain">Lainnya</label></div></fieldset>
+<button type="button" id="lagi" aria-expanded="false" aria-controls="lanjut">Tenggat, cakupan, biaya, bahasa</button>
+<div id="lanjut">
+<fieldset><legend>Tenggat</legend><div class="pilihan"><label><input type="radio" name="tenggat" value="" checked>Semua</label><label><input type="radio" name="tenggat" value="7">7 hari ke depan</label><label><input type="radio" name="tenggat" value="30">30 hari ke depan</label></div></fieldset>
 <fieldset><legend>Cakupan</legend><div class="pilihan"><label><input type="radio" name="tingkat" value="" checked>Semua</label><label><input type="radio" name="tingkat" value="nasional">Nasional</label><label><input type="radio" name="tingkat" value="internasional">Internasional</label></div></fieldset>
 <fieldset><legend>Biaya</legend><div class="pilihan"><label><input type="radio" name="biaya" value="" checked>Semua</label><label><input type="radio" name="biaya" value="gratis">Gratis</label><label><input type="radio" name="biaya" value="berbayar">Berbayar</label><label><input type="radio" name="biaya" value="lain">Tidak disebutkan</label></div></fieldset>
 <fieldset><legend>Bahasa</legend><div class="pilihan"><label><input type="radio" name="bahasa" value="id" checked>Indonesia</label><label><input type="radio" name="bahasa" value="asli">Teks asli</label></div></fieldset>
+</div>
 </form>
-<div class="hasil"><p role="status"><strong id="jumlah">{{JUMLAH}} lomba</strong>, deadline terdekat di atas. Diperbarui {{TANGGAL}}.</p><button type="button" id="hapus" hidden>Hapus saringan</button></div>
+<div class="hasil"><p role="status"><strong id="jumlah">{{JUMLAH}} lomba</strong>, deadline terdekat di atas. Diperbarui {{TANGGAL}}.</p><button type="button" id="tersimpan" aria-pressed="false" hidden>Tersimpan <b>0</b></button><button type="button" id="hapus" hidden>Hapus saringan</button></div>
 <p id="nihil" class="kosong" hidden>Tidak ada lomba yang cocok. Coba kata lain, atau tekan "Hapus saringan".</p>
+<p id="belum" class="kosong" hidden>Belum ada lomba yang disimpan. Tekan "Simpan" di bawah lomba yang kamu incar.</p>
 <section data-dibuat="{{HARI_INI}}"><h2 id="baru">Baru hari ini</h2>{{BARU}}</section>
 <section><h2>Masih buka</h2>{{LAMA}}</section>
 </main>
 <footer>
 <p>Data dikumpulkan otomatis dari <a href="https://luarkampus.id/events">Luarkampus</a>, <a href="https://www.infolomba.id/">Info Lomba</a>, <a href="https://lombahub.com/">LombaHub</a>, <a href="https://www.kabarlomba.com/">KabarLomba</a>, <a href="https://silomba.id/">Silomba</a>, <a href="https://lombakita.com/competitions">Lombakita</a>, <a href="https://studentcompetitions.com/competitions">StudentCompetitions</a>, <a href="https://www.contestwatchers.com/">Contest Watchers</a>, <a href="https://www.drivendata.org/competitions/">DrivenData</a>, dan <a href="https://opportunitydesk.org/category/contests/">Opportunity Desk</a>. Deadline, biaya, dan syarat bisa berubah atau salah terbaca, jadi pastikan di halaman penyelenggara sebelum mendaftar.</p>
+<p>Lomba yang kamu simpan hanya tercatat di peramban ini, jadi tidak ikut pindah ke perangkat lain.</p>
 <p>Ringkasan lomba internasional diterjemahkan otomatis oleh <a href="https://mymemory.translated.net/">MyMemory</a>, jadi susunan katanya bisa kurang pas.</p>
 </footer>
 <script>
@@ -85,28 +94,51 @@ const hidup=semua.filter(li=>{
   li.querySelector(".tutup").classList.toggle("dekat",sisa<=7);
   return true});
 if(document.querySelector("[data-dibuat]").dataset.dibuat!==kini)$("baru").textContent="Baru pada pembaruan terakhir";
-const f=$("saring"), kata=()=>$("cari").value.toLowerCase().split(/\s+/).filter(Boolean);
-const cocok=(li,k,b,g)=>k.every(x=>li.textContent.toLowerCase().includes(x))&&(!b||li.dataset.biaya===b)&&(!g||li.dataset.tingkat===g);
+const f=$("saring"), GRUP=["bidang","tenggat","tingkat","biaya"], radio=f.querySelectorAll(GRUP.map(x=>`[name=${x}]`));
+const sisa=li=>Math.round((Date.parse(li.dataset.deadline)-Date.parse(kini))/864e5), alamat=li=>li.querySelector("h3 a").href;
+// Peramban dalam mode privat bisa menolak penyimpanan; tombol tetap berfungsi selama halaman terbuka.
+let simpanan=new Set();
+try{simpanan=new Set(JSON.parse(localStorage.getItem("lomba-tersimpan")||"[]"))}catch{}
+const cocok=(li,k,p)=>k.every(x=>li.dataset.teks.includes(x))&&(!p.bidang||li.dataset.bidang.split(" ").includes(p.bidang))
+  &&(!p.tenggat||sisa(li)<=+p.tenggat)&&(!p.tingkat||li.dataset.tingkat===p.tingkat)&&(!p.biaya||li.dataset.biaya===p.biaya);
 // Angka di tiap pilihan: jumlah lomba yang akan tampil bila pilihan itu ditekan.
-for(const r of f.querySelectorAll("[name=tingkat],[name=biaya]"))r.parentNode.append(document.createElement("b"));
+for(const r of radio)r.parentNode.append(document.createElement("b"));
+function tandai(li){const ada=simpanan.has(alamat(li)),t=li.querySelector(".simpan");t.textContent=ada?"Tersimpan":"Simpan";t.setAttribute("aria-pressed",ada)}
+for(const li of hidup){
+  li.dataset.teks=li.textContent.toLowerCase();
+  const judul=li.querySelector("h3").textContent,tutup=li.querySelector("time").textContent,url=alamat(li),d=li.dataset.deadline.replaceAll("-","");
+  const besok=new Date(Date.parse(li.dataset.deadline)+864e5).toISOString().slice(0,10).replaceAll("-","");
+  const alat=document.createElement("div");alat.className="alat";
+  const simpan=document.createElement("button");simpan.type="button";simpan.className="simpan";
+  const tautan=(teks,dasar,isi)=>{const a=document.createElement("a");a.textContent=teks;a.href=dasar+new URLSearchParams(isi).toString().replaceAll("+","%20");a.target="_blank";a.rel="noopener";return a};
+  alat.append(simpan,
+    tautan("Ke Google Kalender","https://calendar.google.com/calendar/render?",{action:"TEMPLATE",text:"Tenggat: "+judul,dates:d+"/"+besok,details:url}),
+    tautan("Ke WhatsApp","https://wa.me/?",{text:judul+"\nTutup "+tutup+"\n"+url}));
+  li.querySelector(".isi").append(alat);tandai(li)}
 function terapkan(){
-  const k=kata(),b=f.biaya.value,g=f.tingkat.value,aktif=k.length||b||g;let n=0;
-  for(const li of hidup){li.hidden=!cocok(li,k,b,g);n+=!li.hidden}
-  for(const r of f.querySelectorAll("[name=tingkat],[name=biaya]"))
-    r.parentNode.lastChild.textContent=hidup.filter(li=>r.name==="biaya"?cocok(li,k,r.value,g):cocok(li,k,b,r.value)).length;
-  for(const t of f.querySelectorAll("[data-kata]"))t.setAttribute("aria-pressed",k.join(" ")===t.dataset.kata);
+  const k=$("cari").value.toLowerCase().split(/\s+/).filter(Boolean),p=Object.fromEntries(GRUP.map(x=>[x,f[x].value]));
+  const hanya=$("tersimpan").getAttribute("aria-pressed")==="true",daftar=hanya?hidup.filter(li=>simpanan.has(alamat(li))):hidup;
+  const saring=k.length||Object.values(p).some(Boolean),aktif=saring||hanya;let n=0;
+  for(const li of hidup)li.hidden=true;
+  for(const li of daftar){li.hidden=!cocok(li,k,p);n+=!li.hidden}
+  for(const r of radio)r.parentNode.lastChild.textContent=daftar.filter(li=>cocok(li,k,{...p,[r.name]:r.value})).length;
   for(const s of document.querySelectorAll("section"))s.hidden=!!aktif&&!s.querySelector("li:not([hidden])");
   const asli=f.bahasa.value==="asli";
-  for(const p of document.querySelectorAll(".id"))p.hidden=asli;
-  for(const p of document.querySelectorAll(".asli"))p.hidden=!asli;
+  for(const x of document.querySelectorAll(".id"))x.hidden=asli;
+  for(const x of document.querySelectorAll(".asli"))x.hidden=!asli;
+  $("tersimpan").lastElementChild.textContent=hidup.filter(li=>simpanan.has(alamat(li))).length;
   $("jumlah").textContent=aktif?n+" dari "+hidup.length+" lomba":n+" lomba";
-  $("hapus").hidden=!aktif;$("nihil").hidden=!aktif||n>0}
-f.hidden=false;
+  $("hapus").hidden=!aktif;$("belum").hidden=!(hanya&&!daftar.length);$("nihil").hidden=!aktif||n>0||!$("belum").hidden}
+f.hidden=$("tersimpan").hidden=false;
 f.addEventListener("input",terapkan);
 f.addEventListener("submit",e=>e.preventDefault());
-f.addEventListener("click",e=>{const t=e.target.closest("[data-kata]");
-  if(t){$("cari").value=t.getAttribute("aria-pressed")==="true"?"":t.dataset.kata;terapkan()}});
-$("hapus").addEventListener("click",()=>{$("cari").value="";for(const r of f.querySelectorAll("[name=tingkat][value=''],[name=biaya][value='']"))r.checked=true;terapkan();$("cari").focus()});
+$("lagi").addEventListener("click",e=>e.target.setAttribute("aria-expanded",e.target.getAttribute("aria-expanded")!=="true"));
+$("tersimpan").addEventListener("click",e=>{const t=e.currentTarget;t.setAttribute("aria-pressed",t.getAttribute("aria-pressed")!=="true");terapkan()});
+$("hapus").addEventListener("click",()=>{$("cari").value="";for(const r of radio)r.checked=!r.value;$("tersimpan").setAttribute("aria-pressed","false");terapkan();$("cari").focus()});
+document.querySelector("main").addEventListener("click",e=>{const t=e.target.closest(".simpan");if(!t)return;
+  const li=t.closest("li"),u=alamat(li);simpanan.has(u)?simpanan.delete(u):simpanan.add(u);
+  try{localStorage.setItem("lomba-tersimpan",JSON.stringify([...simpanan]))}catch{}
+  tandai(li);terapkan()});
 terapkan();
 </script>
 </body>

@@ -13,6 +13,7 @@ from urllib.parse import quote, urlsplit
 import lomba
 import saring
 import terjemah
+from bidang import BIDANG, bidang
 
 DASAR = Path(__file__).resolve().parent
 DATA = DASAR / "data.json"
@@ -89,12 +90,13 @@ def baris(i, hari_ini):
     if i["status"] == "cek":
         catatan += '<p class="cek">Cek syarat: keterangan peserta di sumber tidak jelas atau bertentangan.</p>'
     url = escape(i["url"])
+    kelas = " ".join(bidang(i["judul"], " ".join(i.get(k, "") for k in ("ringkasan", "ringkasan_id", "penyelenggara"))))
     sumber = SUMBER.get(urlsplit(i["url"]).netloc.removeprefix("www."), "DrivenData")
     aksi = f'<a href="{url}" rel="noopener nofollow">Lihat syarat dan daftar di {sumber}</a>'
     if sumber in SITUS_INGGRIS:
         aksi += (f'<a href="https://translate.google.com/translate?sl=en&amp;tl=id&amp;u={quote(i["url"], safe="")}"'
                  ' rel="noopener nofollow">Buka versi bahasa Indonesia</a>')
-    return f"""<li data-deadline="{i['deadline']}" data-biaya="{kelompok}" data-tingkat="{'internasional' if luar else 'nasional'}">
+    return f"""<li data-deadline="{i['deadline']}" data-biaya="{kelompok}" data-tingkat="{'internasional' if luar else 'nasional'}" data-bidang="{kelas}">
 <div class="tutup{' dekat' if sisa <= 7 else ''}"><strong>{hitung}</strong><time datetime="{i['deadline']}">{tanggal_id(i['deadline'])}</time></div>
 <div class="isi"><h3><a href="{url}" rel="noopener nofollow">{escape(i['judul'])}</a></h3>
 <p class="info">{'<span> · </span>'.join(info)}</p>{ringkasan(i)}{catatan}<p class="aksi">{aksi}</p></div></li>"""
@@ -107,6 +109,8 @@ def halaman(data, hari_ini):
     daftar = lambda isi, kosong: (f"<ul>{''.join(baris(i, hari_ini) for i in isi)}</ul>" if isi
                                   else f'<p class="kosong">{kosong}</p>')
     return (DASAR / "templat.html").read_text(encoding="utf-8") \
+        .replace("{{BIDANG}}", "".join(f'<label><input type="radio" name="bidang" value="{k}">{nama}</label>'
+                                       for k, (nama, _) in BIDANG.items())) \
         .replace("{{JUMLAH}}", str(len(buka))) \
         .replace("{{HARI_INI}}", hari_ini).replace("{{TANGGAL}}", tanggal_id(hari_ini)) \
         .replace("{{BARU}}", daftar(baru, "Belum ada lomba baru hari ini. Pencarian berikutnya besok pagi.")) \

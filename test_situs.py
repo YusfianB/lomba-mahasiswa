@@ -102,6 +102,15 @@ class Terjemah(unittest.TestCase):
         self.assertIn("&lt;b&gt;terjemahan", situs.ringkasan(daftar[0]))
 
 
+class Bidang(unittest.TestCase):
+    def test_bidang(self):
+        from bidang import bidang
+        self.assertEqual(bidang("National Business Plan & Essay Competition"), ["tulis", "bisnis"])
+        self.assertEqual(bidang("QuillCTF January 2027"), ["teknologi"])
+        self.assertEqual(bidang("LUNATHON 2027", "7 hari ngoding"), ["teknologi"])
+        self.assertEqual(bidang("Lomba Ceramah Nasional"), ["lain"])
+
+
 class Internasional(unittest.TestCase):
     def test_gugur(self):
         g = internasional.gugur
