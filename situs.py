@@ -55,8 +55,15 @@ def perbarui(data, kandidat, tutup, hari_ini):
             catatan |= {x: k.get(x, "") for x in ("penyelenggara", "biaya", "ringkasan", "hadiah", "tingkat")} if siap else \
                 {"penyelenggara": saring.penyelenggara(k), "biaya": saring.biaya(k), "ringkasan": saring.ringkasan(k),
                  "tingkat": saring.tingkat(k)}
+            if k.get("mulai"):
+                catatan["mulai"] = k["mulai"]
         data.append(catatan)
     return data
+
+
+def pendek(iso):
+    d = date.fromisoformat(iso)
+    return f"{d.day} {BULAN[d.month - 1][:3]}"
 
 
 def terbuka(data, hari_ini):
@@ -76,7 +83,6 @@ def ringkasan(i):
 
 def baris(i, hari_ini):
     sisa = (date.fromisoformat(i["deadline"]) - date.fromisoformat(hari_ini)).days
-    hitung = "Tutup hari ini" if sisa == 0 else f"Tutup {sisa} hari lagi"
     luar, biaya = i.get("tingkat") == "internasional", i.get("biaya", "")
     kelompok = "gratis" if biaya.lower() == "gratis" else "berbayar" if biaya else "lain"
     info = ["Internasional" if luar else "Nasional", escape(biaya) or "Biaya tidak disebutkan"]
@@ -84,6 +90,8 @@ def baris(i, hari_ini):
         info.append(escape(i["penyelenggara"]))
     if i.get("hadiah"):
         info.append("Hadiah: " + escape(i["hadiah"]))
+    if i.get("mulai"):
+        info.append(f"Daftar sejak {tanggal_id(i['mulai'])}" if i["mulai"] <= hari_ini else f"Pendaftaran baru dibuka {tanggal_id(i['mulai'])}")
     catatan = ""
     if sisa > 300:
         catatan += '<p class="cek">Tanggal ini akhir seluruh rangkaian. Tahap pendaftaran bisa tutup lebih awal.</p>'
@@ -92,29 +100,23 @@ def baris(i, hari_ini):
     url = escape(i["url"])
     kelas = " ".join(bidang(i["judul"], " ".join(i.get(k, "") for k in ("ringkasan", "ringkasan_id", "penyelenggara"))))
     sumber = SUMBER.get(urlsplit(i["url"]).netloc.removeprefix("www."), "DrivenData")
-    aksi = f'<a href="{url}" rel="noopener nofollow">Lihat syarat dan daftar di {sumber}</a>'
+    aksi = f'<a href="{url}" rel="noopener nofollow">Syarat dan pendaftaran di {sumber}</a>'
     if sumber in SITUS_INGGRIS:
         aksi += (f'<a href="https://translate.google.com/translate?sl=en&amp;tl=id&amp;u={quote(i["url"], safe="")}"'
-                 ' rel="noopener nofollow">Buka versi bahasa Indonesia</a>')
-    return f"""<li data-deadline="{i['deadline']}" data-biaya="{kelompok}" data-tingkat="{'internasional' if luar else 'nasional'}" data-bidang="{kelas}">
-<div class="tutup{' dekat' if sisa <= 7 else ''}"><strong>{hitung}</strong><time datetime="{i['deadline']}">{tanggal_id(i['deadline'])}</time></div>
+                 ' rel="noopener nofollow">Versi bahasa Indonesia</a>')
+    return f"""<li data-deadline="{i['deadline']}" data-mulai="{i.get('mulai', '')}" data-baru="{i['tanggal']}" data-biaya="{kelompok}" data-tingkat="{'internasional' if luar else 'nasional'}" data-bidang="{kelas}">
+<div class="tgl{' dekat' if sisa <= 7 else ''}"><time datetime="{i['deadline']}">{pendek(i['deadline'])}</time><span>{f'tutup {sisa} hari lagi' if sisa else 'tutup hari ini'}</span></div>
 <div class="isi"><h3><a href="{url}" rel="noopener nofollow">{escape(i['judul'])}</a></h3>
-<p class="info">{'<span> · </span>'.join(info)}</p>{ringkasan(i)}{catatan}<p class="aksi">{aksi}</p></div></li>"""
+<p class="info">{' · '.join(info)}</p>{ringkasan(i)}{catatan}<p class="aksi">{aksi}</p></div></li>"""
 
 
 def halaman(data, hari_ini):
     buka = terbuka(data, hari_ini)
-    baru = [i for i in buka if i["tanggal"] == hari_ini]
-    lama = [i for i in buka if i["tanggal"] != hari_ini]
-    daftar = lambda isi, kosong: (f"<ul>{''.join(baris(i, hari_ini) for i in isi)}</ul>" if isi
-                                  else f'<p class="kosong">{kosong}</p>')
     return (DASAR / "templat.html").read_text(encoding="utf-8") \
         .replace("{{BIDANG}}", "".join(f'<label><input type="radio" name="bidang" value="{k}">{nama}</label>'
                                        for k, (nama, _) in BIDANG.items())) \
-        .replace("{{JUMLAH}}", str(len(buka))) \
         .replace("{{HARI_INI}}", hari_ini).replace("{{TANGGAL}}", tanggal_id(hari_ini)) \
-        .replace("{{BARU}}", daftar(baru, "Belum ada lomba baru hari ini. Pencarian berikutnya besok pagi.")) \
-        .replace("{{LAMA}}", daftar(lama, "Belum ada lomba dari hari sebelumnya. Lomba baru hari ini pindah ke sini besok."))
+        .replace("{{DAFTAR}}", "".join(baris(i, hari_ini) for i in buka))
 
 
 def utama(hanya_halaman=False):

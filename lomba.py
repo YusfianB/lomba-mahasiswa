@@ -50,6 +50,32 @@ def baca_tanggal(s):
     return hasil[-1].isoformat() if hasil else None
 
 
+def baca_mulai(isi, deadline):
+    """Tanggal mulai pendaftaran paling awal yang tertulis di isi, atau None. Tanggal tulisan diterbitkan tidak dianggap mulai."""
+    if not deadline:
+        return None
+    akhir, hasil = date.fromisoformat(deadline), []
+    tahap = r"(?:pendaftaran|registrasi|regist\w*|periode(?: lomba| pendaftaran)?|gelombang \w+|batch \w+|early ?bird|dibuka|mulai|sejak)"
+    tgl = r"(\d{1,2})(?: ([a-z]{3,9}))?(?: (20\d\d))?"
+    rentang = rf"(?i)\b{tahap}\b[^.!?\d]{{0,30}}(?:\d\s*[:(]\s*)?{tgl}\s*(?:[-–—]|s/d|sampai|hingga)\s*(?:dengan )?\d{{1,2}} ([a-z]{{3,9}})(?: (20\d\d))?"
+    tunggal = r"(?i)\b(?:buka pendaftaran|pendaftaran (?:\w+ )?dibuka|dibuka|registration opens?)\b(?: pada| mulai| sejak| tanggal| \w+day,)*\s*:?\s*(\d{1,2}) ([a-z]{3,9}) (20\d\d)"
+    calon = [(m[1], m[2] or m[4], m[3] or m[5]) for m in re.finditer(rentang, isi)]
+    calon += [(m[1], m[2], m[3]) for m in re.finditer(tunggal, isi)]
+    for h, b, t in calon:
+        b = BULAN.get(b[:3].lower())
+        if not b:
+            continue
+        try:
+            d = date(int(t or akhir.year), b, int(h))
+            if d > akhir:  # "28 Des - 17 Jan 2027": tahun hanya ditulis di ujung
+                d = d.replace(year=d.year - 1)
+        except ValueError:
+            continue
+        if timedelta(0) <= akhir - d <= timedelta(days=300):
+            hasil.append(d)
+    return min(hasil).isoformat() if hasil else None
+
+
 def kunci_url(url):
     return re.sub(r"^https?://(www\.)?", "", url.split("#")[0].split("?utm")[0]).rstrip("/").lower()
 
@@ -181,6 +207,8 @@ def lengkapi(item):
     if "infolomba.id" in item["url"]:
         awal = max(isi.find("dilihat " + item["judul"]), 0)
     item["isi"] = isi[awal:].split("Rekomendasi Kelas Kelas")[0][:3500]
+    m = re.search(r"Buka Pendaftaran\s*:?\s*(\d{1,2} \w+ \d{4})", isi)
+    item["mulai"] = baca_mulai("Buka pendaftaran: " + m[1] if m else item["isi"], item["deadline"])
     return item
 
 

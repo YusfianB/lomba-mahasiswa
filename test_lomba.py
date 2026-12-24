@@ -61,5 +61,21 @@ class Tes(unittest.TestCase):
             lomba.muat_riwayat()
 
 
+class Mulai(unittest.TestCase):
+    def test_baca_mulai(self):
+        m = lomba.baca_mulai
+        self.assertEqual(m("Pendaftaran: 21 Desember 2026 – 16 Februari 2027", "2027-02-16"), "2026-12-21")
+        self.assertEqual(m("Batch 1: 7 Des - 27 Des 2026. Batch 2: 28 Des - 17 Jan 2027", "2027-01-17"), "2026-12-07")
+        self.assertEqual(m("Periode pendaftaran dibuka mulai 18 hingga 28 Desember 2026", "2026-12-28"), "2026-12-18")
+        self.assertEqual(m("Pendaftaran dibuka 10 Des 2026 Hari ini", "2027-01-04"), "2026-12-10")
+        self.assertEqual(m("Early Bird: 28 Des - 5 Jan 2027", "2027-01-05"), "2026-12-28")
+
+    def test_tanpa_tanggal_mulai(self):
+        m = lomba.baca_mulai
+        self.assertIsNone(m("Pendaftaran dibuka hingga 31 Januari 2027", "2027-01-31"))
+        self.assertIsNone(m("Pengumuman 1 Januari 2027. Diterbitkan 3 Desember 2026", "2027-01-31"))
+        self.assertIsNone(m("Pendaftaran: 1 - 5 Januari 2027", None))
+
+
 if __name__ == "__main__":
     unittest.main()

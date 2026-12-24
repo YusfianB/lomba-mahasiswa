@@ -9,7 +9,7 @@ import unicodedata
 from datetime import date, datetime, timedelta
 
 import lomba
-from lomba import baca_tanggal, unduh
+from lomba import baca_mulai, baca_tanggal, unduh
 
 SASARAN = r"(?:Pelajar|Siswa|Mahasiswa|Umum|Pemuda|Santri|SD|SMP|SMA|SMK|MA|Sederajat)"
 TANGGAL = r"((?:\d{1,2}(?: [a-z]+)?(?: 20\d\d)?\s*(?:[-–—]|s/d|sampai|hingga)\s*)?\d{1,2} [a-z]+ 20\d\d)"
@@ -73,6 +73,7 @@ def kabarlomba():
         uraian = isi.split(lengkap, 1)[-1] if lengkap in isi else ""
         uraian = re.sub(r"^\s*Halo,? (?:Sobat KabarLomba|para pencari info lomba) ?[!,]\s*", "", uraian)
         hasil.append({"judul": judul, "url": url, "deadline": baca_tanggal(m[1]), "isi": isi[:3500],
+                      "mulai": baca_mulai(isi, baca_tanggal(m[1])),
                       "tingkat": "internasional" if "Lomba Internasional" in label else "nasional",
                       "penyelenggara": "", "biaya": "Gratis" if re.search(r"\bGratis\b(?!\?)", lengkap) else biaya(isi), "hadiah": "",
                       "ringkasan": potong(uraian), "status": status, "alasan": alasan})
@@ -119,7 +120,9 @@ def rinci_silomba(item):
     status, alasan = nilai([p for p in peserta if not re.search(r"\d", p)])
     if "Pendaftaran Ditutup" in isi:
         status, alasan = "tolak", "pendaftaran ditutup"
-    return item | {"judul": judul, "deadline": deadline_silomba(linimasa, uraian), "isi": uraian[:3500],
+    deadline = deadline_silomba(linimasa, uraian)
+    tahap = " ".join(f"{nama}: {tgl}." for tgl, nama in linimasa) + " " + uraian
+    return item | {"judul": judul, "deadline": deadline, "mulai": baca_mulai(tahap, deadline), "isi": uraian[:3500],
                    "tingkat": "internasional" if re.search(r"(?i)\binternational|\binternasional", judul) else "nasional",
                    "penyelenggara": "", "biaya": biaya(uraian), "hadiah": "", "ringkasan": potong(uraian),
                    "status": status, "alasan": alasan}
@@ -146,7 +149,8 @@ def rinci_lombakita(item):
     oleh = re.search(r"Diselenggarakan oleh (.{2,80}?) Masuk untuk", isi)
     harga = re.search(r"Biaya pendaftaran (Gratis|Rp [\d.]+)", isi)
     status, alasan = nilai(peserta)
-    return item | {"isi": isi[:3500], "penyelenggara": oleh[1] if oleh else "",
+    linimasa = isi[isi.find("Linimasa"):][:200]
+    return item | {"mulai": baca_mulai(linimasa, item["deadline"]), "isi": isi[:3500], "penyelenggara": oleh[1] if oleh else "",
                    "tingkat": "internasional" if re.search(r"(?i)\binternational|\binternasional", item["judul"]) else "nasional",
                    "biaya": harga[1] if harga else "", "hadiah": "", "ringkasan": "", "status": status, "alasan": alasan}
 

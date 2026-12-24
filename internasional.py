@@ -154,14 +154,15 @@ def opportunitydesk():
 # --- drivendata.org: syarat peserta ada di halaman /rules/ tiap lomba ---
 
 def drivendata():
-    pola = (r'(?s)active-comp prize-comp" data-start_date="\d+" data-deadline="-1(\d{4})(\d\d)(\d\d)'
+    pola = (r'(?s)active-comp prize-comp" data-start_date="(\d{4})(\d\d)(\d\d)" data-deadline="-1(\d{4})(\d\d)(\d\d)'
             r'.*?<a[^>]*?href="([^"]+)"[^>]*?title="([^"]+)"')
     hasil = {}
-    for t, b, h, url, judul in re.findall(pola, unduh("https://www.drivendata.org/competitions/")):
+    for t0, b0, h0, t, b, h, url, judul in re.findall(pola, unduh("https://www.drivendata.org/competitions/")):
         m = re.match(r"(?:https://[\w.-]+)?/competitions/\d+/[\w-]+/", url)
         if m:
             url = m[0] if m[0].startswith("https") else "https://www.drivendata.org" + m[0]
-            hasil[url] = {"judul": teks(judul), "url": url, "deadline": f"{t}-{b}-{h}", "sumber": "drivendata"}
+            hasil[url] = {"judul": teks(judul), "url": url, "deadline": f"{t}-{b}-{h}",
+                          "mulai": f"{t0}-{b0}-{h0}", "sumber": "drivendata"}
     return list(hasil.values())
 
 
