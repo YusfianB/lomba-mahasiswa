@@ -5454,5 +5454,59 @@
   "status": "tolak",
   "tanggal": "2026-12-25",
   "alasan": "wilayah tidak mencakup Indonesia"
+ },
+ {
+  "judul": "Program Civic Education Batch II",
+  "url": "https://luarkampus.id/events/program-civic-education-batch-ii-e33d15ca",
+  "deadline": "2026-12-30",
+  "status": "tolak",
+  "tanggal": "2026-12-26",
+  "alasan": "bukan lomba"
+ },
+ {
+  "judul": "Mathalon Open",
+  "url": "https://studentcompetitions.com/competitions/mathalon-open",
+  "deadline": "2026-12-30",
+  "status": "cocok",
+  "tanggal": "2026-12-26",
+  "penyelenggara": "Mathalon",
+  "biaya": "Gratis",
+  "ringkasan": "Mathalon Open #2 is a free online maths competition for individuals, from school students to university level. You solve five...",
+  "hadiah": "",
+  "tingkat": "internasional",
+  "peserta": [
+   "perorangan"
+  ],
+  "dapat": [
+   "uang"
+  ],
+  "lembaga": "lain",
+  "ringkasan_id": "Mathalon Open #2 adalah kompetisi matematika online gratis untuk individu, mulai dari siswa sekolah hingga tingkat universitas. Anda memecahkan lima..."
+ },
+ {
+  "judul": "All About Photo Awards 2027 – The Mind’s Eye",
+  "url": "https://www.contestwatchers.com/all-about-photo-awards-2027-the-minds-eye/",
+  "deadline": "2027-01-26",
+  "status": "tolak",
+  "tanggal": "2026-12-26",
+  "alasan": "bukan lomba"
+ },
+ {
+  "judul": "[Luke Him Sau Educational Foundation] Call for Entries: Green Journey — The 2nd Subtropical Sustainable Design Competition",
+  "url": "https://studentcompetitions.com/competitions/luke-him-sau-educational-foundation-call-for-entries-green-journey-the-2nd-subtropical-sustainable-design-competition",
+  "deadline": "2027-03-12",
+  "status": "cocok",
+  "tanggal": "2026-12-26",
+  "penyelenggara": "",
+  "biaya": "Gratis",
+  "ringkasan": "Undergraduate, master’s, and doctoral students worldwide—including 2026 graduates—can enter the 2nd Subtropical Sustainable...",
+  "hadiah": "",
+  "tingkat": "internasional",
+  "peserta": [],
+  "dapat": [
+   "publikasi"
+  ],
+  "lembaga": "kampus",
+  "ringkasan_id": "Mahasiswa sarjana, magister, dan doktoral di seluruh dunia—termasuk lulusan tahun 2026—dapat berpartisipasi dalam Kompetisi Desain Berkelanjutan Subtropis ke-2..."
  }
 ]
