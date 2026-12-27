@@ -5508,5 +5508,77 @@
   ],
   "lembaga": "kampus",
   "ringkasan_id": "Mahasiswa sarjana, magister, dan doktoral di seluruh dunia—termasuk lulusan tahun 2026—dapat berpartisipasi dalam Kompetisi Desain Berkelanjutan Subtropis ke-2..."
+ },
+ {
+  "judul": "BioBrawl 2027",
+  "url": "https://studentcompetitions.com/competitions/biobrawl-2027",
+  "deadline": "2027-01-09",
+  "status": "tolak",
+  "tanggal": "2026-12-27",
+  "alasan": "jenjang tidak mencakup S1"
+ },
+ {
+  "judul": "The Earth Prize 2027",
+  "url": "https://luarkampus.id/events/the-earth-prize-2027-d48fd6b0",
+  "deadline": "2027-01-10",
+  "status": "tolak",
+  "tanggal": "2026-12-27",
+  "alasan": "khusus pelajar"
+ },
+ {
+  "judul": "Diamond Challenge",
+  "url": "https://luarkampus.id/events/diamond-challenge-963fea1d",
+  "deadline": "2027-01-14",
+  "status": "tolak",
+  "tanggal": "2026-12-27",
+  "alasan": "khusus usia sekolah"
+ },
+ {
+  "judul": "Spot the AI Mistake 2027",
+  "url": "https://studentcompetitions.com/competitions/spot-the-ai-mistake-2027",
+  "deadline": "2027-01-31",
+  "status": "cocok",
+  "tanggal": "2026-12-27",
+  "penyelenggara": "IAPQB (International AI Practice Qualification Board)",
+  "biaya": "Berbayar",
+  "ringkasan": "An online contest in which you compare what an AI wrote with the source and find the mistake. Eligibility: Anyone aged 18 or...",
+  "hadiah": "",
+  "tingkat": "internasional",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain",
+  "ringkasan_id": "Kontes online di mana Anda membandingkan apa yang ditulis AI dengan sumbernya dan menemukan kesalahannya. Kelayakan: Siapa pun yang berusia 18 tahun atau..."
+ },
+ {
+  "judul": "The Slingshot Challenge 2027",
+  "url": "https://luarkampus.id/events/the-slingshot-challenge-2027-94d25b4f",
+  "deadline": "2027-02-05",
+  "status": "tolak",
+  "tanggal": "2026-12-27",
+  "alasan": "khusus usia sekolah"
+ },
+ {
+  "judul": "The SpellingJoy School Cup",
+  "url": "https://studentcompetitions.com/competitions/the-spellingjoy-school-cup",
+  "deadline": "2027-02-12",
+  "status": "tolak",
+  "tanggal": "2026-12-27",
+  "alasan": "wilayah tidak mencakup Indonesia"
+ },
+ {
+  "judul": "Blue Ocean Student Entrepreneur Competition",
+  "url": "https://luarkampus.id/events/blue-ocean-student-entrepreneur-competition-d205a22d",
+  "deadline": "2027-02-21",
+  "status": "tolak",
+  "tanggal": "2026-12-27",
+  "alasan": "khusus usia sekolah"
+ },
+ {
+  "judul": "World of 8 Billion Video Contest",
+  "url": "https://luarkampus.id/events/world-of-8-billion-video-contest-8d36ae40",
+  "deadline": "2027-03-03",
+  "status": "tolak",
+  "tanggal": "2026-12-27",
+  "alasan": "khusus pelajar"
  }
 ]
