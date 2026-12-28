@@ -5580,5 +5580,136 @@
   "status": "tolak",
   "tanggal": "2026-12-27",
   "alasan": "khusus pelajar"
+ },
+ {
+  "judul": "Lomba Poster & Logo Nasional FKIP UST Yogyakarta 2026",
+  "url": "https://silomba.id/lomba/lomba-poster-logo-nasional-fkip-ust-yogyakarta-2026",
+  "deadline": "2026-12-27",
+  "status": "tutup",
+  "tanggal": "2026-12-28"
+ },
+ {
+  "judul": "College Poker Bot League",
+  "url": "https://studentcompetitions.com/competitions/college-poker-bot-league",
+  "deadline": "2027-01-10",
+  "status": "cocok",
+  "tanggal": "2026-12-28",
+  "penyelenggara": "College Poker Bot League",
+  "biaya": "Gratis",
+  "ringkasan": "A free online league for college students who want to build a poker bot. Enter solo or as a team of two and write a bot that...",
+  "hadiah": "",
+  "tingkat": "internasional",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "kampus",
+  "ringkasan_id": "Liga online gratis untuk mahasiswa yang ingin membuat bot poker. Ikutlah sendiri atau sebagai tim beranggotakan dua orang dan buat bot yang..."
+ },
+ {
+  "judul": "The FDE Challenge 2027",
+  "url": "https://studentcompetitions.com/competitions/the-fde-challenge-2027",
+  "deadline": "2027-01-17",
+  "status": "cocok",
+  "tanggal": "2026-12-28",
+  "penyelenggara": "Shine Projects India",
+  "biaya": "Gratis",
+  "ringkasan": "A free online contest on solving a real business problem with AI. Start with a 20-minute quiz. The top 100 then write a one-page...",
+  "hadiah": "",
+  "tingkat": "regional",
+  "peserta": [],
+  "dapat": [],
+  "lembaga": "lain",
+  "ringkasan_id": "Kontes online gratis tentang pemecahan masalah bisnis nyata dengan AI. Mulailah dengan kuis 20 menit. 100 peserta teratas kemudian menulis satu halaman..."
+ },
+ {
+  "judul": "Icelandic AI Championship 2027",
+  "url": "https://studentcompetitions.com/competitions/icelandic-ai-championship-2027",
+  "deadline": "2027-01-18",
+  "status": "cocok",
+  "tanggal": "2026-12-28",
+  "penyelenggara": "Gervigreindarkeppni Íslands",
+  "biaya": "Gratis",
+  "ringkasan": "A free, online, week-long AI competition from Iceland. Teams of 1-3 (up to three people) build machine learning models for three...",
+  "hadiah": "",
+  "tingkat": "internasional",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "lain",
+  "ringkasan_id": "Kompetisi AI gratis secara online selama seminggu dari Islandia. Tim yang terdiri dari 1-3 orang (maksimal tiga orang) membangun model pembelajaran mesin untuk tiga..."
+ },
+ {
+  "judul": "One More Look University Challenge | 18–24 January 2027",
+  "url": "https://studentcompetitions.com/competitions/one-more-look-university-challenge-18-24-january-2027-1",
+  "deadline": "2027-01-24",
+  "status": "cocok",
+  "tanggal": "2026-12-28",
+  "penyelenggara": "Corridor Numerics",
+  "biaya": "Gratis",
+  "ringkasan": "One More Look is a free, bilingual online university challenge from Corridor Numerics. Round 4 runs 18–24 January 2027, Cairo...",
+  "hadiah": "",
+  "tingkat": "internasional",
+  "peserta": [
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "kampus",
+  "ringkasan_id": "One More Look adalah tantangan universitas online dwibahasa gratis dari Corridor Numerics. Babak 4 berlangsung pada 18–24 Januari 2027, Kairo..."
+ },
+ {
+  "judul": "PEET 2027: Pilot Scholarship Exam by Rian Air",
+  "url": "https://studentcompetitions.com/competitions/peet-2027-pilot-scholarship-exam-by-rian-air",
+  "deadline": "2027-01-28",
+  "status": "tolak",
+  "tanggal": "2026-12-28",
+  "alasan": "bukan lomba"
+ },
+ {
+  "judul": "72-Hour Research Hackathon 2027",
+  "url": "https://studentcompetitions.com/competitions/72-hour-research-hackathon-2027",
+  "deadline": "2027-02-10",
+  "status": "cocok",
+  "tanggal": "2026-12-28",
+  "penyelenggara": "Project Q2",
+  "biaya": "Gratis",
+  "ringkasan": "High school and undergraduate students from any country can enter this free, 3-day online research competition by Project Q2...",
+  "hadiah": "",
+  "tingkat": "internasional",
+  "peserta": [
+   "perorangan",
+   "tim"
+  ],
+  "dapat": [],
+  "lembaga": "lain",
+  "ringkasan_id": "Siswa SMA dan mahasiswa sarjana dari negara mana pun dapat berpartisipasi dalam kompetisi penelitian online gratis selama 3 hari ini oleh Project Q2..."
+ },
+ {
+  "judul": "BIIEC 2027: BERA International Invitational Economics Competition",
+  "url": "https://studentcompetitions.com/competitions/biiec-2027-bera-international-invitational-economics-competition",
+  "deadline": "2027-02-19",
+  "status": "tolak",
+  "tanggal": "2026-12-28",
+  "alasan": "khusus usia sekolah"
+ },
+ {
+  "judul": "The Capital Post Essay Prize in Economics and Finance",
+  "url": "https://studentcompetitions.com/competitions/the-capital-post-essay-prize-in-economics-and-finance",
+  "deadline": "2027-06-30",
+  "status": "cocok",
+  "tanggal": "2026-12-28",
+  "penyelenggara": "The Capital Post",
+  "biaya": "Gratis",
+  "ringkasan": "A free essay competition in economics and finance for high school and undergraduate students worldwide. Write an original essay...",
+  "hadiah": "",
+  "tingkat": "internasional",
+  "peserta": [],
+  "dapat": [
+   "publikasi"
+  ],
+  "lembaga": "lain",
+  "ringkasan_id": "Kompetisi esai gratis di bidang ekonomi dan keuangan untuk siswa SMA dan mahasiswa sarjana di seluruh dunia. Tulis esai asli..."
  }
 ]
